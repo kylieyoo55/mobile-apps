@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "토다기 Todagi",
+    "slug": "todagi",
+    "version": "1.0.0",
+    "scheme": "todagi",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFEFC",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.todagi.app"
+    },
+    "android": {
+      "package": "com.todagi.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFEFC",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "토다기 Todagi",
+      "shortName": "토다기",
+      "display": "standalone",
+      "orientation": "portrait",
+      "backgroundColor": "#FFFEFC",
+      "themeColor": "#202044"
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "토다기 음성 입력을 위해 마이크 접근 권한이 필요합니다."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "토다기 캐릭터 프로필 사진을 선택하기 위해 사진 보관함 접근이 필요합니다."
+        }
+      ],
+      "expo-image"
+    ]
+  }
+}
