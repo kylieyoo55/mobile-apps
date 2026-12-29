@@ -1,0 +1,326 @@
+import { Ionicons } from '@expo/vector-icons';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { LANGS, LANG_ORDER, NL, targetsFor } from '../content';
+import { ExamArt, Flag, SpeakArt, Stage, Bubble } from '../art';
+import { tr } from '../i18n';
+import { IMG, ImgKey } from '../images';
+import { useNav } from '../nav';
+import { Level, useStore } from '../store';
+import { C } from '../theme';
+import { Answer, START_WEEK, bandLabel, nextStep, sessionBank } from '../placement';
+import { BigRound, Card, ExamChip, FlatCTA, FullMascot, Img, Mascot, Option, Progress, RoundIcon, Screen, Tap, say, st } from '../ui';
+
+function Footer({ children }: { children: React.ReactNode }) {
+  const ins = useSafeAreaInsets();
+  return <View style={{ paddingHorizontal: 22, paddingTop: 10, paddingBottom: Math.max(ins.bottom, 16) }}>{children}</View>;
+}
+
+function Header({ title, sub, onBack }: { title: string; sub: string; onBack?: () => void }) {
+  return (
+    <View style={{ paddingTop: 18, paddingHorizontal: 22, marginBottom: 16 }}>
+      {onBack ? <View style={{ position: 'absolute', left: 14, top: 14, zIndex: 2 }}><RoundIcon name="chevron-back" size={34} color={C.coral} onPress={onBack} /></View> : null}
+      <Text style={[st.h1, onBack ? { paddingHorizontal: 34, fontSize: 22 } : null]}>{title}</Text>
+      <Text style={st.h1sub}>{sub}</Text>
+    </View>
+  );
+}
+
+const sel = (on: boolean) => (on ? { borderColor: C.coral, borderWidth: 2.5 } : { borderColor: 'transparent', borderWidth: 2.5 });
+
+/* ---------- 0. Which language do you speak? ---------- */
+export function NativeScreen() {
+  const { s, set } = useStore();
+  const nav = useNav();
+  const [nl, setNl] = useState<NL>(s.nl ?? 'en');
+  const [name, setName] = useState(s.name);
+  const opts: { code: NL; flag: ImgKey; title: string; sub: string }[] = [
+    { code: 'en', flag: 'flag_us', title: 'English', sub: 'I speak English' },
+    { code: 'ko', flag: 'flag_kr', title: '한국어', sub: 'Korean · 한국어를 해요' },
+  ];
+  return (
+    <Screen>
+      <ScrollView contentContainerStyle={{ paddingBottom: 20 }} keyboardShouldPersistTaps="handled">
+        <Header title="Welcome to Momoring!" sub={tr('speakTitle', nl)} />
+        <Card style={{ marginHorizontal: 22, marginTop: 52 }}>
+          <Stage height={120} pop={40}>
+            <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'center' }}>
+              {LANG_ORDER.map((c, i) => (
+                <Mascot key={c} k={LANGS[c].img.peek} width={i === 2 ? 100 : 74} style={{ marginHorizontal: -8, zIndex: i === 2 ? 2 : 1 }} />
+              ))}
+            </View>
+            <Bubble text="Hello!" style={{ left: 10, top: 6 }} />
+            <Bubble text="안녕하세요!" style={{ right: 10, top: 6 }} />
+          </Stage>
+        </Card>
+        <View style={{ paddingHorizontal: 22, marginTop: 18 }}>
+          {opts.map((o) => (
+            <Tap key={o.code} onPress={() => setNl(o.code)} style={{ marginBottom: 12 }}>
+              <View style={[st.card, sel(nl === o.code), { flexDirection: 'row', alignItems: 'center', padding: 16 }]}>
+                <View style={{ marginRight: 14 }}><Flag k={o.flag} h={26} /></View>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontSize: 19, fontWeight: '700', color: C.text }}>{o.title}</Text>
+                  <Text style={{ fontSize: 13.5, color: C.sub, marginTop: 2 }}>{o.sub}</Text>
+                </View>
+                <Ionicons name={nl === o.code ? 'checkmark-circle' : 'ellipse-outline'} size={24} color={nl === o.code ? C.coral : C.muted} />
+              </View>
+            </Tap>
+          ))}
+          <Text style={{ fontSize: 15, fontWeight: '600', color: C.text, marginTop: 8, marginBottom: 8 }}>{tr('nameLabel', nl)}</Text>
+          <TextInput value={name} onChangeText={setName} placeholder={tr('namePh', nl)} placeholderTextColor={C.muted}
+            style={[st.card, { paddingHorizontal: 16, height: 50, fontSize: 16, color: C.text }]} />
+        </View>
+      </ScrollView>
+      <Footer>
+        <FlatCTA label="Continue" onPress={() => { set({ nl, name: name.trim() || 'Kris' }); nav.push({ name: 'language' }); }} />
+      </Footer>
+    </Screen>
+  );
+}
+
+/* ---------- 1. Choose Your Language ---------- */
+export function LanguageScreen() {
+  const { s, set } = useStore();
+  const nav = useNav();
+  const nl = s.nl ?? 'en';
+  const list = targetsFor(nl);
+  const [tl, setTl] = useState(s.tl && list.includes(s.tl) ? s.tl : null);
+  return (
+    <Screen>
+      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
+        <Header title="Choose Your Language" sub={tr('chooseLangSub', nl)} onBack={nav.back} />
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', paddingHorizontal: 22 }}>
+          {list.map((c) => {
+            const L = LANGS[c];
+            return (
+              <Tap key={c} onPress={() => setTl(c)} style={{ width: '47%', marginTop: 58, marginBottom: 4 }}>
+                <View style={[st.card, sel(tl === c)]}>
+                  <Stage height={92} pop={58} tint={L.tint}>
+                    <Mascot k={L.img.peek} width={148 * IMG[L.img.peek].ar} />
+                  </Stage>
+                  <View style={{ paddingHorizontal: 12, paddingVertical: 11 }}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center' }}><Flag k={L.img.flag} h={15} /><Text style={{ fontSize: 17, fontWeight: '700', color: C.text, marginLeft: 7 }}>{L.country}</Text></View>
+                    <Text style={{ fontSize: 12.5, color: C.sub, marginTop: 3 }}>{L.sub}</Text>
+                  </View>
+                </View>
+              </Tap>
+            );
+          })}
+        </View>
+      </ScrollView>
+      <Footer>
+        <FlatCTA label="Continue" disabled={!tl} onPress={() => { set({ tl, exam: null }); nav.push({ name: 'goal' }); }} />
+      </Footer>
+    </Screen>
+  );
+}
+
+/* ---------- 2. Choose Your Goal ---------- */
+export function GoalScreen() {
+  const { s, set } = useStore();
+  const nav = useNav();
+  const nl = s.nl ?? 'en';
+  const L = LANGS[s.tl ?? 'zh'];
+  const [goal, setGoal] = useState(s.goal);
+  const [exam, setExam] = useState<string | null>(s.exam);
+  const pick = (g: 'speak' | 'exam') => { setGoal(g); if (g === 'exam' && !exam) setExam(L.exams[0].label); };
+  return (
+    <Screen>
+      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
+        <Header title="Choose Your Goal" sub={tr('goalSub', nl)} onBack={nav.back} />
+        <View style={{ paddingHorizontal: 22 }}>
+          <Tap onPress={() => pick('speak')} style={{ marginTop: 46, marginBottom: 4 }}>
+            <View style={[st.card, sel(goal === 'speak')]}>
+              <SpeakArt L={L} nl={nl} />
+              <View style={{ padding: 14 }}>
+                <Text style={s2.goalT}>Speak with Locals</Text>
+                <Text style={s2.goalS}>{tr('speakLocals', nl)}</Text>
+              </View>
+            </View>
+          </Tap>
+          <Tap onPress={() => pick('exam')} style={{ marginTop: 56 }}>
+            <View style={[st.card, sel(goal === 'exam')]}>
+              <ExamArt L={L} />
+              <View style={{ padding: 14 }}>
+                <Text style={s2.goalT}>Exam Prep{tr('examPrep', nl)}</Text>
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
+                  {L.exams.map((e) => (
+                    <ExamChip key={e.label} label={e.label} color={e.color} active={goal === 'exam' && exam === e.label} onPress={() => { setGoal('exam'); setExam(e.label); }} />
+                  ))}
+                </View>
+              </View>
+            </View>
+          </Tap>
+        </View>
+      </ScrollView>
+      <Footer>
+        <FlatCTA label="Continue" disabled={!goal} onPress={() => { set({ goal, exam: goal === 'exam' ? exam : null }); nav.push({ name: 'level' }); }} />
+      </Footer>
+    </Screen>
+  );
+}
+
+/* ---------- 3. How much do you know? ---------- */
+function Choice({ on, onPress, img, title, sub }: { on: boolean; onPress: () => void; img: ImgKey; title: string; sub: string }) {
+  return (
+    <Tap onPress={onPress} style={{ marginBottom: 14 }}>
+      <View style={[st.card, sel(on), { flexDirection: 'row', alignItems: 'center', padding: 14 }]}>
+        <Image source={IMG[img].src} style={{ height: 56, width: 56 * IMG[img].ar, marginRight: 14 }} />
+        <View style={{ flex: 1 }}>
+          <Text style={{ fontSize: 17, fontWeight: '700', color: C.text }}>{title}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 3, lineHeight: 18 }}>{sub}</Text>
+        </View>
+      </View>
+    </Tap>
+  );
+}
+
+/* Two choices only. "처음이에요" starts at week 1 right away; anything else goes to the adaptive test,
+   which places the learner in the right band and sets the start week automatically. */
+export function LevelScreen() {
+  const { s, set } = useStore();
+  const nav = useNav();
+  const nl = s.nl ?? 'en';
+  const ko = nl === 'ko';
+  const L = LANGS[s.tl ?? 'zh'];
+  const speak = s.goal !== 'exam';
+  const [entry, setEntry] = useState<'new' | 'some' | 'many' | null>(null);
+  const finish = () => {
+    if (entry === 'some' || entry === 'many') { nav.push({ name: 'levelTest' }); return; }
+    const band = 0;
+    set({ level: BAND_TO_LEVEL[band], placementBand: band, placementLabel: bandLabel(L.code, band, nl), startWeek: START_WEEK[band], calib: [], calibAsked: false, onboarded: true });
+    nav.reset({ name: 'tabs', tab: 'learn' });
+  };
+  return (
+    <Screen>
+      <ScrollView contentContainerStyle={{ paddingBottom: 12 }}>
+        <Header title={ko ? '지금 실력이 어느 정도예요?' : 'How much do you know?'} sub={speak ? (ko ? '회화 기준으로 하나를 고르세요' : 'Pick one for conversation') : (ko ? '하나를 고르세요' : 'Pick one')} onBack={nav.back} />
+        <View style={{ alignItems: 'center', marginBottom: -16, zIndex: 3 }}>
+          <Mascot k={L.img.peek} width={170 * IMG[L.img.peek].ar} />
+        </View>
+        <View style={{ paddingHorizontal: 22, paddingTop: 12 }}>
+          <Choice on={entry === 'new'} onPress={() => setEntry('new')} img="icon_beginner"
+            title={ko ? '처음이에요' : 'I am new'}
+            sub={speak ? (ko ? '인사와 기본 표현부터 시작해요' : 'Start with greetings and basic phrases') : (ko ? '1주차 발음부터 바로 시작해요' : 'Start at week 1 with sounds')} />
+          <Choice on={entry === 'some'} onPress={() => setEntry('some')} img="icon_leveltest"
+            title={speak ? (ko ? '간단한 대화는 해요' : 'I can have simple chats') : (ko ? '조금 알아요' : 'I know a little')}
+            sub={ko ? '짧은 테스트(5~8문제)로 맞는 단계를 찾아 드려요' : 'A short test (5–8 questions) finds your level'} />
+          <Choice on={entry === 'many'} onPress={() => setEntry('many')} img="icon_advanced"
+            title={speak ? (ko ? '일상 대화는 자연스러워요' : 'I can hold everyday conversations') : (ko ? '꽤 알아요' : 'I know quite a lot')}
+            sub={ko ? '같은 테스트로 더 높은 단계부터 시작할 수 있어요' : 'The same test can place you at a higher level'} />
+        </View>
+      </ScrollView>
+      <Footer>
+        <FlatCTA label="Continue" disabled={!entry} onPress={finish} />
+      </Footer>
+    </Screen>
+  );
+}
+
+/* ---------- 3b. Placement test: adaptive, listening + reading, no speaking ---------- */
+// Starts at band 2, two right in a band moves up, a miss moves down (see src/placement.ts).
+// Items mix hand-written anchors with items generated from the daily-course content, so a retake differs.
+const BAND_TO_LEVEL: Level[] = ['A1', 'A1', 'A2', 'B1', 'B1', 'C1'];
+
+export function LevelTestScreen() {
+  const { s, set } = useStore();
+  const nav = useNav();
+  const nl = s.nl ?? 'en';
+  const ko = nl === 'ko';
+  const L = LANGS[s.tl ?? 'zh'];
+  const { height } = useWindowDimensions();
+  const bank = useMemo(() => sessionBank(L.code), [L.code]);
+  const sizes = [0, ...bank.map((b) => b.length)];
+  const [hist, setHist] = useState<Answer[]>([]);
+  const [showText, setShowText] = useState(false);
+  const step = nextStep(hist, 15, sizes);
+  const item = !step.done ? bank[step.band - 1][step.idx] : null;
+  const opts = useMemo(() => (item ? shuffle(item.opts.map((g, i) => ({ g, k: `${i}`, ok: i === 0 }))) : []), [item]);
+  useEffect(() => {
+    if (item?.listen) say(item.t, L.tts);
+  }, [item, L.tts]);
+
+  if (step.done) {
+    const band = step.band;
+    const week = START_WEEK[band];
+    const label = bandLabel(L.code, band, nl);
+    return (
+      <View style={{ flex: 1, backgroundColor: C.bg }}>
+        <FullMascot k={L.img.done} maxH={height * 0.42} />
+        <Text style={{ fontSize: 28, fontWeight: '800', color: C.coralText, textAlign: 'center', marginTop: -24 }}>{tr('levelResult', nl)}</Text>
+        <Text style={{ fontSize: 15, color: C.sub, textAlign: 'center', marginTop: 4, marginBottom: 16 }}>{ko ? `${hist.length}문제 중 ${hist.filter((h) => h.ok).length}개 정답` : `${hist.filter((h) => h.ok).length} of ${hist.length} correct`}</Text>
+        <Card style={{ marginHorizontal: 22, padding: 20, alignItems: 'center' }}>
+          <Text style={{ fontSize: 32, fontWeight: '800', color: C.coralText }}>{label}</Text>
+          <Text style={{ fontSize: 16, color: C.text, marginTop: 8, fontWeight: '600' }}>{ko ? `데일리 코스 ${week}주차부터 (전체 104주)` : `Daily course: week ${week} of 104`}</Text>
+          <Text style={{ fontSize: 13, color: C.sub, marginTop: 6, textAlign: 'center', lineHeight: 19 }}>
+            {week > 1
+              ? ko ? '앞 단원은 자유 복습으로 열어 둬요. 첫 3일 결과를 보고 다시 조정해 드릴게요.' : 'Earlier units stay open for review. We will adjust after your first 3 days.'
+              : ko ? '발음과 기초부터 차근차근 시작해요.' : 'We will start with sounds and basics.'}
+          </Text>
+        </Card>
+        <View style={{ flex: 1 }} />
+        <Footer><FlatCTA label="Continue" onPress={() => { set({ level: BAND_TO_LEVEL[band], placementBand: band, placementLabel: label, startWeek: week, calib: [], calibAsked: false, onboarded: true }); nav.reset({ name: 'tabs', tab: 'learn' }); }} /></Footer>
+      </View>
+    );
+  }
+
+  const answer = (ok: boolean) => { setShowText(false); setHist([...hist, { band: step.band, idx: step.idx, ok }]); };
+  const roman = L.code === 'zh' || L.code === 'ja';
+  return (
+    <Screen>
+      <View style={{ paddingHorizontal: 22, paddingTop: 16 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <RoundIcon name="close" size={34} onPress={nav.back} />
+          <Progress value={Math.min(1, (hist.length + 1) / 15)} style={{ flex: 1, marginLeft: 12 }} />
+        </View>
+        <Text style={{ textAlign: 'center', color: C.sub, fontSize: 13, marginTop: 10 }}>{ko ? '레벨 테스트 · 맞힐수록 어려워져요 (말하기 없음)' : 'Level test · gets harder as you go (no speaking)'}</Text>
+      </View>
+      <ScrollView contentContainerStyle={{ padding: 22 }}>
+        <Text style={{ fontSize: 15, color: C.text, marginBottom: 10, textAlign: 'center' }}>{item!.listen ? (ko ? '듣고 뜻을 고르세요' : 'Listen and choose the meaning') : ko ? '뜻을 고르세요' : 'Choose the meaning'}</Text>
+        <Card style={{ padding: 20, marginBottom: 16, alignItems: 'center' }}>
+          {item!.listen ? (
+            <>
+              <BigRound icon="volume-high" onPress={() => say(item!.t, L.tts)} size={64} />
+              {showText ? (
+                <>
+                  <Text style={{ fontSize: 22, fontWeight: '700', color: C.text, textAlign: 'center', marginTop: 6 }}>{item!.t}</Text>
+                  {roman ? <Text style={{ color: C.sub, marginTop: 4, textAlign: 'center' }}>{item!.r}</Text> : null}
+                </>
+              ) : (
+                <Pressable onPress={() => setShowText(true)} style={{ marginTop: 6 }}>
+                  <Text style={{ color: C.coralText, fontWeight: '600' }}>{ko ? '글자 보기' : 'Show text'}</Text>
+                </Pressable>
+              )}
+            </>
+          ) : (
+            <>
+              <Text style={{ fontSize: 24, fontWeight: '700', color: C.text, textAlign: 'center' }} onPress={() => say(item!.t, L.tts)}>{item!.t}</Text>
+              {roman ? <Text style={{ color: C.sub, marginTop: 6, textAlign: 'center' }}>{item!.r}</Text> : null}
+            </>
+          )}
+        </Card>
+        {opts.map((o, k) => (
+          <Option key={`${hist.length}-${o.k}`} n={k + 1} title={o.g[nl]} onPress={() => answer(o.ok)} />
+        ))}
+        <Pressable onPress={() => answer(false)} style={{ alignItems: 'center', paddingVertical: 12 }}>
+          <Text style={{ color: C.sub, fontWeight: '600' }}>{ko ? '모르겠어요' : "I don't know"}</Text>
+        </Pressable>
+      </ScrollView>
+    </Screen>
+  );
+}
+
+export function shuffle<T>(a: T[]): T[] {
+  const b = [...a];
+  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
+  return b;
+}
+export function pickOthers(w: number, n: number, total = 6) {
+  return shuffle([...Array(total).keys()].filter((x) => x !== w)).slice(0, n);
+}
+
+const s2 = StyleSheet.create({
+  goalT: { fontSize: 18, fontWeight: '600', color: C.text },
+  goalS: { fontSize: 14, color: C.sub, marginTop: 3 },
+});

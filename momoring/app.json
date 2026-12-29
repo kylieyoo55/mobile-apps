@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Momoring",
+    "slug": "momoring",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.momoring.app",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FBE3D9",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.momoring.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "backgroundColor": "#FDF1EB",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDF1EB"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "expo-apple-authentication",
+      ["expo-audio", { "enableBackgroundPlayback": false }]
+    ],
+    "scheme": "momoring"
+  }
+}
