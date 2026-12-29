@@ -2,9 +2,18 @@ name: Build Android APK
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "jalan-korea/**"
+      - ".github/workflows/build-jalan-korea-apk.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: build-jalan-korea-apk
+  cancel-in-progress: true
 
 jobs:
   build-apk:
@@ -42,6 +51,13 @@ jobs:
           EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: ${{ secrets.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID }}
           EXPO_PUBLIC_FIREBASE_APP_ID: ${{ secrets.EXPO_PUBLIC_FIREBASE_APP_ID }}
         run: |
+          for name in API_KEY AUTH_DOMAIN PROJECT_ID STORAGE_BUCKET MESSAGING_SENDER_ID APP_ID; do
+            var="EXPO_PUBLIC_FIREBASE_$name"
+            if [ -z "${!var}" ]; then
+              echo "::error::Add $var in Settings > Secrets and variables > Actions."
+              exit 1
+            fi
+          done
           cat << EOF > .env
           EXPO_PUBLIC_FIREBASE_API_KEY=${EXPO_PUBLIC_FIREBASE_API_KEY}
           EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN=${EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN}
@@ -86,7 +102,7 @@ jobs:
           if gh release view v2.0.0-android >/dev/null 2>&1; then
             gh release upload v2.0.0-android JalanKorea-v2.0.0.apk --clobber
           else
-            gh release create v2.0.0-android JalanKorea-v2.0.0.apk \
+            gh release create v2.0.0-android JalanKorea-v2.0.0.apk --latest=false \
               --title "Jalan Korea v2.0.0 (Android APK)" \
               --notes "Standalone Android Release APK for Jalan Korea v2.0.0 (Edge-cached /api/tts, 880-Q TOPIK/EPS CBT, 10-Q K-Drama, 20-Q Cumulative Chapter Test)."
           fi
