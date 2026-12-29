@@ -1,0 +1,3280 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#F5F3FB" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="우리가족" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon.jpg" />
+  <link rel="icon" href="./icon.jpg" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <title>오늘의 안부 · 우리가족</title>
+  <style>
+    :root {
+      --bg-page: #b2c7d9;
+      --bg-chat: #b2c7d9;
+      --surface: #ffffff;
+      --kakao-yellow: #fee500;
+      --kakao-yellow-press: #f5dc00;
+      --purple: #3c1e1e;
+      --purple-dark: #191919;
+      --purple-soft: #fee500;
+      --purple-tint: #f5f5f5;
+      --text: #191919;
+      --text-soft: #555555;
+      --text-muted: #4b5563;
+      --green: #16a34a;
+      --green-soft: #dcfce7;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --red: #e11d48;
+      --red-soft: #ffe4e6;
+      --border: rgba(0, 0, 0, 0.08);
+      --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.1);
+      --shadow-bubble: 0 1px 2px rgba(0, 0, 0, 0.1);
+      --font-title: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      --font-body: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: var(--font-body);
+      background: #a9bfd2;
+      color: var(--text);
+      overflow: hidden;
+    }
+
+    button, input, select {
+      font-family: var(--font-body);
+    }
+
+    /* RESPONSIVE SHELL (Edge-to-edge full screen on mobile / 2-column on desktop) */
+    .workspace {
+      width: 100%;
+      max-width: 980px;
+      height: 100%;
+      height: 100dvh;
+      margin: 0 auto;
+      display: flex;
+      gap: 16px;
+      padding: 0;
+    }
+
+    .chat-panel {
+      flex: 1;
+      min-width: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-chat);
+      border-radius: 0;
+      border: none;
+      overflow: hidden;
+    }
+
+    .profile-sidebar {
+      display: none;
+      width: 310px;
+      flex-shrink: 0;
+      height: 100%;
+      background: var(--surface);
+      border-radius: 28px;
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow-card);
+      overflow-y: auto;
+      padding: 20px 18px;
+    }
+
+    @media (min-width: 860px) {
+      .workspace { padding: 18px; }
+      .chat-panel {
+        border-radius: 28px;
+        border: 1.5px solid var(--border);
+        box-shadow: var(--shadow-card);
+      }
+      .profile-sidebar { display: block; }
+      .mobile-only { display: none !important; }
+    }
+
+    /* LOCK SCREEN (Soft Cream & Pastel Lavender PIN 6679) */
+    .lock-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: linear-gradient(155deg, #f3efff 0%, #e7e0ff 50%, #f8f6ff 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lock-screen.hidden { display: none; }
+
+    .lock-card {
+      width: 100%;
+      max-width: 380px;
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 28px 22px 24px;
+      text-align: center;
+      border: 2px solid #ede9fe;
+      box-shadow: 0 22px 50px rgba(115, 96, 242, 0.16);
+    }
+    .lock-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 24px;
+      object-fit: cover;
+      border: 3px solid var(--purple-soft);
+      box-shadow: 0 10px 22px rgba(115, 96, 242, 0.2);
+      margin-bottom: 12px;
+    }
+    .lock-title {
+      margin: 0;
+      font-family: var(--font-title);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .lock-title span { color: var(--purple); }
+    .lock-sub {
+      margin: 6px 0 16px;
+      font-size: 14px;
+      color: var(--text-soft);
+    }
+
+    .member-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .member-btn {
+      flex: 1;
+      border: 1.5px solid var(--border);
+      background: #f9f8fd;
+      color: var(--text-soft);
+      border-radius: 16px;
+      padding: 9px 6px;
+      font-family: var(--font-title);
+      font-size: 15.5px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s;
+    }
+    .member-btn img {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .member-btn.active {
+      background: var(--purple);
+      border-color: var(--purple);
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(115, 96, 242, 0.3);
+    }
+
+    .pin-dots {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin: 8px 0 8px;
+    }
+    .pin-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #cfc6f8;
+      transition: all 0.15s;
+    }
+    .pin-dot.filled {
+      background: var(--purple);
+      border-color: var(--purple);
+      transform: scale(1.15);
+    }
+    .pin-error {
+      min-height: 20px;
+      font-size: 13px;
+      color: var(--red);
+      margin-bottom: 8px;
+    }
+    .numpad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+    }
+    .num-key {
+      border: 1.5px solid var(--border);
+      background: #faf9fe;
+      color: var(--text);
+      border-radius: 16px;
+      height: 52px;
+      font-family: var(--font-title);
+      font-size: 22px;
+      cursor: pointer;
+    }
+    .num-key:active { background: var(--purple-soft); color: var(--purple-dark); }
+    .num-key.sub-key { font-size: 15px; color: var(--text-soft); background: #f3f1fa; }
+
+    /* CHATFLOW TOP HEADER */
+    .header {
+      flex-shrink: 0;
+      padding: calc(env(safe-area-inset-top, 0px) + 11px) 14px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #a9bfd2;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .header-avatar-wrap {
+      position: relative;
+      flex-shrink: 0;
+    }
+    .header-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--purple-soft);
+    }
+    .header-online-dot {
+      position: absolute;
+      right: 1px;
+      bottom: 1px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #22c55e;
+      border: 2px solid #ffffff;
+    }
+    .header-online-dot.err { background: var(--red); }
+
+    .brand-title {
+      font-family: var(--font-title);
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-status {
+      font-size: 12.5px;
+      color: #16a34a;
+      margin-top: 1px;
+    }
+    .brand-status.err { color: var(--red); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .round-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: none;
+      background: var(--purple-tint);
+      color: var(--purple);
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .profile-chip {
+      border: 1.5px solid var(--purple-soft);
+      background: var(--purple-tint);
+      color: var(--purple-dark);
+      border-radius: 999px;
+      padding: 4px 11px 4px 5px;
+      font-family: var(--font-title);
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .profile-chip img {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid #ffffff;
+    }
+
+    /* LIVE CALL STRIP (only while ringing) */
+    .live-strip {
+      flex-shrink: 0;
+      margin: 10px 14px 0;
+      padding: 12px 14px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.25);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .live-strip.sos {
+      background: linear-gradient(135deg, #f43f5e 0%, #be123c 100%);
+      box-shadow: 0 8px 22px rgba(225, 29, 72, 0.3);
+    }
+    .live-strip.hidden { display: none; }
+    .live-strip-top { font-family: var(--font-title); font-size: 17px; }
+    .live-strip-btns { display: flex; gap: 8px; }
+    .strip-btn {
+      flex: 1;
+      border: none;
+      border-radius: 13px;
+      padding: 9px 10px;
+      font-family: var(--font-title);
+      font-size: 14.5px;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .strip-btn.white { background: #ffffff; color: #065f46; }
+    .live-strip.sos .strip-btn.white { color: #be123c; }
+    .strip-btn.dark { background: rgba(15, 23, 42, 0.72); color: #ffffff; }
+
+    /* SETUP HELPER */
+    .setup-strip {
+      flex-shrink: 0;
+      margin: 8px 14px 0;
+      padding: 11px 13px;
+      border-radius: 16px;
+      background: #fff7ed;
+      border: 1.5px solid #fdba74;
+      color: #7c2d12;
+      font-size: 12.5px;
+    }
+    .setup-strip.hidden { display: none; }
+
+    /* CHATFLOW SOFT BRIGHT CHAT TIMELINE */
+    .chat-list {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      padding: 16px 14px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      background: var(--bg-chat);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .date-divider {
+      align-self: center;
+      background: rgba(0, 0, 0, 0.16);
+      color: #ffffff;
+      font-size: 11.5px;
+      padding: 4px 13px;
+      border-radius: 999px;
+      margin: 4px 0;
+    }
+    .call-ended-pill {
+      align-self: center;
+      background: rgba(255, 255, 255, 0.72);
+      color: #4b5563;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin: 2px 0;
+    }
+
+    .empty-state {
+      margin: auto;
+      text-align: center;
+      color: var(--text-soft);
+      padding: 28px 18px;
+    }
+    .empty-state .big { font-size: 44px; margin-bottom: 10px; }
+    .empty-state h3 {
+      margin: 0 0 6px;
+      font-family: var(--font-title);
+      font-size: 21px;
+      font-weight: 400;
+      color: var(--text);
+    }
+    .empty-state p { margin: 4px 0; font-size: 14px; line-height: 1.55; }
+
+    /* ChatFlow Message Bubbles */
+    .msg-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      width: 100%;
+    }
+    .msg-row.mine { flex-direction: row-reverse; }
+
+    .msg-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #ffffff;
+      box-shadow: 0 3px 10px rgba(35, 31, 58, 0.1);
+      flex-shrink: 0;
+      background: var(--purple-soft);
+    }
+    .msg-avatar-emoji {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--purple-tint);
+      border: 2px solid #ffffff;
+      box-shadow: 0 3px 10px rgba(35, 31, 58, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .msg-col {
+      display: flex;
+      flex-direction: column;
+      max-width: 79%;
+    }
+    .msg-row.mine .msg-col { align-items: flex-end; }
+
+    .msg-sender {
+      font-family: var(--font-title);
+      font-size: 13px;
+      color: var(--text-soft);
+      margin: 0 4px 3px;
+    }
+
+    .bubble {
+      padding: 9px 13px 8px;
+      border-radius: 14px;
+      font-size: 15px;
+      line-height: 1.45;
+      word-break: break-word;
+      box-shadow: var(--shadow-bubble);
+    }
+    .msg-row.other .bubble {
+      background: #ffffff;
+      color: #191919;
+      border: none;
+      border-top-left-radius: 3px;
+    }
+    .msg-row.mine .bubble {
+      background: var(--kakao-yellow);
+      color: #191919;
+      border-top-right-radius: 3px;
+    }
+    .bubble.busy-pill {
+      background: #334155 !important;
+      color: #ffffff !important;
+    }
+    .bubble.taxi-reply {
+      background: #fef3c7 !important;
+      color: #451a03 !important;
+    }
+    .bubble-time {
+      display: block;
+      text-align: right;
+      font-size: 10.5px;
+      color: #6b7280;
+      margin-top: 3px;
+    }
+    .msg-row.mine .bubble-time { color: #5c4b00; }
+
+    /* Soft Pastel Event Cards INSIDE Chat (Insulin / Taxi / Call / SOS / Schedule) */
+    .event-card {
+      min-width: 225px;
+      max-width: 285px;
+      border-radius: 20px;
+      border-bottom-left-radius: 6px;
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(35, 31, 58, 0.08);
+    }
+    .event-card.sos { border-color: #fda4af; }
+    .event-card.taxi { border-color: #fcd34d; }
+    .event-card.med { border-color: #86efac; }
+    .event-card.call { border-color: #c4b5fd; }
+
+    .event-head {
+      padding: 9px 13px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-title);
+      font-size: 15px;
+    }
+    .event-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .event-head.call { background: var(--purple-tint); color: var(--purple-dark); }
+    .event-head.call .event-badge { background: var(--purple); color: #ffffff; }
+    .event-head.sos { background: var(--red-soft); color: #be123c; }
+    .event-head.sos .event-badge { background: var(--red); color: #ffffff; }
+    .event-head.taxi { background: var(--amber-soft); color: #92400e; }
+    .event-head.taxi .event-badge { background: #f59e0b; color: #ffffff; }
+    .event-head.med { background: var(--green-soft); color: #166534; }
+    .event-head.med .event-badge { background: #22c55e; color: #ffffff; }
+    .event-head.schedule { background: var(--purple-tint); color: var(--purple-dark); }
+    .event-head.schedule .event-badge { background: #8b5cf6; color: #ffffff; }
+
+    .event-body {
+      padding: 11px 13px 12px;
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.48;
+    }
+    .event-sub {
+      font-size: 12.5px;
+      color: var(--text-soft);
+      margin-top: 5px;
+    }
+    .event-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 10px;
+    }
+    .event-actions.row { flex-direction: row; }
+
+    .event-btn {
+      flex: 1;
+      border: none;
+      border-radius: 13px;
+      padding: 9px 10px;
+      font-family: var(--font-title);
+      font-size: 14px;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+    .event-btn.purple { background: var(--purple); color: #ffffff; }
+    .event-btn.green { background: #10b981; color: #ffffff; }
+    .event-btn.red { background: var(--red); color: #ffffff; }
+    .event-btn.amber { background: #f59e0b; color: #ffffff; }
+    .event-btn.soft { background: #f3f1fa; color: var(--text); }
+
+    /* CHATFLOW BOTTOM INPUT BAR */
+    .composer-wrap {
+      flex-shrink: 0;
+      padding: 8px 12px calc(env(safe-area-inset-bottom, 0px) + 10px);
+      background: #ffffff;
+      border-top: 1.5px solid var(--border);
+    }
+    .quick-chips {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 8px;
+    }
+    .quick-chips::-webkit-scrollbar { display: none; }
+    .quick-chip {
+      flex-shrink: 0;
+      border: 1.5px solid var(--border);
+      background: #faf9fe;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-family: var(--font-title);
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .quick-chip.amber { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+    .quick-chip.purple { background: var(--purple-tint); border-color: var(--purple-soft); color: var(--purple-dark); }
+
+    .input-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #f7f6fc;
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 6px 6px 16px;
+    }
+    .input-pill:focus-within {
+      border-color: var(--purple);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(115, 96, 242, 0.12);
+    }
+    .msg-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-size: 15.5px;
+      outline: none;
+      min-width: 0;
+    }
+    .msg-input::placeholder { color: var(--text-muted); }
+    .send-btn {
+      width: 40px;
+      height: 40px;
+      border: none;
+      background: var(--kakao-yellow);
+      color: #191919;
+      border-radius: 50%;
+      font-size: 17px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    /* PROFILE & SLEEP SETTINGS CONTENT (Used in both Desktop Right Panel and Mobile Sheet!) */
+    .profile-hero {
+      text-align: center;
+      padding-bottom: 16px;
+      border-bottom: 1.5px solid var(--border);
+    }
+    .profile-big-wrap {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 10px;
+    }
+    .profile-big-img {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--purple-soft);
+      box-shadow: 0 10px 24px rgba(115, 96, 242, 0.18);
+    }
+    .photo-edit-badge {
+      position: absolute;
+      right: -2px;
+      bottom: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      background: var(--purple);
+      color: #ffffff;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(115, 96, 242, 0.35);
+    }
+    .profile-name {
+      font-family: var(--font-title);
+      font-size: 22px;
+      color: var(--text);
+      margin: 0;
+    }
+    .profile-local-time {
+      font-size: 13px;
+      color: var(--text-soft);
+      margin-top: 4px;
+    }
+    .photo-change-btn {
+      margin-top: 10px;
+      border: 1.5px solid var(--purple-soft);
+      background: var(--purple-tint);
+      color: var(--purple-dark);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-family: var(--font-title);
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .setting-section {
+      padding: 14px 0;
+      border-bottom: 1.5px solid var(--border);
+    }
+    .setting-section:last-child { border-bottom: none; }
+    .section-title {
+      font-family: var(--font-title);
+      font-size: 16px;
+      color: var(--text);
+      margin: 0 0 10px;
+    }
+
+    /* Cute Purple Toggle Switch (ChatFlow style!) */
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 0;
+    }
+    .toggle-label {
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 27px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background: #dcd8ec;
+      border-radius: 999px;
+      transition: 0.2s;
+    }
+    .slider:before {
+      content: "";
+      position: absolute;
+      height: 21px;
+      width: 21px;
+      left: 3px;
+      bottom: 3px;
+      background: #ffffff;
+      border-radius: 50%;
+      transition: 0.2s;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.18);
+    }
+    .switch input:checked + .slider { background: var(--purple); }
+    .switch input:checked + .slider:before { transform: translateX(21px); }
+
+    /* SHEETS */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(35, 31, 58, 0.42);
+      backdrop-filter: blur(3px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .sheet-backdrop.hidden { display: none; }
+    .sheet {
+      width: 100%;
+      max-width: 480px;
+      max-height: 88dvh;
+      overflow-y: auto;
+      background: #ffffff;
+      border-top-left-radius: 28px;
+      border-top-right-radius: 28px;
+      padding: 20px 18px calc(env(safe-area-inset-bottom, 0px) + 22px);
+      box-shadow: 0 -12px 32px rgba(35, 31, 58, 0.18);
+    }
+    .sheet-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .sheet-title {
+      font-family: var(--font-title);
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin: 0;
+    }
+    .sheet-close {
+      border: none;
+      background: #f3f1fa;
+      color: var(--text-soft);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-family: var(--font-title);
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .sheet-note {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: var(--text-soft);
+      line-height: 1.45;
+    }
+    .preset-btn {
+      width: 100%;
+      text-align: left;
+      border: 1.5px solid var(--border);
+      background: #faf9fe;
+      color: var(--text);
+      border-radius: 16px;
+      padding: 13px 15px;
+      font-size: 15px;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    .preset-btn:active { background: var(--purple-soft); }
+
+    .field-label {
+      display: block;
+      font-family: var(--font-title);
+      font-size: 14px;
+      color: var(--text-soft);
+      margin: 10px 0 6px;
+    }
+    .field-input, .field-select {
+      width: 100%;
+      border: 1.5px solid #dfd9f5;
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 15px;
+      color: var(--text);
+      background: #faf9fe;
+      outline: none;
+    }
+    .field-input:focus, .field-select:focus {
+      border-color: var(--purple);
+      background: #ffffff;
+    }
+    .primary-full {
+      width: 100%;
+      margin-top: 14px;
+      border: none;
+      border-radius: 16px;
+      padding: 13px;
+      font-family: var(--font-title);
+      font-size: 16.5px;
+      color: #ffffff;
+      background: var(--purple);
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(115, 96, 242, 0.28);
+    }
+    .primary-full.amber { background: #f59e0b; box-shadow: 0 6px 18px rgba(245, 158, 11, 0.26); }
+
+    .sched-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      border-radius: 16px;
+      background: #faf9fe;
+      border: 1.5px solid var(--border);
+      margin-bottom: 8px;
+    }
+    .sched-item.done { opacity: 0.55; text-decoration: line-through; }
+    .sched-meta { font-size: 12.5px; color: var(--purple); }
+    .sched-title { font-family: var(--font-title); font-size: 16px; color: var(--text); }
+    .sched-actions { display: flex; gap: 6px; }
+    .sched-btn {
+      border: none;
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-family: var(--font-title);
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .sched-btn.ok { background: var(--green-soft); color: #166534; }
+    .sched-btn.del { background: var(--red-soft); color: #be123c; }
+
+    .toast {
+      position: fixed;
+      top: calc(env(safe-area-inset-top, 0px) + 18px);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 120;
+      background: var(--text);
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-family: var(--font-title);
+      font-size: 14.5px;
+      box-shadow: 0 10px 26px rgba(35, 31, 58, 0.24);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; }
+
+    /* PROMINENT PUSH PROMPT BANNER */
+    .push-banner {
+      flex-shrink: 0;
+      margin: 8px 14px 0;
+      padding: 10px 13px;
+      border-radius: 16px;
+      background: #fef9c3;
+      border: 1.5px solid #fde047;
+      color: #713f12;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.38;
+    }
+    .push-banner.hidden { display: none; }
+    .push-banner-btn {
+      flex-shrink: 0;
+      border: none;
+      border-radius: 12px;
+      background: #191919;
+      color: #fee500;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* IN-APP USER-FRIENDLY VOICE CALL OVERLAY */
+    @keyframes callPulse {
+      0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.35), 0 0 0 14px rgba(255, 255, 255, 0.1); }
+      70% { box-shadow: 0 0 0 18px rgba(255, 255, 255, 0), 0 0 0 32px rgba(255, 255, 255, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0), 0 0 0 14px rgba(255, 255, 255, 0.1); }
+    }
+    .inapp-call-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 110;
+      background: linear-gradient(170deg, #1e2436 0%, #2a314a 55%, #151926 100%);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: calc(env(safe-area-inset-top, 0px) + 52px) 24px calc(env(safe-area-inset-bottom, 0px) + 42px);
+      transition: background 0.35s ease;
+    }
+    .inapp-call-overlay.sos {
+      background: linear-gradient(170deg, #991b1b 0%, #dc2626 55%, #7f1d1d 100%);
+    }
+    .inapp-call-overlay.connected {
+      background: linear-gradient(170deg, #065f46 0%, #0d9468 55%, #064e3b 100%);
+    }
+    .inapp-call-overlay.hidden { display: none; }
+
+    .inapp-call-top {
+      text-align: center;
+    }
+    .inapp-call-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+    .inapp-call-name {
+      font-size: 30px;
+      font-weight: 900;
+      margin: 0;
+      letter-spacing: -0.3px;
+    }
+    .inapp-call-sub {
+      font-size: 15px;
+      opacity: 0.88;
+      margin-top: 8px;
+    }
+    .inapp-call-avatar-ring {
+      width: 136px;
+      height: 136px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      border: 4px solid rgba(255, 255, 255, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      animation: callPulse 2.1s infinite;
+    }
+    .inapp-call-controls {
+      width: 100%;
+      max-width: 320px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+    .inapp-ring-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 24px;
+    }
+    .inapp-circle-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .inapp-circle-btn {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      border: none;
+      color: #ffffff;
+      font-size: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+    }
+    .inapp-circle-btn.accept {
+      background: #22c55e;
+      animation: callPulse 1.8s infinite;
+    }
+    .inapp-circle-btn.decline,
+    .inapp-circle-btn.hangup {
+      background: #ef4444;
+    }
+    .inapp-circle-label {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: rgba(255, 255, 255, 0.94);
+    }
+    .inapp-subtle-btn {
+      background: transparent;
+      border: none;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 6px 10px;
+    }
+    .inapp-map-link {
+      color: #ffffff;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+  <input id="photoFileInput" type="file" accept="image/*" style="display:none;" />
+
+  <!-- 가족 비밀번호 잠금 화면 (최초 1회만 입력: 6679) -->
+  <div id="lockScreen" class="lock-screen">
+    <div class="lock-card">
+      <img src="./icon.jpg" alt="우리가족" class="lock-icon" />
+      <h1 class="lock-title">오늘의 안부 · <span>우리가족</span></h1>
+      <p class="lock-sub">본인 이름을 고르고 가족 비밀번호 4자리를 눌러주세요</p>
+
+      <div class="member-row" id="lockMemberRow">
+        <button class="member-btn active" data-id="yeseul">
+          <img data-av="yeseul" src="./avatars/yeseul.jpg" alt="" />예슬
+        </button>
+        <button class="member-btn" data-id="bora">
+          <img data-av="bora" src="./avatars/bora.jpg" alt="" />보라
+        </button>
+        <button class="member-btn" data-id="jaekwon">
+          <img data-av="jaekwon" src="./avatars/jaekwon.png" alt="" />재권
+        </button>
+      </div>
+
+      <div class="pin-dots" id="pinDots">
+        <div class="pin-dot"></div>
+        <div class="pin-dot"></div>
+        <div class="pin-dot"></div>
+        <div class="pin-dot"></div>
+      </div>
+      <div id="pinError" class="pin-error"></div>
+
+      <div class="numpad">
+        <button class="num-key" data-num="1">1</button>
+        <button class="num-key" data-num="2">2</button>
+        <button class="num-key" data-num="3">3</button>
+        <button class="num-key" data-num="4">4</button>
+        <button class="num-key" data-num="5">5</button>
+        <button class="num-key" data-num="6">6</button>
+        <button class="num-key" data-num="7">7</button>
+        <button class="num-key" data-num="8">8</button>
+        <button class="num-key" data-num="9">9</button>
+        <button class="num-key sub-key" id="pinClear">지움</button>
+        <button class="num-key" data-num="0">0</button>
+        <button class="num-key sub-key" id="pinBack">⌫</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 메인 화면 (눈 편안한 밝은 파스텔 라벤더 ChatFlow UI) -->
+  <div class="workspace">
+    <section class="chat-panel">
+      <header class="header">
+        <div id="openProfileLeft" class="header-left" style="cursor:pointer;" title="내 프로필 · 설정 열기">
+          <div class="header-avatar-wrap">
+            <img id="topUserImg" src="./avatars/yeseul.jpg" alt="내 프로필" class="header-avatar" />
+            <span id="liveDot" class="header-online-dot"></span>
+          </div>
+          <div style="min-width:0;">
+            <div class="brand-title"><span id="topUserText">예슬</span> · 우리가족 안부방</div>
+            <div id="liveLabel" class="brand-status">부모님 폰 연결됨</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="callParentTopBtn" class="round-btn" type="button" title="부모님께 전화 걸기 (집전화)" style="background:#dcfce7;border:1.5px solid #22c55e;">📞</button>
+          <button id="openMedTopBtn" class="round-btn" type="button" title="엄마 인슐린 · 아빠 약 시간표">💊</button>
+          <button id="openSchedTopBtn" class="round-btn" type="button" title="일정 관리">📅</button>
+          <button id="openProfileBtn" class="round-btn" type="button" title="설정 · 프로필 · 벨소리">⚙️</button>
+        </div>
+      </header>
+
+      <!-- 전화/긴급 호출 중일 때만 상단에 뜨는 바 -->
+      <div id="liveCallStrip" class="live-strip hidden"></div>
+      <div id="pushBanner" class="push-banner hidden">
+        <span id="pushBannerText">🔔 앱이 꺼져 있어도 전화 알림을 받으려면 알림을 켜주세요!</span>
+        <button id="pushBannerBtn" class="push-banner-btn" type="button">알림 켜기</button>
+      </div>
+      <div id="setupStrip" class="setup-strip hidden">
+        Firebase 규칙 설정이 필요합니다. 잠시 후 다시 시도해 주세요.
+      </div>
+
+      <!-- 대형 채팅창 (인슐린 · 약 · 택시 · 전화 · SOS · 메시지 전부 이곳에!) -->
+      <main id="chatList" class="chat-list">
+        <div class="empty-state">
+          <div class="big">💜</div>
+          <h3>우리가족 안부방 준비 완료!</h3>
+          <p>부모님이 전화·택시·인슐린·음성 메시지를 보내시면<br />이 채팅창에 바로 카드로 도착해요.</p>
+          <p style="font-size:13px;color:#7360f2;">오른쪽 위 내 프로필을 누르면 사진과 잠자는 시간을 바꿀 수 있어요!</p>
+        </div>
+      </main>
+
+      <!-- 하단 빠른 버튼 + 파스텔 입력창 -->
+      <footer class="composer-wrap">
+        <div class="quick-chips">
+          <button class="quick-chip" id="openBusyBtn" type="button">💼 일하는 중 (전화 끊기)</button>
+          <button class="quick-chip amber" id="openTaxiBtn" type="button">🚕 택시 차량번호</button>
+          <button class="quick-chip purple" id="openMedChipBtn" type="button">💊 약·인슐린 시간표</button>
+          <button class="quick-chip purple" id="openAlertBtn" type="button">⏰ 큰 알림 보내기</button>
+          <button class="quick-chip purple mobile-only" id="openProfileChipBtn" type="button">👤 프로필·수면설정</button>
+        </div>
+        <form id="chatForm" class="input-pill">
+          <input
+            id="msgInput"
+            class="msg-input"
+            type="text"
+            placeholder="부모님 화면에 보낼 메시지 입력..."
+            autocomplete="off"
+          />
+          <button id="sendBtn" class="send-btn" type="submit" aria-label="전송">➤</button>
+        </form>
+      </footer>
+    </section>
+
+    <!-- 데스크톱/태블릿 오른쪽 프로필 & 수면시간 패널 (ChatFlow 스타일) -->
+    <aside id="desktopProfileHost" class="profile-sidebar"></aside>
+  </div>
+
+  <!-- 같은 앱 안에서 진짜 전화처럼 보이는 수신/통화 화면 -->
+  <div id="inAppCallOverlay" class="inapp-call-overlay hidden">
+    <div class="inapp-call-top">
+      <div id="inAppCallBadge" class="inapp-call-badge">📞 오늘의 안부 보이스톡</div>
+      <h2 id="inAppCallTitle" class="inapp-call-name">어머님 · 아버님</h2>
+      <p id="inAppCallSub" class="inapp-call-sub">전화가 걸려왔어요...</p>
+    </div>
+    <div class="inapp-call-avatar-ring" id="inAppCallEmoji">
+      <img src="./avatars/parents.jpg" alt="부모님" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" />
+    </div>
+    <iframe
+      id="callIframe"
+      title="가족 음성 통화"
+      allow="microphone *; autoplay *; speaker-selection *; camera *"
+      style="display:none;width:100%;max-width:300px;height:64px;border-radius:16px;border:1px solid rgba(255,255,255,0.22);background:rgba(255,255,255,0.1);"
+    ></iframe>
+    <div id="inAppRingControls" class="inapp-call-controls hidden">
+      <div class="inapp-ring-row">
+        <div class="inapp-circle-wrap">
+          <button id="inAppDeclineBtn" class="inapp-circle-btn decline" type="button">📵</button>
+          <span class="inapp-circle-label">거절</span>
+        </div>
+        <div class="inapp-circle-wrap">
+          <button id="inAppAcceptBtn" class="inapp-circle-btn accept" type="button">📞</button>
+          <span class="inapp-circle-label">전화 받기</span>
+        </div>
+      </div>
+      <button id="inAppMuteToChatBtn" class="inapp-subtle-btn" type="button">벨만 끄고 채팅방 보기</button>
+    </div>
+    <div id="inAppConnectedControls" class="inapp-call-controls hidden">
+      <a id="inAppCallMapLink" class="inapp-map-link hidden" href="#" target="_blank" rel="noopener">📍 부모님 현재 위치 보기</a>
+      <div class="inapp-circle-wrap">
+        <button id="inAppHangupBtn" class="inapp-circle-btn hangup" type="button">📵</button>
+        <span class="inapp-circle-label">통화 종료</span>
+      </div>
+      <a id="inAppCallFallbackLink" class="inapp-subtle-btn" href="#" target="_blank" rel="noopener" style="text-decoration:underline;">소리가 안 들리면 외부 창으로 연결</a>
+    </div>
+  </div>
+
+  <!-- 프로필 & 사진 변경 & 수면 시간 설정 시트 (모바일용) -->
+  <div id="profileSheet" class="sheet-backdrop hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 class="sheet-title">👤 가족 프로필 · 수면 시간 설정</h2>
+        <button class="sheet-close" data-close="profileSheet" type="button">닫기</button>
+      </div>
+      <div id="mobileProfileHost"></div>
+    </div>
+  </div>
+
+  <!-- 1. 바쁨 답장 시트 -->
+  <div id="busySheet" class="sheet-backdrop hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 class="sheet-title">💼 일하는 중 — 전화 끊고 문자 보내기</h2>
+        <button class="sheet-close" data-close="busySheet" type="button">닫기</button>
+      </div>
+      <p class="sheet-note">문구를 누르면 부모님 폰 전화가 즉시 끊기고 큰 글씨 + 음성으로 전달됩니다.</p>
+      <button class="preset-btn" data-busy="지금 일하는 중이라 이따가 끝나고 전화드릴게요!">🏢 지금 일하는 중이라 이따가 끝나고 전화드릴게요!</button>
+      <button class="preset-btn" data-busy="지금 운전 중이라 도착해서 바로 전화드릴게요!">🚗 지금 운전 중이라 도착해서 바로 전화드릴게요!</button>
+      <button class="preset-btn" data-busy="잠깐 회의 중이에요. 30분 뒤에 전화드릴게요!">📋 잠깐 회의 중이에요. 30분 뒤에 전화드릴게요!</button>
+      <label class="field-label">직접 입력해서 보내기</label>
+      <input id="busyCustomInput" class="field-input" type="text" placeholder="예: 10분 뒤에 바로 전화할게요 엄마!" />
+      <button id="sendBusyCustomBtn" class="primary-full" type="button">전화 끊고 이 메시지 보내기</button>
+    </div>
+  </div>
+
+  <!-- 2. 택시 배차 차량번호 시트 -->
+  <div id="taxiSheet" class="sheet-backdrop hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 class="sheet-title">🚕 택시 차량번호 보내기</h2>
+        <button class="sheet-close" data-close="taxiSheet" type="button">닫기</button>
+      </div>
+      <p class="sheet-note">보내시면 부모님 노란색 택시 화면에 차량번호가 크게 뜨고 음성으로 안내됩니다!</p>
+      <label class="field-label">차량번호</label>
+      <input id="taxiPlateInput" class="field-input" type="text" placeholder="예: 12가 3456" />
+      <label class="field-label">도착 예정 시간</label>
+      <input id="taxiEtaInput" class="field-input" type="text" placeholder="예: 5분 뒤 도착 예정" value="5분 뒤 도착 예정" />
+      <button id="sendTaxiBtn" class="primary-full amber" type="button">🚕 부모님 화면에 차량번호 띄우기</button>
+    </div>
+  </div>
+
+  <!-- 3. 일정 관리 시트 -->
+  <div id="schedSheet" class="sheet-backdrop hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 class="sheet-title">📅 부모님 일정 관리</h2>
+        <button class="sheet-close" data-close="schedSheet" type="button">닫기</button>
+      </div>
+      <div id="schedList"></div>
+      <hr style="border:none;border-top:1.5px solid #ebe8f5;margin:14px 0;" />
+      <h3 style="margin:0 0 6px;font-family:var(--font-title);font-size:17px;font-weight:400;color:#7360f2;">새 일정 추가 (부모님 달력에 바로 반영)</h3>
+      <label class="field-label">일정 내용</label>
+      <input id="schedTitleInput" class="field-input" type="text" placeholder="예: 정형외과 진료" />
+      <div style="display:flex;gap:8px;">
+        <div style="flex:1;">
+          <label class="field-label">날짜</label>
+          <input id="schedDateInput" class="field-input" type="date" />
+        </div>
+        <div style="flex:1;">
+          <label class="field-label">시간</label>
+          <input id="schedTimeInput" class="field-input" type="time" value="14:00" />
+        </div>
+      </div>
+      <label class="field-label">종류</label>
+      <select id="schedCatInput" class="field-select">
+        <option value="hospital">🏥 병원</option>
+        <option value="insulin">💉 인슐린</option>
+        <option value="medicine">💊 약</option>
+        <option value="general">📌 일반 일정</option>
+      </select>
+      <button id="addSchedBtn" class="primary-full" type="button">📅 부모님 달력에 추가하기</button>
+    </div>
+  </div>
+
+  <!-- 5. 엄마 인슐린 · 아빠 약 시간표 시트 (달력 일정과 분리) -->
+  <div id="medSheet" class="sheet-backdrop hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 class="sheet-title">💊 엄마 인슐린 · 아빠 약 시간표</h2>
+        <button class="sheet-close" data-close="medSheet" type="button">닫기</button>
+      </div>
+      <p class="sheet-note">달력 일정과 따로 매일 반복되는 약·인슐린 시간표입니다. 추가하시면 부모님 폰과 실시간 연동되고 정해진 시간에 자동으로 큰 알림이 울려요!</p>
+      <div id="medList"></div>
+      <hr style="border:none;border-top:1.5px solid #ebe8f5;margin:14px 0;" />
+      <h3 style="margin:0 0 6px;font-family:var(--font-title);font-size:17px;font-weight:400;color:#7360f2;">새 약 · 인슐린 추가</h3>
+      <div style="display:flex;gap:8px;">
+        <div style="flex:1;">
+          <label class="field-label">대상</label>
+          <select id="medPersonInput" class="field-select">
+            <option value="mom">엄마</option>
+            <option value="dad">아빠</option>
+          </select>
+        </div>
+        <div style="flex:1;">
+          <label class="field-label">구분</label>
+          <select id="medKindInput" class="field-select">
+            <option value="insulin">💉 인슐린</option>
+            <option value="medicine">💊 약</option>
+          </select>
+        </div>
+      </div>
+      <label class="field-label">무슨 인슐린 / 약인지 (자세한 이름)</label>
+      <input id="medNameInput" class="field-input" type="text" placeholder="예: 노보래피드 속효성 인슐린, 아침 혈압약" />
+      <label class="field-label">용량 / 복용법 메모</label>
+      <input id="medDosageInput" class="field-input" type="text" placeholder="예: 10단위 식전, 식후 1알" />
+      <label class="field-label">매일 복용/투여 시간</label>
+      <input id="medTimeInput" class="field-input" type="time" value="08:00" />
+      <button id="addMedBtn" class="primary-full" type="button">💊 약 시간표에 추가하기</button>
+    </div>
+  </div>
+
+  <!-- 4. 큰 글씨 원격 알림 시트 -->
+  <div id="alertSheet" class="sheet-backdrop hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 class="sheet-title">⏰ 부모님 화면에 큰 알림 띄우기</h2>
+        <button class="sheet-close" data-close="alertSheet" type="button">닫기</button>
+      </div>
+      <p class="sheet-note">앨범 모드를 즉시 깨우고, 부모님 폰 전체 화면에 큰 글씨 + 음성 안내를 띄웁니다.</p>
+      <button class="preset-btn" data-alert-kind="insulin" data-alert-title="어머니, 인슐린 맞으실 시간이에요!" data-alert-body="맞으신 뒤 아래 확인 버튼을 눌러주세요.">💉 인슐린 시간 알림 보내기</button>
+      <button class="preset-btn" data-alert-kind="medicine" data-alert-title="아버지, 약 드실 시간이에요!" data-alert-body="약 드신 뒤 아래 확인 버튼을 눌러주세요.">💊 약 복용 시간 알림 보내기</button>
+      <label class="field-label">직접 알림 내용 입력</label>
+      <input id="alertTitleInput" class="field-input" type="text" placeholder="예: 30분 뒤에 병원 출발할 시간이에요!" />
+      <button id="sendAlertBtn" class="primary-full" type="button">⏰ 부모님 폰에 큰 알림 보내기</button>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import {
+      getFirestore,
+      collection,
+      doc,
+      addDoc,
+      getDocs,
+      setDoc,
+      onSnapshot,
+      query,
+      orderBy,
+      limit,
+      serverTimestamp,
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+    const FIREBASE_CONFIG = {
+      apiKey: "AIzaSyBT3gjOtCtIGd3C7wORIi1RbVRM-s_P0ls",
+      authDomain: "elder-care-app-204ba.firebaseapp.com",
+      projectId: "elder-care-app-204ba",
+      storageBucket: "elder-care-app-204ba.firebasestorage.app",
+      messagingSenderId: "394413976581",
+      appId: "1:394413976581:web:3991e46dad4404b195c06c",
+    };
+
+    const MEMBERS = [
+      { id: "yeseul", name: "예슬", defaultPhoto: "./avatars/yeseul.jpg", timeZone: "Pacific/Auckland", locationLabel: "뉴질랜드", sleepEnabled: true, sleepStartHour: 0, sleepEndHour: 8 },
+      { id: "bora", name: "보라", defaultPhoto: "./avatars/bora.jpg", timeZone: "Pacific/Auckland", locationLabel: "뉴질랜드", sleepEnabled: true, sleepStartHour: 0, sleepEndHour: 8 },
+      { id: "jaekwon", name: "재권", defaultPhoto: "./avatars/jaekwon.png", timeZone: "Australia/Sydney", locationLabel: "호주 시드니", sleepEnabled: true, sleepStartHour: 0, sleepEndHour: 8 },
+    ];
+
+    const TZ_OPTIONS = [
+      { tz: "Pacific/Auckland", label: "뉴질랜드" },
+      { tz: "Australia/Sydney", label: "호주 시드니" },
+      { tz: "Australia/Melbourne", label: "호주 멜버른" },
+      { tz: "Australia/Brisbane", label: "호주 브리즈번" },
+      { tz: "Asia/Seoul", label: "한국" },
+    ];
+
+    const FAMILY_ROOM_ID = "eldercare-family-k7m9p4x2";
+    const VAPID_PUBLIC_KEY = "BPCJU6OG7JkQ8H7PCi_I33z0hDP8uZDxoBJA34Me0j2RF2UZ0_bOW4uK-vNofbtvjanSIDDtFNEo7XLdjfAt_6g";
+    const PIN_SALT = "eldercare-pin-v1:";
+    const PIN_HASH = "a4a57cc6953804369e9c80dd9df12186485424a4ffd3d778c32d0677ae46eac7";
+    const LS_UNLOCK = "eldercare_pin_ok_v1";
+    const LS_USER_ID = "eldercare_member_id_v2";
+    const LS_RINGTONE_ON = "eldercare_voice_ringtone_on_v1";
+
+    const app = initializeApp(FIREBASE_CONFIG);
+    const db = getFirestore(app);
+    const $ = (id) => document.getElementById(id);
+
+    let currentMemberId = localStorage.getItem(LS_USER_ID) || "yeseul";
+    if (!MEMBERS.some((m) => m.id === currentMemberId)) currentMemberId = "yeseul";
+    let editingProfileId = currentMemberId;
+    let remoteProfiles = {};
+    let pinBuffer = "";
+    let currentSchedules = [];
+    let currentMedRoutines = [];
+    let lastChatItems = [];
+    let latestActiveCall = null;
+    let swRegistration = null;
+    let pushSubscribed = false;
+    let voiceRingtoneEnabled = localStorage.getItem(LS_RINGTONE_ON) !== "0";
+    let ringLoopTimer = null;
+    let isRingingNow = false;
+    let currentRingIsSos = false;
+    let ringAudioMom = null;
+    let ringAudioSos = null;
+    let mutedThisCall = false;
+    let previewAudio = null;
+    let inAppCallOpen = false;
+    let inAppCallRoomId = null;
+    let inAppCallSeconds = 0;
+    let inAppCallTimer = null;
+    let chatInitialLoaded = false;
+    let lastSeenChatId = null;
+
+    function playCuteMessageChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const now = ctx.currentTime;
+        // Cute short 2-note marimba/bell chime (E6 -> A6)
+        [
+          { freq: 1318.5, start: 0, dur: 0.14 },
+          { freq: 1760.0, start: 0.1, dur: 0.22 },
+        ].forEach((n) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(n.freq, now + n.start);
+          gain.gain.setValueAtTime(0.001, now + n.start);
+          gain.gain.exponentialRampToValueAtTime(0.2, now + n.start + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + n.start + n.dur);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + n.start);
+          osc.stop(now + n.start + n.dur + 0.02);
+        });
+        setTimeout(() => ctx.close().catch(() => {}), 500);
+      } catch {}
+    }
+
+    function formatCallTimer(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, "0");
+      const s = String(sec % 60).padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function updatePushBannerUI() {
+      const banner = $("pushBanner");
+      if (!banner) return;
+      if (pushSubscribed || Boolean(window.ReactNativeWebView)) {
+        banner.classList.add("hidden");
+        return;
+      }
+      const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+      const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+      banner.classList.remove("hidden");
+      if (isIOS && !isStandalone) {
+        $("pushBannerText").textContent = "📱 아이폰: Safari 공유(□↑) → '홈 화면에 추가' 후 열어야 꺼진 상태에서도 알림이 와요!";
+        $("pushBannerBtn").textContent = "확인";
+      } else {
+        $("pushBannerText").textContent = "🔔 앱을 꺼도 전화 알림을 받으려면 알림을 켜주세요!";
+        $("pushBannerBtn").textContent = "알림 켜기";
+      }
+    }
+
+    let incomingRingData = null;
+
+    function showIncomingCallScreen(data) {
+      if (!data || inAppCallOpen) return;
+      incomingRingData = data;
+      const isSos = Boolean(data.isEmergency);
+      const overlay = $("inAppCallOverlay");
+      overlay.className = isSos ? "inapp-call-overlay sos ringing" : "inapp-call-overlay ringing";
+      $("inAppCallBadge").textContent = isSos ? "🚨 긴급 SOS 전화" : "📞 오늘의 안부 보이스톡";
+      $("inAppCallTitle").textContent = isSos ? "긴급 호출" : "어머님 · 아버님";
+      $("inAppCallEmoji").innerHTML = isSos
+        ? "🚨"
+        : '<img src="./avatars/parents.jpg" alt="부모님" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" />';
+      $("inAppCallSub").textContent = isSos
+        ? "긴급 통화가 걸려왔어요! 바로 받아주세요"
+        : `${data.contactName || "가족"}님에게 전화가 걸려왔어요...`;
+      $("callIframe").style.display = "none";
+      $("inAppRingControls").classList.remove("hidden");
+      $("inAppConnectedControls").classList.add("hidden");
+    }
+
+    function notifyNativeMember() {
+      try {
+        if (window.ReactNativeWebView) {
+          window.ReactNativeWebView.postMessage(JSON.stringify({ type: "memberChanged", memberId: currentMemberId }));
+        }
+      } catch {}
+    }
+
+    async function startCallToParent() {
+      if (inAppCallOpen) return;
+      const roomId = `ecparent${Date.now().toString(36)}`;
+      const safeId = currentMemberId.replace(/[^a-zA-Z0-9]/g, "") || "family";
+      const parentUrl = `https://vdo.ninja/?room=${roomId}&push=parent&autostart&miconly&noheader&cleanoutput`;
+      const familyJoinUrl = `https://vdo.ninja/?room=${roomId}&push=${encodeURIComponent(safeId)}&autostart&miconly&noheader`;
+      const callerName = currentMemberName();
+      const nowMs = Date.now();
+
+      openInAppCall(familyJoinUrl, "어머님 · 아버님", false, roomId, null, true);
+      $("inAppCallBadge").textContent = "📞 부모님께 전화 거는 중...";
+      $("inAppCallSub").textContent = "부모님이 [받기] 버튼을 누르면 바로 연결됩니다";
+
+      try {
+        await Promise.all([
+          setDoc(
+            doc(db, "families", FAMILY_ROOM_ID, "state", "activeCall"),
+            {
+              active: true,
+              status: "ringing",
+              direction: "toParent",
+              isEmergency: false,
+              roomId,
+              parentUrl,
+              familyJoinUrl,
+              callerId: currentMemberId,
+              callerName,
+              startedAtMs: nowMs,
+              updatedAt: serverTimestamp(),
+            },
+            { merge: true }
+          ),
+          addDoc(collection(db, "families", FAMILY_ROOM_ID, "chat"), {
+            sender: callerName,
+            senderId: currentMemberId,
+            role: "family",
+            kind: "call_to_parent",
+            text: `📞 ${callerName}님이 부모님께 전화를 걸고 있어요`,
+            createdAtMs: nowMs,
+            createdAt: serverTimestamp(),
+          }),
+        ]);
+      } catch {
+        showToast("전화 연결 요청에 실패했어요. 다시 시도해 주세요.");
+      }
+    }
+
+    function openInAppCall(url, title, isSos, roomId, kakaoMapUrl, isOutgoingToParent = false) {
+      if (!url) return;
+      mutedThisCall = true;
+      incomingRingData = null;
+      stopVoiceRingLoop(false);
+      inAppCallOpen = true;
+      inAppCallRoomId = roomId || null;
+      inAppCallSeconds = 0;
+
+      const overlay = $("inAppCallOverlay");
+      overlay.className = isSos ? "inapp-call-overlay sos connected" : "inapp-call-overlay connected";
+      $("inAppCallTitle").textContent = title || "어머님 · 아버님";
+      $("inAppCallEmoji").innerHTML = isSos
+        ? "🚨"
+        : '<img src="./avatars/parents.jpg" alt="부모님" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" />';
+      $("inAppCallSub").textContent = "편하게 말씀하세요 · 마이크 허용이 뜨면 눌러주세요";
+      $("inAppCallBadge").textContent = isSos ? "🚨 긴급 통화 중 · 00:00" : "🟢 통화 중 · 00:00";
+
+      $("inAppRingControls").classList.add("hidden");
+      $("inAppConnectedControls").classList.remove("hidden");
+
+      const mapLink = $("inAppCallMapLink");
+      if (kakaoMapUrl) {
+        mapLink.href = kakaoMapUrl;
+        mapLink.classList.remove("hidden");
+      } else {
+        mapLink.classList.add("hidden");
+      }
+
+      const iframeEl = $("callIframe");
+      const fallbackLink = $("inAppCallFallbackLink");
+      if (fallbackLink) fallbackLink.href = url;
+      if (iframeEl) {
+        iframeEl.style.display = "block";
+        iframeEl.src = url;
+      }
+      clearInterval(inAppCallTimer);
+      inAppCallTimer = setInterval(() => {
+        inAppCallSeconds += 1;
+        $("inAppCallBadge").textContent = `${isSos ? "🚨 긴급 통화 중" : "🟢 통화 중"} · ${formatCallTimer(inAppCallSeconds)}`;
+      }, 1000);
+
+      if (!isOutgoingToParent) {
+        setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "state", "activeCall"),
+          { status: "connected", answeredBy: currentMemberName(), updatedAt: serverTimestamp() },
+          { merge: true }
+        ).catch(() => {});
+        if (latestActiveCall) {
+          latestActiveCall = { ...latestActiveCall, status: "connected", answeredBy: currentMemberName() };
+        }
+      }
+      const strip = $("liveCallStrip");
+      if (strip) {
+        strip.classList.add("hidden");
+        strip.innerHTML = "";
+      }
+      if (lastChatItems.length) renderChat(lastChatItems);
+    }
+
+    function closeInAppCall(notifyRemote = true) {
+      if (!inAppCallOpen) return;
+      const endedSec = inAppCallSeconds;
+      inAppCallOpen = false;
+      inAppCallRoomId = null;
+      clearInterval(inAppCallTimer);
+      inAppCallTimer = null;
+      $("callIframe").src = "about:blank";
+      $("inAppCallOverlay").classList.add("hidden");
+      stopVoiceRingLoop(true);
+
+      if (notifyRemote) {
+        const nowMs = Date.now();
+        setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "state", "activeCall"),
+          {
+            active: false,
+            status: "ended",
+            endedAtMs: nowMs,
+            endedBy: currentMemberName(),
+            updatedAt: serverTimestamp(),
+          },
+          { merge: true }
+        ).catch(() => {});
+        addDoc(collection(db, "families", FAMILY_ROOM_ID, "chat"), {
+          sender: currentMemberName(),
+          senderId: currentMemberId,
+          role: "family",
+          kind: "call_ended",
+          text: `📵 ${currentMemberName()}님이 통화를 종료했어요 (${formatCallTimer(endedSec)})`,
+          createdAtMs: nowMs,
+          createdAt: serverTimestamp(),
+        }).catch(() => {});
+      }
+      showToast("통화가 종료되었어요");
+    }
+
+    window.__answerIncomingCallFromPush = function (url) {
+      if (!url) return;
+      const d = latestActiveCall && latestActiveCall.active ? latestActiveCall : null;
+      const isSos = Boolean(d && d.isEmergency);
+      openInAppCall(
+        url,
+        isSos ? "긴급 단체 통화" : "어머님 · 아버님",
+        isSos,
+        d ? d.roomId : null,
+        d ? d.kakaoMapUrl : null
+      );
+    };
+
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.addEventListener("message", (event) => {
+        if (event.data && event.data.type === "answerCallFromPush" && event.data.url) {
+          window.__answerIncomingCallFromPush(event.data.url);
+        }
+      });
+    }
+
+    $("inAppHangupBtn").addEventListener("click", () => closeInAppCall(true));
+    $("inAppAcceptBtn").addEventListener("click", () => {
+      const d = incomingRingData || latestActiveCall;
+      if (!d || !d.familyJoinUrl) return;
+      openInAppCall(
+        d.familyJoinUrl,
+        d.isEmergency ? "긴급 단체 통화" : "어머님 · 아버님",
+        Boolean(d.isEmergency),
+        d.roomId,
+        d.kakaoMapUrl
+      );
+    });
+    $("inAppDeclineBtn").addEventListener("click", () => {
+      mutedThisCall = true;
+      incomingRingData = null;
+      stopVoiceRingLoop(false);
+      $("inAppCallOverlay").classList.add("hidden");
+      openSheet("busySheet");
+    });
+    $("inAppMuteToChatBtn").addEventListener("click", () => {
+      mutedThisCall = true;
+      incomingRingData = null;
+      stopVoiceRingLoop(false);
+      $("inAppCallOverlay").classList.add("hidden");
+    });
+    $("pushBannerBtn").addEventListener("click", enableWebPushOnThisDevice);
+    window.addEventListener("pagehide", () => {
+      if (inAppCallOpen) closeInAppCall(true);
+    });
+
+    try {
+      ringAudioMom = new Audio("./audio/cute-ringtone.wav");
+      ringAudioMom.preload = "auto";
+      ringAudioSos = new Audio("./audio/sos-ringtone.wav");
+      ringAudioSos.preload = "auto";
+    } catch {}
+
+    // Unlock audio on first user interaction so browser allows voice ringtone playback
+    function unlockAudioOnce() {
+      [ringAudioMom, ringAudioSos].forEach((a) => {
+        if (!a) return;
+        try {
+          a.muted = true;
+          const p = a.play();
+          if (p && p.then) {
+            p.then(() => {
+              a.pause();
+              a.currentTime = 0;
+              a.muted = false;
+            }).catch(() => {
+              a.muted = false;
+            });
+          } else {
+            a.muted = false;
+          }
+        } catch {}
+      });
+    }
+    window.addEventListener("pointerdown", unlockAudioOnce, { once: true });
+    window.addEventListener("keydown", unlockAudioOnce, { once: true });
+
+    function speakFallbackRing(isSos) {
+      // Cute Web Audio chiptune chime fallback if <audio> playback is blocked
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      try {
+        const ctx = new AudioCtx();
+        const notes = isSos ? [1046.5, 783.99, 1046.5, 1318.5] : [659.25, 783.99, 1046.5, 1318.5];
+        notes.forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "triangle";
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.18, ctx.currentTime + i * 0.16);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.16 + 0.15);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + i * 0.16);
+          osc.stop(ctx.currentTime + i * 0.16 + 0.16);
+        });
+      } catch {}
+    }
+
+    function playOneRingCycle() {
+      if (!isRingingNow || !voiceRingtoneEnabled || mutedThisCall) return;
+      const audio = currentRingIsSos ? ringAudioSos : ringAudioMom;
+      if (audio) {
+        try {
+          audio.currentTime = 0;
+          const p = audio.play();
+          if (p && p.catch) {
+            p.catch(() => speakFallbackRing(currentRingIsSos));
+          }
+        } catch {
+          speakFallbackRing(currentRingIsSos);
+        }
+      } else {
+        speakFallbackRing(currentRingIsSos);
+      }
+    }
+
+    function startVoiceRingLoop(isSos) {
+      if (isRingingNow && currentRingIsSos === isSos) return;
+      stopVoiceRingLoop(false);
+      isRingingNow = true;
+      currentRingIsSos = Boolean(isSos);
+      if (!mutedThisCall && voiceRingtoneEnabled) {
+        playOneRingCycle();
+        ringLoopTimer = setInterval(playOneRingCycle, 4200);
+      }
+    }
+
+    function stopVoiceRingLoop(resetMute = true) {
+      isRingingNow = false;
+      if (ringLoopTimer) {
+        clearInterval(ringLoopTimer);
+        ringLoopTimer = null;
+      }
+      if (resetMute) mutedThisCall = false;
+      [ringAudioMom, ringAudioSos].forEach((a) => {
+        if (!a) return;
+        try {
+          a.pause();
+          a.currentTime = 0;
+        } catch {}
+      });
+      if ("speechSynthesis" in window) {
+        try { window.speechSynthesis.cancel(); } catch {}
+      }
+    }
+
+    function urlBase64ToUint8Array(base64String) {
+      const padding = "=".repeat((4 - (base64String.length % 4)) % 4);
+      const base64 = (base64String + padding).replace(/-/g, "+").replace(/_/g, "/");
+      const rawData = atob(base64);
+      const outputArray = new Uint8Array(rawData.length);
+      for (let i = 0; i < rawData.length; ++i) {
+        outputArray[i] = rawData.charCodeAt(i);
+      }
+      return outputArray;
+    }
+
+    async function hashEndpoint(endpoint) {
+      const buf = new TextEncoder().encode(endpoint);
+      const digest = await crypto.subtle.digest("SHA-256", buf);
+      return Array.from(new Uint8Array(digest)).slice(0, 16).map((b) => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    async function syncCurrentDevicePushMember(subObj) {
+      try {
+        const reg = swRegistration || (await navigator.serviceWorker?.getRegistration?.());
+        const sub = subObj || (await reg?.pushManager?.getSubscription?.());
+        if (!sub) return;
+        const json = sub.toJSON();
+        if (!json || !json.endpoint || !json.keys) return;
+        const docId = await hashEndpoint(json.endpoint);
+        await setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "pushSubs", docId),
+          {
+            endpoint: json.endpoint,
+            keys: json.keys,
+            memberId: currentMemberId,
+            memberName: currentMemberName(),
+            updatedAtMs: Date.now(),
+            updatedAt: serverTimestamp(),
+          },
+          { merge: true }
+        );
+      } catch {}
+    }
+
+    async function initServiceWorkerAndPush() {
+      if (!("serviceWorker" in navigator)) return;
+      try {
+        swRegistration = await navigator.serviceWorker.register("./sw.js");
+        if (swRegistration.pushManager) {
+          const existing = await swRegistration.pushManager.getSubscription();
+          pushSubscribed = Boolean(existing);
+          if (existing) syncCurrentDevicePushMember(existing);
+          updatePushBannerUI();
+          mountProfilePanels();
+        }
+      } catch {
+        updatePushBannerUI();
+      }
+    }
+
+    async function enableWebPushOnThisDevice() {
+      const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+      const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+      if (isIOS && !isStandalone) {
+        showToast("아이폰은 하단 공유(□↑) → 홈 화면에 추가 후 켜주세요!");
+        return;
+      }
+      if (!("serviceWorker" in navigator) || !("PushManager" in window)) {
+        showToast("이 브라우저는 웹 푸시를 지원하지 않아요.");
+        return;
+      }
+      try {
+        const perm = await Notification.requestPermission();
+        if (perm !== "granted") {
+          showToast("알림 권한이 거부되었어요. 브라우저 설정에서 허용해 주세요.");
+          return;
+        }
+        const reg = swRegistration || (await navigator.serviceWorker.register("./sw.js"));
+        swRegistration = reg;
+        await navigator.serviceWorker.ready;
+        const sub = await reg.pushManager.subscribe({
+          userVisibleOnly: true,
+          applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY),
+        });
+        const json = sub.toJSON();
+        const docId = await hashEndpoint(json.endpoint);
+        await setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "pushSubs", docId),
+          {
+            endpoint: json.endpoint,
+            keys: json.keys,
+            memberId: currentMemberId,
+            memberName: currentMemberName(),
+            updatedAtMs: Date.now(),
+            updatedAt: serverTimestamp(),
+          },
+          { merge: true }
+        );
+        pushSubscribed = true;
+        updatePushBannerUI();
+        mountProfilePanels();
+        showToast("🔔 이 폰 푸시 알림이 켜졌어요! (ntfy 없이 작동)");
+      } catch (err) {
+        showToast("푸시 알림 등록 실패. 다시 시도해 주세요.");
+      }
+    }
+
+    initServiceWorkerAndPush();
+
+    function getMember(idOrName) {
+      const base =
+        MEMBERS.find((m) => m.id === idOrName || m.name === idOrName) || MEMBERS[0];
+      const ov = remoteProfiles[base.id] || {};
+      return {
+        ...base,
+        photo: ov.photoDataUrl || base.defaultPhoto,
+        timeZone: ov.timeZone || base.timeZone,
+        locationLabel: ov.locationLabel || base.locationLabel,
+        sleepEnabled: ov.sleepEnabled !== undefined ? ov.sleepEnabled : base.sleepEnabled,
+        sleepStartHour: typeof ov.sleepStartHour === "number" ? ov.sleepStartHour : base.sleepStartHour,
+        sleepEndHour: typeof ov.sleepEndHour === "number" ? ov.sleepEndHour : base.sleepEndHour,
+      };
+    }
+
+    function currentMemberName() {
+      return getMember(currentMemberId).name;
+    }
+
+    function showToast(msg) {
+      const t = $("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => t.classList.remove("show"), 2600);
+    }
+
+    function todayKeyLocal() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+
+    function formatDateHeader(ms) {
+      const d = new Date(ms || Date.now());
+      const days = ["일", "월", "화", "수", "목", "금", "토"];
+      const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      if (key === todayKeyLocal()) return `오늘 · ${d.getMonth() + 1}월 ${d.getDate()}일 (${days[d.getDay()]})`;
+      return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 (${days[d.getDay()]})`;
+    }
+
+    function formatKoTime(ms) {
+      if (!ms) return "";
+      const d = new Date(ms);
+      const h = d.getHours();
+      const m = String(d.getMinutes()).padStart(2, "0");
+      return `${h >= 12 ? "오후" : "오전"} ${h % 12 || 12}:${m}`;
+    }
+
+    function formatHourKo(h) {
+      if (h === 0) return "밤 12시";
+      if (h < 12) return `오전 ${h}시`;
+      if (h === 12) return "낮 12시";
+      return `오후 ${h - 12}시`;
+    }
+
+    function formatLocalTimeNow(timeZone) {
+      try {
+        return new Intl.DateTimeFormat("ko-KR", {
+          timeZone,
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: true,
+        }).format(new Date());
+      } catch {
+        return "";
+      }
+    }
+
+    async function sha256Hex(str) {
+      const buf = new TextEncoder().encode(str);
+      const digest = await crypto.subtle.digest("SHA-256", buf);
+      return Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    function updateAvatarNodes() {
+      const me = getMember(currentMemberId);
+      $("topUserText").textContent = me.name;
+      $("topUserImg").src = me.photo;
+      document.querySelectorAll("[data-av]").forEach((img) => {
+        img.src = getMember(img.dataset.av).photo;
+      });
+      document.querySelectorAll("#lockMemberRow .member-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.id === currentMemberId);
+      });
+      try {
+        if (window.ReactNativeWebView && window.ReactNativeWebView.postMessage) {
+          window.ReactNativeWebView.postMessage(JSON.stringify({ type: "memberChanged", memberId: currentMemberId }));
+        }
+      } catch {}
+    }
+
+    // Build reusable Profile + Photo + Sleep Settings UI (mounted in Desktop sidebar or Mobile sheet)
+    function buildProfileContent() {
+      const m = getMember(editingProfileId);
+      const wrap = document.createElement("div");
+
+      // Member switcher (switch active user OR edit sibling profile)
+      const switcher = document.createElement("div");
+      switcher.className = "member-row";
+      for (const base of MEMBERS) {
+        const info = getMember(base.id);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = base.id === editingProfileId ? "member-btn active" : "member-btn";
+        const img = document.createElement("img");
+        img.src = info.photo;
+        img.alt = "";
+        btn.append(img, document.createTextNode(info.name));
+        btn.addEventListener("click", () => {
+          editingProfileId = base.id;
+          currentMemberId = base.id;
+          localStorage.setItem(LS_USER_ID, currentMemberId);
+          updateAvatarNodes();
+          mountProfilePanels();
+          if (lastChatItems.length) renderChat(lastChatItems);
+          syncCurrentDevicePushMember();
+          if (window.ReactNativeWebView) {
+            window.ReactNativeWebView.postMessage(JSON.stringify({ type: "memberChanged", memberId: currentMemberId }));
+          }
+          showToast(`${info.name}님 프로필로 전환했어요`);
+        });
+        switcher.appendChild(btn);
+      }
+      wrap.appendChild(switcher);
+
+      // Hero avatar + photo upload
+      const hero = document.createElement("div");
+      hero.className = "profile-hero";
+
+      const bigWrap = document.createElement("div");
+      bigWrap.className = "profile-big-wrap";
+      const bigImg = document.createElement("img");
+      bigImg.className = "profile-big-img";
+      bigImg.src = m.photo;
+      bigImg.alt = m.name;
+
+      const camBadge = document.createElement("button");
+      camBadge.type = "button";
+      camBadge.className = "photo-edit-badge";
+      camBadge.textContent = "📷";
+      camBadge.title = "프로필 사진 변경";
+      camBadge.addEventListener("click", () => $("photoFileInput").click());
+      bigWrap.append(bigImg, camBadge);
+
+      const h3 = document.createElement("h3");
+      h3.className = "profile-name";
+      h3.textContent = m.name;
+
+      const sub = document.createElement("div");
+      sub.className = "profile-local-time";
+      sub.textContent = `${m.locationLabel} 현재 시각 · ${formatLocalTimeNow(m.timeZone)}`;
+
+      const changeBtn = document.createElement("button");
+      changeBtn.type = "button";
+      changeBtn.className = "photo-change-btn";
+      changeBtn.textContent = "📷 내 사진 바꾸기 (부모님 폰에도 반영!)";
+      changeBtn.addEventListener("click", () => $("photoFileInput").click());
+
+      hero.append(bigWrap, h3, sub, changeBtn);
+      wrap.appendChild(hero);
+
+      // Sleep time settings section
+      const sec = document.createElement("div");
+      sec.className = "setting-section";
+
+      const secTitle = document.createElement("h4");
+      secTitle.className = "section-title";
+      secTitle.textContent = "🌙 잠자는 시간 전화 차단 설정";
+
+      const toggleRow = document.createElement("div");
+      toggleRow.className = "toggle-row";
+      const tLabel = document.createElement("span");
+      tLabel.className = "toggle-label";
+      tLabel.textContent = "자는 시간엔 전화 안 울리게 하기";
+
+      const swLabel = document.createElement("label");
+      swLabel.className = "switch";
+      const swInput = document.createElement("input");
+      swInput.type = "checkbox";
+      swInput.checked = Boolean(m.sleepEnabled);
+      const swSlider = document.createElement("span");
+      swSlider.className = "slider";
+      swLabel.append(swInput, swSlider);
+      toggleRow.append(tLabel, swLabel);
+
+      const tzLabel = document.createElement("label");
+      tzLabel.className = "field-label";
+      tzLabel.textContent = "사는 지역 (시간대)";
+      const tzSelect = document.createElement("select");
+      tzSelect.className = "field-select";
+      for (const opt of TZ_OPTIONS) {
+        const o = document.createElement("option");
+        o.value = opt.tz;
+        o.textContent = opt.label;
+        if (opt.tz === m.timeZone) o.selected = true;
+        tzSelect.appendChild(o);
+      }
+
+      const timeRow = document.createElement("div");
+      timeRow.style.cssText = "display:flex;gap:8px;";
+
+      const startBox = document.createElement("div");
+      startBox.style.flex = "1";
+      const startLbl = document.createElement("label");
+      startLbl.className = "field-label";
+      startLbl.textContent = "취침 시작";
+      const startSel = document.createElement("select");
+      startSel.className = "field-select";
+      for (let h = 0; h < 24; h++) {
+        const o = document.createElement("option");
+        o.value = String(h);
+        o.textContent = formatHourKo(h);
+        if (h === m.sleepStartHour) o.selected = true;
+        startSel.appendChild(o);
+      }
+      startBox.append(startLbl, startSel);
+
+      const endBox = document.createElement("div");
+      endBox.style.flex = "1";
+      const endLbl = document.createElement("label");
+      endLbl.className = "field-label";
+      endLbl.textContent = "일어나는 시각";
+      const endSel = document.createElement("select");
+      endSel.className = "field-select";
+      for (let h = 0; h < 24; h++) {
+        const o = document.createElement("option");
+        o.value = String(h);
+        o.textContent = formatHourKo(h);
+        if (h === m.sleepEndHour) o.selected = true;
+        endSel.appendChild(o);
+      }
+      endBox.append(endLbl, endSel);
+      timeRow.append(startBox, endBox);
+
+      const hint = document.createElement("p");
+      hint.style.cssText = "font-size:12.5px;color:#6e6a85;margin:10px 0 0;line-height:1.45;";
+      hint.textContent = "※ 저장하면 부모님 폰의 [🌙 자는 시간]에 바로 적용돼요. 🚨 긴급 버튼은 항상 연결됩니다.";
+
+      const saveBtn = document.createElement("button");
+      saveBtn.type = "button";
+      saveBtn.className = "primary-full";
+      saveBtn.textContent = "💾 수면 시간 저장하기";
+      saveBtn.addEventListener("click", async () => {
+        const tzObj = TZ_OPTIONS.find((t) => t.tz === tzSelect.value) || TZ_OPTIONS[0];
+        await saveMemberProfile(m.id, {
+          sleepEnabled: swInput.checked,
+          timeZone: tzObj.tz,
+          locationLabel: tzObj.label,
+          sleepStartHour: Number(startSel.value),
+          sleepEndHour: Number(endSel.value),
+        });
+        showToast(`${m.name}님 수면 시간을 저장했어요!`);
+      });
+
+      sec.append(secTitle, toggleRow, tzLabel, tzSelect, timeRow, hint, saveBtn);
+      wrap.appendChild(sec);
+
+      // Voice Ringtone & Web Push (no ntfy needed) section
+      const notifSec = document.createElement("div");
+      notifSec.className = "setting-section";
+
+      const notifTitle = document.createElement("h4");
+      notifTitle.className = "section-title";
+      notifTitle.textContent = "🔔 알림 & 귀여운 게임 벨소리";
+
+      const ringToggleRow = document.createElement("div");
+      ringToggleRow.className = "toggle-row";
+      const rLabel = document.createElement("span");
+      rLabel.className = "toggle-label";
+      rLabel.textContent = "전화 올 때 멜로디 반복 재생";
+      const rSwLabel = document.createElement("label");
+      rSwLabel.className = "switch";
+      const rSwInput = document.createElement("input");
+      rSwInput.type = "checkbox";
+      rSwInput.checked = voiceRingtoneEnabled;
+      rSwInput.addEventListener("change", () => {
+        voiceRingtoneEnabled = rSwInput.checked;
+        localStorage.setItem(LS_RINGTONE_ON, voiceRingtoneEnabled ? "1" : "0");
+        if (!voiceRingtoneEnabled) stopVoiceRingLoop(false);
+        showToast(voiceRingtoneEnabled ? "🎵 귀여운 벨소리 ON" : "벨소리 OFF");
+      });
+      const rSwSlider = document.createElement("span");
+      rSwSlider.className = "slider";
+      rSwLabel.append(rSwInput, rSwSlider);
+      ringToggleRow.append(rLabel, rSwLabel);
+
+      const previewRow = document.createElement("div");
+      previewRow.style.cssText = "display:flex;gap:8px;margin-top:8px;";
+      const previewBtn = document.createElement("button");
+      previewBtn.type = "button";
+      previewBtn.className = "photo-change-btn";
+      previewBtn.style.cssText = "flex:1;margin-top:0;";
+      previewBtn.textContent = "🎵 미리 듣기";
+      previewBtn.addEventListener("click", () => {
+        try {
+          if (previewAudio) {
+            previewAudio.pause();
+            previewAudio.currentTime = 0;
+          }
+          previewAudio = new Audio("./audio/cute-ringtone.wav");
+          previewAudio.play().catch(() => speakFallbackRing(false));
+        } catch {
+          speakFallbackRing(false);
+        }
+      });
+
+      const dlLink = document.createElement("a");
+      dlLink.href = "./audio/cute-ringtone.wav";
+      dlLink.download = "귀여운_전화벨소리.wav";
+      dlLink.className = "photo-change-btn";
+      dlLink.style.cssText = "flex:1;margin-top:0;text-align:center;text-decoration:none;";
+      dlLink.textContent = "📥 벨소리 받기";
+      previewRow.append(previewBtn, dlLink);
+
+      const pushBtn = document.createElement("button");
+      pushBtn.type = "button";
+      pushBtn.className = "primary-full";
+      pushBtn.style.marginTop = "12px";
+      pushBtn.style.background = pushSubscribed ? "#10b981" : "#7360f2";
+      pushBtn.textContent = pushSubscribed
+        ? "✅ 이 폰 웹 푸시 알림 켜짐 (ntfy 없이)"
+        : "🔔 이 폰 푸시 알림 켜기 (ntfy 없이)";
+      pushBtn.addEventListener("click", enableWebPushOnThisDevice);
+
+      const pushHint = document.createElement("p");
+      pushHint.style.cssText = "font-size:12px;color:#6e6a85;margin:8px 0 0;line-height:1.45;";
+      pushHint.textContent = "※ 대화방을 열어두면 귀여운 8비트 멜로디가 반복 재생돼요. 아이폰은 [홈 화면에 추가]한 뒤 위 버튼을 눌러주세요!";
+
+      notifSec.append(notifTitle, ringToggleRow, previewRow, pushBtn, pushHint);
+      wrap.appendChild(notifSec);
+      return wrap;
+    }
+
+    function mountProfilePanels() {
+      const desktop = $("desktopProfileHost");
+      const mobile = $("mobileProfileHost");
+      if (window.innerWidth >= 860) {
+        desktop.innerHTML = "";
+        desktop.appendChild(buildProfileContent());
+      } else {
+        desktop.innerHTML = "";
+      }
+      mobile.innerHTML = "";
+      mobile.appendChild(buildProfileContent());
+    }
+
+    window.addEventListener("resize", mountProfilePanels);
+
+    async function saveMemberProfile(memberId, partial) {
+      const prev = remoteProfiles[memberId] || {};
+      const merged = { ...prev, ...partial, updatedAtMs: Date.now() };
+      remoteProfiles = { ...remoteProfiles, [memberId]: merged };
+      updateAvatarNodes();
+      mountProfilePanels();
+      if (lastChatItems.length) renderChat(lastChatItems);
+      await setDoc(
+        doc(db, "families", FAMILY_ROOM_ID, "profiles", "members"),
+        { [memberId]: merged, updatedAt: serverTimestamp() },
+        { merge: true }
+      );
+    }
+
+    // Client-side square crop + JPEG resize (240x240, ~20KB) for instant photo change
+    function compressImageToDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            const size = 240;
+            const canvas = document.createElement("canvas");
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext("2d");
+            const minSide = Math.min(img.width, img.height);
+            const sx = (img.width - minSide) / 2;
+            const sy = (img.height - minSide) / 2;
+            ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, size, size);
+            resolve(canvas.toDataURL("image/jpeg", 0.78));
+          };
+          img.onerror = reject;
+          img.src = reader.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    $("photoFileInput").addEventListener("change", async (e) => {
+      const file = e.target.files && e.target.files[0];
+      e.target.value = "";
+      if (!file) return;
+      try {
+        showToast("사진을 바꾸는 중이에요...");
+        const dataUrl = await compressImageToDataUrl(file);
+        await saveMemberProfile(editingProfileId, { photoDataUrl: dataUrl });
+        showToast(`${getMember(editingProfileId).name}님 사진을 바꿨어요! 부모님 폰에도 반영돼요`);
+      } catch {
+        showToast("사진 저장에 실패했어요. 다시 시도해 주세요.");
+      }
+    });
+
+    // Lock screen PIN
+    function renderPinDots() {
+      const dots = $("pinDots").children;
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].classList.toggle("filled", i < pinBuffer.length);
+      }
+    }
+
+    async function checkPin() {
+      const hash = await sha256Hex(PIN_SALT + pinBuffer);
+      if (hash === PIN_HASH) {
+        localStorage.setItem(LS_UNLOCK, "1");
+        localStorage.setItem(LS_USER_ID, currentMemberId);
+        $("lockScreen").classList.add("hidden");
+        $("pinError").textContent = "";
+        startRealtimeListeners();
+      } else {
+        $("pinError").textContent = "비밀번호가 틀렸어요. 다시 눌러주세요.";
+        pinBuffer = "";
+        renderPinDots();
+      }
+    }
+
+    document.querySelectorAll("#lockMemberRow .member-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentMemberId = btn.dataset.id;
+        editingProfileId = currentMemberId;
+        localStorage.setItem(LS_USER_ID, currentMemberId);
+        updateAvatarNodes();
+        syncCurrentDevicePushMember();
+        if (window.ReactNativeWebView) {
+          window.ReactNativeWebView.postMessage(JSON.stringify({ type: "memberChanged", memberId: currentMemberId }));
+        }
+      });
+    });
+
+    document.querySelectorAll(".num-key[data-num]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (pinBuffer.length >= 4) return;
+        pinBuffer += btn.dataset.num;
+        $("pinError").textContent = "";
+        renderPinDots();
+        if (pinBuffer.length === 4) checkPin();
+      });
+    });
+    $("pinClear").addEventListener("click", () => {
+      pinBuffer = "";
+      $("pinError").textContent = "";
+      renderPinDots();
+    });
+    $("pinBack").addEventListener("click", () => {
+      pinBuffer = pinBuffer.slice(0, -1);
+      renderPinDots();
+    });
+
+    function openSheet(id) { $(id).classList.remove("hidden"); }
+    function closeSheet(id) { $(id).classList.add("hidden"); }
+
+    document.querySelectorAll("[data-close]").forEach((btn) => {
+      btn.addEventListener("click", () => closeSheet(btn.dataset.close));
+    });
+    document.querySelectorAll(".sheet-backdrop").forEach((bg) => {
+      bg.addEventListener("click", (e) => {
+        if (e.target === bg) bg.classList.add("hidden");
+      });
+    });
+
+    const openProfile = () => {
+      editingProfileId = currentMemberId;
+      mountProfilePanels();
+      openSheet("profileSheet");
+    };
+    $("openProfileBtn").addEventListener("click", openProfile);
+    $("openProfileLeft").addEventListener("click", openProfile);
+    $("openProfileChipBtn").addEventListener("click", openProfile);
+    $("callParentTopBtn").addEventListener("click", startCallToParent);
+    $("openMedTopBtn").addEventListener("click", () => openSheet("medSheet"));
+    $("openMedChipBtn").addEventListener("click", () => openSheet("medSheet"));
+    $("openSchedTopBtn").addEventListener("click", () => openSheet("schedSheet"));
+    $("openBusyBtn").addEventListener("click", () => openSheet("busySheet"));
+    $("openTaxiBtn").addEventListener("click", () => openSheet("taxiSheet"));
+    $("openAlertBtn").addEventListener("click", () => openSheet("alertSheet"));
+    $("schedDateInput").value = todayKeyLocal();
+
+    function renderLiveCallStrip(data) {
+      latestActiveCall = data || null;
+      if (lastChatItems.length) renderChat(lastChatItems);
+      const strip = $("liveCallStrip");
+      if (inAppCallOpen && data && (data.active === false || data.status === "ended")) {
+        closeInAppCall(false);
+      }
+      const isSos = Boolean(data && data.isEmergency);
+      const isToParent = Boolean(data && data.direction === "toParent");
+      const isConnected = Boolean(data && data.status === "connected");
+      const isForMe = Boolean(data && data.active && !isToParent && (isSos || !data.contactId || data.contactId === currentMemberId));
+      if (isToParent && data && data.active) {
+        stopVoiceRingLoop(false);
+        if (inAppCallOpen && isConnected) {
+          $("inAppCallSub").textContent = "부모님이 전화를 받으셨어요 · 편하게 말씀하세요";
+        }
+        strip.className = "live-strip";
+        strip.innerHTML = "";
+        const top = document.createElement("div");
+        top.className = "live-strip-top";
+        top.textContent = isConnected
+          ? `🟢 ${data.callerName || "가족"}님이 부모님과 통화 중이에요`
+          : `📞 ${data.callerName || "가족"}님이 부모님께 전화 거는 중...`;
+        if (!inAppCallOpen) {
+          strip.appendChild(top);
+        } else {
+          strip.classList.add("hidden");
+        }
+        return;
+      }
+      if (!isForMe || inAppCallOpen) {
+        if (!inAppCallOpen) {
+          stopVoiceRingLoop(true);
+          $("inAppCallOverlay").classList.add("hidden");
+        }
+        strip.classList.add("hidden");
+        strip.innerHTML = "";
+        return;
+      }
+      if (isConnected) {
+        if (!inAppCallOpen) $("inAppCallOverlay").classList.add("hidden");
+        stopVoiceRingLoop(false);
+        strip.className = isSos ? "live-strip sos" : "live-strip";
+        strip.innerHTML = "";
+        const top = document.createElement("div");
+        top.className = "live-strip-top";
+        top.textContent = `🟢 ${data.answeredBy || "가족"}님이 부모님과 통화 중이에요`;
+        const btns = document.createElement("div");
+        btns.className = "live-strip-btns";
+        if (data.familyJoinUrl) {
+          const rejoinBtn = document.createElement("a");
+          rejoinBtn.className = "strip-btn white";
+          rejoinBtn.href = data.familyJoinUrl;
+          rejoinBtn.target = "_blank";
+          rejoinBtn.rel = "noopener";
+          rejoinBtn.style.textDecoration = "none";
+          rejoinBtn.textContent = "🔊 통화방 다시 열기";
+          btns.appendChild(rejoinBtn);
+        }
+        const hangBtn = document.createElement("button");
+        hangBtn.type = "button";
+        hangBtn.className = "strip-btn dark";
+        hangBtn.textContent = "📞 통화 끊기";
+        hangBtn.addEventListener("click", () => {
+          inAppCallOpen = true;
+          closeInAppCall(true);
+        });
+        btns.appendChild(hangBtn);
+        strip.append(top, btns);
+        return;
+      }
+      startVoiceRingLoop(isSos);
+      if (!mutedThisCall && !inAppCallOpen) {
+        showIncomingCallScreen(data);
+      }
+      strip.className = isSos ? "live-strip sos" : "live-strip";
+      strip.innerHTML = "";
+
+      const top = document.createElement("div");
+      top.className = "live-strip-top";
+      top.style.cssText = "display:flex;align-items:center;justify-content:space-between;gap:8px;";
+      const topLabel = document.createElement("span");
+      topLabel.textContent = isSos
+        ? "🚨 긴급 SOS 단체 통화 울리는 중!"
+        : `📞 부모님이 ${data.contactName || "가족"}님께 전화 중!`;
+      const muteBtn = document.createElement("button");
+      muteBtn.type = "button";
+      muteBtn.style.cssText = "border:none;border-radius:999px;padding:4px 10px;font-size:12px;font-family:var(--font-title);background:rgba(255,255,255,0.22);color:#fff;cursor:pointer;";
+      muteBtn.textContent = mutedThisCall ? "🔇 음소거됨" : "🔇 벨 끄기";
+      muteBtn.addEventListener("click", () => {
+        mutedThisCall = true;
+        stopVoiceRingLoop(false);
+        muteBtn.textContent = "🔇 음소거됨";
+      });
+      top.append(topLabel, muteBtn);
+
+      const btns = document.createElement("div");
+      btns.className = "live-strip-btns";
+      if (data.familyJoinUrl) {
+        const joinBtn = document.createElement("button");
+        joinBtn.type = "button";
+        joinBtn.className = "strip-btn white";
+        joinBtn.textContent = isSos ? "🚨 긴급 통화 받기" : "📞 바로 받기";
+        joinBtn.addEventListener("click", () => {
+          openInAppCall(
+            data.familyJoinUrl,
+            isSos ? "긴급 단체 통화" : "부모님과 통화",
+            isSos,
+            data.roomId,
+            data.kakaoMapUrl
+          );
+        });
+        btns.appendChild(joinBtn);
+      }
+      if (isSos && data.kakaoMapUrl) {
+        const map = document.createElement("a");
+        map.className = "strip-btn dark";
+        map.href = data.kakaoMapUrl;
+        map.target = "_blank";
+        map.rel = "noopener";
+        map.textContent = "📍 위치 보기";
+        btns.appendChild(map);
+      } else {
+        const busy = document.createElement("button");
+        busy.className = "strip-btn dark";
+        busy.type = "button";
+        busy.textContent = "💼 일하는 중 (끊기)";
+        busy.addEventListener("click", () => {
+          mutedThisCall = true;
+          stopVoiceRingLoop(false);
+          openSheet("busySheet");
+        });
+        btns.appendChild(busy);
+      }
+      strip.append(top, btns);
+    }
+
+    async function sendFamilyMessage(content, type = "reply", extra = {}) {
+      const trimmed = content.trim();
+      if (!trimmed) return;
+      const nowMs = Date.now();
+      const msgId = `web-${nowMs}-${Math.floor(Math.random() * 1000)}`;
+      const iso = new Date(nowMs).toISOString();
+      const senderName = currentMemberName();
+
+      await Promise.all([
+        addDoc(collection(db, "families", FAMILY_ROOM_ID, "chat"), {
+          sender: senderName,
+          senderId: currentMemberId,
+          role: "family",
+          kind: type,
+          text: trimmed,
+          createdAtMs: nowMs,
+          createdAt: serverTimestamp(),
+          ...extra,
+        }),
+        setDoc(doc(db, "families", FAMILY_ROOM_ID, "messages", "latest"), {
+          id: msgId,
+          authorName: senderName,
+          content: trimmed,
+          timestamp: iso,
+          type,
+          ...extra,
+          updatedAt: serverTimestamp(),
+        }),
+      ]);
+
+      if (type === "busy") {
+        await setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "state", "activeCall"),
+          { active: false, endedAtMs: nowMs, updatedAt: serverTimestamp() },
+          { merge: true }
+        );
+      }
+      if (type === "taxi") {
+        await setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "state", "activeTaxi"),
+          {
+            active: false,
+            dispatch: { plate: extra.plate, eta: extra.eta, sender: senderName },
+            updatedAt: serverTimestamp(),
+          },
+          { merge: true }
+        );
+      }
+
+      // Notify other siblings' closed/background PWAs via Web Push
+      if (type !== "busy") {
+        (async () => {
+          try {
+            const snap = await getDocs(collection(db, "families", FAMILY_ROOM_ID, "pushSubs"));
+            const subs = [];
+            snap.forEach((d) => {
+              const data = d.data();
+              if (data && data.endpoint && data.keys && data.memberId !== currentMemberId) {
+                subs.push({ endpoint: data.endpoint, keys: data.keys });
+              }
+            });
+            const expoSnap = await getDocs(collection(db, "families", FAMILY_ROOM_ID, "expoPushSubs"));
+            const expoMessages = [];
+            expoSnap.forEach((d) => {
+              const data = d.data();
+              if (data && data.token && data.memberId !== currentMemberId) {
+                expoMessages.push({
+                  to: data.token,
+                  title: `💬 ${senderName}`,
+                  body: trimmed,
+                  sound: "msg_chime.wav",
+                  channelId: "messages_cute_v2",
+                  priority: "high",
+                });
+              }
+            });
+            if (subs.length > 0 || expoMessages.length > 0) {
+              await fetch("https://elder-care-push.vercel.app/api/push", {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                  "x-push-secret": FAMILY_ROOM_ID,
+                },
+                body: JSON.stringify({
+                  title: `💬 ${senderName}`,
+                  body: trimmed,
+                  tag: "eldercare-chat",
+                  urgent: false,
+                  isCall: false,
+                  subscriptions: subs,
+                  expoMessages,
+                }),
+              });
+            }
+          } catch {}
+        })();
+      }
+    }
+
+    $("chatForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const input = $("msgInput");
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = "";
+      try {
+        await sendFamilyMessage(text, "reply");
+      } catch {
+        showToast("전송 실패: 인터넷 연결을 확인해 주세요");
+      }
+    });
+
+    document.querySelectorAll("[data-busy]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        try {
+          await sendFamilyMessage(btn.dataset.busy, "busy");
+          closeSheet("busySheet");
+          showToast("전화 종료 + 부모님께 전달 완료!");
+        } catch {
+          showToast("전송 실패");
+        }
+      });
+    });
+
+    $("sendBusyCustomBtn").addEventListener("click", async () => {
+      const text = $("busyCustomInput").value.trim();
+      if (!text) return;
+      try {
+        await sendFamilyMessage(text, "busy");
+        $("busyCustomInput").value = "";
+        closeSheet("busySheet");
+        showToast("전화 종료 + 부모님께 전달 완료!");
+      } catch {
+        showToast("전송 실패");
+      }
+    });
+
+    $("sendTaxiBtn").addEventListener("click", async () => {
+      const plate = $("taxiPlateInput").value.trim();
+      const eta = $("taxiEtaInput").value.trim() || "곧 도착 예정";
+      if (!plate) {
+        showToast("차량번호를 입력해 주세요!");
+        return;
+      }
+      try {
+        await sendFamilyMessage(`🚕 택시 배차 완료! 차량번호 ${plate} (${eta})`, "taxi", { plate, eta });
+        $("taxiPlateInput").value = "";
+        closeSheet("taxiSheet");
+        showToast(`부모님 화면에 "${plate}" 띄웠어요!`);
+      } catch {
+        showToast("전송 실패");
+      }
+    });
+
+    async function sendRemoteAlert(kind, title, body) {
+      const senderName = currentMemberName();
+      await setDoc(doc(db, "families", FAMILY_ROOM_ID, "alerts", "active"), {
+        active: true,
+        badge: `${senderName}님의 알림`,
+        title,
+        body,
+        speech: title,
+        kind,
+        sentAtMs: Date.now(),
+        updatedAt: serverTimestamp(),
+      });
+      await addDoc(collection(db, "families", FAMILY_ROOM_ID, "chat"), {
+        sender: senderName,
+        senderId: currentMemberId,
+        role: "family",
+        kind: "reply",
+        text: `⏰ [큰 알림 발송] ${title}`,
+        createdAtMs: Date.now(),
+        createdAt: serverTimestamp(),
+      });
+    }
+
+    document.querySelectorAll("[data-alert-title]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        try {
+          await sendRemoteAlert(btn.dataset.alertKind, btn.dataset.alertTitle, btn.dataset.alertBody);
+          closeSheet("alertSheet");
+          showToast("부모님 폰에 큰 알림을 보냈어요!");
+        } catch {
+          showToast("전송 실패");
+        }
+      });
+    });
+
+    $("sendAlertBtn").addEventListener("click", async () => {
+      const title = $("alertTitleInput").value.trim();
+      if (!title) return;
+      try {
+        await sendRemoteAlert("schedule", title, "확인 버튼을 눌러주세요.");
+        $("alertTitleInput").value = "";
+        closeSheet("alertSheet");
+        showToast("부모님 폰에 큰 알림을 보냈어요!");
+      } catch {
+        showToast("전송 실패");
+      }
+    });
+
+    function renderSchedules() {
+      const list = $("schedList");
+      const sorted = [...currentSchedules].sort((a, b) =>
+        a.date !== b.date ? (a.date < b.date ? -1 : 1) : (a.time || "00:00").localeCompare(b.time || "00:00")
+      );
+      if (sorted.length === 0) {
+        list.innerHTML = '<p style="font-size:14px;color:#6e6a85;text-align:center;">등록된 일정이 없어요.</p>';
+        return;
+      }
+      list.innerHTML = "";
+      const catEmoji = { insulin: "💉", medicine: "💊", hospital: "🏥", general: "📌" };
+      for (const item of sorted) {
+        const row = document.createElement("div");
+        row.className = item.done ? "sched-item done" : "sched-item";
+
+        const info = document.createElement("div");
+        const meta = document.createElement("div");
+        meta.className = "sched-meta";
+        meta.textContent = `${catEmoji[item.category] || "📌"} ${item.date} ${item.time || "하루종일"}`;
+        const title = document.createElement("div");
+        title.className = "sched-title";
+        title.textContent = item.title;
+        info.append(meta, title);
+
+        const acts = document.createElement("div");
+        acts.className = "sched-actions";
+        const toggleBtn = document.createElement("button");
+        toggleBtn.className = "sched-btn ok";
+        toggleBtn.textContent = item.done ? "되돌림" : "완료";
+        toggleBtn.addEventListener("click", () => saveSchedules(
+          currentSchedules.map((e) => (e.id === item.id ? { ...e, done: !e.done } : e))
+        ));
+        const delBtn = document.createElement("button");
+        delBtn.className = "sched-btn del";
+        delBtn.textContent = "삭제";
+        delBtn.addEventListener("click", () => saveSchedules(
+          currentSchedules.filter((e) => e.id !== item.id)
+        ));
+        acts.append(toggleBtn, delBtn);
+
+        row.append(info, acts);
+        list.appendChild(row);
+      }
+    }
+
+    async function saveSchedules(items) {
+      try {
+        await setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "schedules", "default"),
+          { items, updatedAtMs: Date.now(), updatedAt: serverTimestamp() },
+          { merge: true }
+        );
+        showToast("부모님 달력에 반영했어요!");
+      } catch {
+        showToast("저장 실패");
+      }
+    }
+
+    $("addSchedBtn").addEventListener("click", async () => {
+      const title = $("schedTitleInput").value.trim();
+      const date = $("schedDateInput").value || todayKeyLocal();
+      const time = $("schedTimeInput").value || null;
+      const category = $("schedCatInput").value;
+      if (!title) {
+        showToast("일정 내용을 입력해 주세요");
+        return;
+      }
+      const nextItem = {
+        id: `${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+        title,
+        date,
+        time,
+        category,
+        done: false,
+      };
+      $("schedTitleInput").value = "";
+      await saveSchedules([...currentSchedules, nextItem]);
+    });
+
+    function formatShortTime24(time) {
+      if (!time) return "08:00";
+      const [hh, mm] = String(time).split(":").map(Number);
+      if (Number.isNaN(hh) || Number.isNaN(mm)) return time;
+      return `${hh >= 12 ? "오후" : "오전"} ${hh % 12 || 12}:${String(mm).padStart(2, "0")}`;
+    }
+
+    function renderMedRoutines() {
+      const list = $("medList");
+      const sorted = [...currentMedRoutines].sort((a, b) =>
+        String(a.time || "").localeCompare(String(b.time || ""))
+      );
+      if (sorted.length === 0) {
+        list.innerHTML = '<p style="font-size:14px;color:#6e6a85;text-align:center;">등록된 약 · 인슐린 시간이 없어요.</p>';
+        return;
+      }
+      list.innerHTML = "";
+      const today = todayKeyLocal();
+      for (const item of sorted) {
+        const done = item.lastTakenDate === today;
+        const row = document.createElement("div");
+        row.className = done ? "sched-item done" : "sched-item";
+
+        const info = document.createElement("div");
+        const meta = document.createElement("div");
+        meta.className = "sched-meta";
+        const who = item.person === "dad" ? "아빠" : "엄마";
+        const emoji = item.kind === "insulin" ? "💉" : "💊";
+        meta.textContent = `${emoji} ${who} · 매일 ${formatShortTime24(item.time)}${done ? " · 오늘 완료 ✅" : " · 대기 중"}`;
+
+        const title = document.createElement("div");
+        title.className = "sched-title";
+        title.textContent = item.name || "약";
+
+        info.append(meta, title);
+        if (item.dosage) {
+          const dose = document.createElement("div");
+          dose.style.cssText = "font-size:12.5px;color:#6e6a85;margin-top:2px;";
+          dose.textContent = item.dosage;
+          info.appendChild(dose);
+        }
+
+        const acts = document.createElement("div");
+        acts.className = "sched-actions";
+        const toggleBtn = document.createElement("button");
+        toggleBtn.className = "sched-btn ok";
+        toggleBtn.textContent = done ? "되돌림" : "완료";
+        toggleBtn.addEventListener("click", () =>
+          saveMedRoutines(
+            currentMedRoutines.map((r) =>
+              r.id === item.id
+                ? { ...r, lastTakenDate: done ? null : today, lastTakenAtMs: done ? null : Date.now() }
+                : r
+            )
+          )
+        );
+        const delBtn = document.createElement("button");
+        delBtn.className = "sched-btn del";
+        delBtn.textContent = "삭제";
+        delBtn.addEventListener("click", () =>
+          saveMedRoutines(currentMedRoutines.filter((r) => r.id !== item.id))
+        );
+        acts.append(toggleBtn, delBtn);
+
+        row.append(info, acts);
+        list.appendChild(row);
+      }
+    }
+
+    async function saveMedRoutines(items) {
+      try {
+        await setDoc(
+          doc(db, "families", FAMILY_ROOM_ID, "medications", "routines"),
+          { items, updatedAtMs: Date.now(), updatedAt: serverTimestamp() },
+          { merge: true }
+        );
+        showToast("부모님 약 시간표에 반영했어요!");
+      } catch {
+        showToast("저장 실패");
+      }
+    }
+
+    $("medPersonInput").addEventListener("change", () => {
+      $("medKindInput").value = $("medPersonInput").value === "dad" ? "medicine" : "insulin";
+    });
+
+    $("addMedBtn").addEventListener("click", async () => {
+      const person = $("medPersonInput").value;
+      const kind = $("medKindInput").value;
+      const name = $("medNameInput").value.trim();
+      const dosage = $("medDosageInput").value.trim();
+      const time = $("medTimeInput").value || "08:00";
+      if (!name) {
+        showToast("무슨 인슐린/약인지 이름을 입력해 주세요");
+        return;
+      }
+      const nextItem = {
+        id: `med-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+        person,
+        kind,
+        name,
+        dosage,
+        time,
+        lastTakenDate: null,
+        lastTakenAtMs: null,
+      };
+      $("medNameInput").value = "";
+      $("medDosageInput").value = "";
+      await saveMedRoutines([...currentMedRoutines, nextItem]);
+    });
+
+    function buildEventCard(m) {
+      const kind = m.kind || "message";
+      const card = document.createElement("div");
+      card.className = `event-card ${kind}`;
+
+      const head = document.createElement("div");
+      head.className = `event-head ${kind}`;
+      const icons = { call: "📞", sos: "🚨", taxi: "🚕", med: "✅", schedule: "📅" };
+      const titles = {
+        call: "전화 요청",
+        sos: "긴급 SOS 단체 통화",
+        taxi: `택시 요청${m.destination ? ` · ${m.destination}` : ""}`,
+        med: "오늘 약 / 인슐린 완료",
+        schedule: "새 일정 등록",
+      };
+      const badge = document.createElement("span");
+      badge.className = "event-badge";
+      badge.textContent = icons[kind] || "📌";
+      const label = document.createElement("span");
+      label.textContent = titles[kind] || "알림";
+      head.append(badge, label);
+
+      const body = document.createElement("div");
+      body.className = "event-body";
+      body.textContent = m.text || "";
+
+      if (m.locationAddress) {
+        const sub = document.createElement("div");
+        sub.className = "event-sub";
+        sub.textContent = `📍 ${m.locationAddress}`;
+        body.appendChild(sub);
+      }
+
+      const actions = document.createElement("div");
+      actions.className = kind === "call" || kind === "taxi" ? "event-actions" : "event-actions row";
+
+      const isCallStillActive =
+        Boolean(m.callUrl) &&
+        Boolean(latestActiveCall && latestActiveCall.active && latestActiveCall.familyJoinUrl === m.callUrl);
+      const isCallConnected = isCallStillActive && latestActiveCall.status === "connected";
+
+      if ((kind === "call" || kind === "sos") && !isCallStillActive) {
+        const endedTag = document.createElement("div");
+        endedTag.style.cssText = "margin-top:8px;padding:7px 10px;border-radius:10px;background:#f1f5f9;color:#64748b;font-size:12.5px;font-weight:800;text-align:center;";
+        endedTag.textContent = "📵 통화 종료됨";
+        actions.appendChild(endedTag);
+      } else if (kind === "call" && isCallConnected) {
+        const connTag = document.createElement("div");
+        connTag.style.cssText = "margin-top:8px;padding:7px 10px;border-radius:10px;background:#dcfce7;color:#166534;font-size:12.5px;font-weight:800;text-align:center;";
+        connTag.textContent = `🟢 ${latestActiveCall.answeredBy || "가족"}님 통화 중`;
+        actions.appendChild(connTag);
+      } else {
+        if (m.callUrl) {
+          const joinBtn = document.createElement("button");
+          joinBtn.type = "button";
+          joinBtn.className = kind === "sos" ? "event-btn red" : "event-btn green";
+          joinBtn.textContent = kind === "sos" ? "🚨 긴급 통화 바로 받기" : "📞 전화 바로 받기";
+          joinBtn.addEventListener("click", () => {
+            openInAppCall(
+              m.callUrl,
+              kind === "sos" ? "긴급 단체 통화" : "부모님과 통화",
+              kind === "sos",
+              null,
+              m.kakaoMapUrl
+            );
+          });
+          actions.appendChild(joinBtn);
+        }
+
+        if (kind === "call") {
+          const busyBtn = document.createElement("button");
+          busyBtn.className = "event-btn soft";
+          busyBtn.type = "button";
+          busyBtn.textContent = "💼 일하는 중 (전화 끊기)";
+          busyBtn.addEventListener("click", () => openSheet("busySheet"));
+          actions.appendChild(busyBtn);
+        }
+      }
+
+      if (kind === "taxi") {
+        const mapRow = document.createElement("div");
+        mapRow.className = "event-actions row";
+        mapRow.style.marginTop = "0";
+        if (m.kakaoMapUrl) {
+          const k = document.createElement("a");
+          k.className = "event-btn soft";
+          k.href = m.kakaoMapUrl;
+          k.target = "_blank";
+          k.rel = "noopener";
+          k.textContent = "📍 카카오맵";
+          mapRow.appendChild(k);
+        }
+        if (m.googleMapsUrl) {
+          const g = document.createElement("a");
+          g.className = "event-btn soft";
+          g.href = m.googleMapsUrl;
+          g.target = "_blank";
+          g.rel = "noopener";
+          g.textContent = "🗺️ 구글지도";
+          mapRow.appendChild(g);
+        }
+        if (mapRow.childElementCount > 0) actions.appendChild(mapRow);
+
+        const carBtn = document.createElement("button");
+        carBtn.className = "event-btn amber";
+        carBtn.type = "button";
+        carBtn.textContent = "🚕 차량번호 보내기";
+        carBtn.addEventListener("click", () => openSheet("taxiSheet"));
+        actions.appendChild(carBtn);
+      } else if (kind === "sos" && m.kakaoMapUrl) {
+        const k = document.createElement("a");
+        k.className = "event-btn soft";
+        k.href = m.kakaoMapUrl;
+        k.target = "_blank";
+        k.rel = "noopener";
+        k.textContent = "📍 위치 보기";
+        actions.appendChild(k);
+      }
+
+      if (actions.childElementCount > 0) body.appendChild(actions);
+
+      const timeEl = document.createElement("span");
+      timeEl.className = "bubble-time";
+      timeEl.textContent = formatKoTime(m.createdAtMs);
+      body.appendChild(timeEl);
+
+      card.append(head, body);
+      return card;
+    }
+
+    function createAvatarNode(m, isParent) {
+      if (isParent) {
+        const img = document.createElement("img");
+        img.className = "msg-avatar";
+        img.src = "./avatars/parents.jpg";
+        img.alt = "부모님";
+        return img;
+      }
+      const member = MEMBERS.find((x) => x.id === m.senderId || x.name === m.sender);
+      if (member) {
+        const img = document.createElement("img");
+        img.className = "msg-avatar";
+        img.src = getMember(member.id).photo;
+        img.alt = member.name;
+        return img;
+      }
+      const div = document.createElement("div");
+      div.className = "msg-avatar-emoji";
+      div.style.fontSize = "13px";
+      div.textContent = (m.sender || "가").slice(0, 1);
+      return div;
+    }
+
+    function renderChat(items) {
+      lastChatItems = items;
+      const list = $("chatList");
+      if (!items.length) return;
+      list.innerHTML = "";
+
+      const myName = currentMemberName();
+      let lastDateStr = "";
+      for (const m of items) {
+        const dateStr = formatDateHeader(m.createdAtMs);
+        if (dateStr !== lastDateStr) {
+          lastDateStr = dateStr;
+          const div = document.createElement("div");
+          div.className = "date-divider";
+          div.textContent = dateStr;
+          list.appendChild(div);
+        }
+
+        if (m.kind === "call_ended") {
+          const pill = document.createElement("div");
+          pill.className = "call-ended-pill";
+          pill.textContent = `${m.text || "📵 통화가 종료되었어요"} · ${formatKoTime(m.createdAtMs)}`;
+          list.appendChild(pill);
+          continue;
+        }
+
+        const isParent = m.role === "parent";
+        const isMine = !isParent && (m.senderId === currentMemberId || m.sender === myName);
+        const row = document.createElement("div");
+        row.className = `msg-row ${isMine ? "mine" : "other"}`;
+
+        row.appendChild(createAvatarNode(m, isParent));
+
+        const col = document.createElement("div");
+        col.className = "msg-col";
+
+        if (!isMine) {
+          const sender = document.createElement("div");
+          sender.className = "msg-sender";
+          sender.textContent = m.sender || (isParent ? "부모님" : "가족");
+          col.appendChild(sender);
+        }
+
+        const isRichCard =
+          isParent && ["call", "sos", "taxi", "med", "schedule"].includes(m.kind);
+
+        if (isRichCard) {
+          col.appendChild(buildEventCard(m));
+        } else {
+          const bubble = document.createElement("div");
+          bubble.className = "bubble";
+          if (m.kind === "busy") bubble.classList.add("busy-pill");
+          if (m.kind === "taxi" && !isParent) bubble.classList.add("taxi-reply");
+          bubble.textContent = m.text || "";
+
+          const timeEl = document.createElement("span");
+          timeEl.className = "bubble-time";
+          timeEl.textContent = formatKoTime(m.createdAtMs);
+          bubble.appendChild(timeEl);
+
+          col.appendChild(bubble);
+        }
+
+        row.appendChild(col);
+        list.appendChild(row);
+      }
+
+      list.scrollTop = list.scrollHeight;
+    }
+
+    function markConnected() {
+      $("setupStrip").classList.add("hidden");
+      $("liveDot").classList.remove("err");
+      $("liveLabel").classList.remove("err");
+      $("liveLabel").textContent = "Online · 부모님 폰 연결됨";
+    }
+
+    function markPermissionError(err) {
+      if (err && (err.code === "permission-denied" || String(err).includes("permission"))) {
+        $("setupStrip").classList.remove("hidden");
+        $("liveDot").classList.add("err");
+        $("liveLabel").classList.add("err");
+        $("liveLabel").textContent = "연결 확인 필요";
+      }
+    }
+
+    let listenersStarted = false;
+    function startRealtimeListeners() {
+      if (listenersStarted) return;
+      listenersStarted = true;
+      notifyNativeMember();
+
+      // 1. Live family member profiles (custom photos + sleep hours)
+      onSnapshot(
+        doc(db, "families", FAMILY_ROOM_ID, "profiles", "members"),
+        (snap) => {
+          markConnected();
+          remoteProfiles = snap.exists() ? snap.data() : {};
+          updateAvatarNodes();
+          mountProfilePanels();
+          if (lastChatItems.length) renderChat(lastChatItems);
+        },
+        markPermissionError
+      );
+
+      // 2. Chat timeline
+      const chatQuery = query(
+        collection(db, "families", FAMILY_ROOM_ID, "chat"),
+        orderBy("createdAtMs", "desc"),
+        limit(80)
+      );
+      onSnapshot(
+        chatQuery,
+        (snap) => {
+          markConnected();
+          const list = [];
+          snap.forEach((d) => list.push({ id: d.id, ...d.data() }));
+          list.reverse();
+          const newest = list.length ? list[list.length - 1] : null;
+          if (!chatInitialLoaded) {
+            chatInitialLoaded = true;
+            lastSeenChatId = newest ? newest.id : null;
+          } else if (newest && newest.id !== lastSeenChatId) {
+            lastSeenChatId = newest.id;
+            const isFromOther = newest.role === "parent" || newest.senderId !== currentMemberId;
+            const isNonCall = !["call", "sos", "call_ended"].includes(newest.kind);
+            if (isFromOther && isNonCall && voiceRingtoneEnabled) {
+              playCuteMessageChime();
+            }
+          }
+          renderChat(list);
+        },
+        markPermissionError
+      );
+
+      // 3. Active call / SOS
+      onSnapshot(
+        doc(db, "families", FAMILY_ROOM_ID, "state", "activeCall"),
+        (snap) => {
+          markConnected();
+          renderLiveCallStrip(snap.exists() ? snap.data() : null);
+        },
+        markPermissionError
+      );
+
+      // 4. Schedules
+      onSnapshot(
+        doc(db, "families", FAMILY_ROOM_ID, "schedules", "default"),
+        (snap) => {
+          markConnected();
+          currentSchedules = snap.exists() && Array.isArray(snap.data().items) ? snap.data().items : [];
+          renderSchedules();
+        },
+        markPermissionError
+      );
+
+      // 5. Daily Mom Insulin / Dad Medicine Routines
+      onSnapshot(
+        doc(db, "families", FAMILY_ROOM_ID, "medications", "routines"),
+        (snap) => {
+          markConnected();
+          currentMedRoutines = snap.exists() && Array.isArray(snap.data().items) ? snap.data().items : [];
+          renderMedRoutines();
+        },
+        markPermissionError
+      );
+    }
+
+    updateAvatarNodes();
+    updatePushBannerUI();
+    mountProfilePanels();
+    if (localStorage.getItem(LS_UNLOCK) === "1") {
+      $("lockScreen").classList.add("hidden");
+      startRealtimeListeners();
+    }
+  </script>
+</body>
+</html>

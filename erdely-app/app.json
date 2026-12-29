@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "Elder Care",
+    "slug": "elder-care-app",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/3937266c-1a25-4289-9025-65ccb9a05077"
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F9FAFB"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F9FAFB",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "택시 호출 및 긴급 상황 시 부모님의 현재 위치를 가족에게 전송하기 위해 위치 권한이 필요합니다."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "디지털 앨범 모드에서 기기에 저장된 가족 사진을 보여주기 위해 사진 접근 권한이 필요합니다.",
+          "savePhotosPermission": "가족 사진을 저장하기 위해 사진 권한이 필요합니다.",
+          "isAccessMediaLocationEnabled": false,
+          "granularPermissions": ["photo"]
+        }
+      ]
+    ],
+    "ios": {
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "어르신 안부 음성 녹음을 위해 마이크 접근 권한이 필요합니다."
+      }
+    },
+    "android": {
+      "package": "com.kylieyoo55.eldercare",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3937266c-1a25-4289-9025-65ccb9a05077"
+      }
+    }
+  }
+}

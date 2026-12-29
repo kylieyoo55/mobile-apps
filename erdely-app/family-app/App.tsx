@@ -1,0 +1,257 @@
+import React, { useEffect, useRef, useState } from "react";
+import { AppState, BackHandler, Linking, Platform, StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import { Audio } from "expo-av";
+import Constants from "expo-constants";
+import * as Notifications from "expo-notifications";
+import { StatusBar } from "expo-status-bar";
+import * as Updates from "expo-updates";
+import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
+import { WebView } from "react-native-webview";
+import { initializeApp, getApps, getApp } from "firebase/app";
+import { doc, getFirestore, serverTimestamp, setDoc } from "firebase/firestore";
+
+const FAMILY_WEB_URL = "https://kylieyoo55.github.io/-elder-care-app/?v=22";
+const FAMILY_ROOM_ID = "eldercare-family-k7m9p4x2";
+
+const FIREBASE_CONFIG = {
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY || "AIzaSyBT3gjOtCtIGd3C7wORIi1RbVRM-s_P0ls",
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN || "elder-care-app-204ba.firebaseapp.com",
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID || "elder-care-app-204ba",
+  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET || "elder-care-app-204ba.firebasestorage.app",
+  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID || "394413976581",
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID || "1:394413976581:web:3991e46dad4404b195c06c",
+};
+
+Notifications.setNotificationHandler({
+  handleNotification: async () => {
+    const isActive = AppState.currentState === "active";
+    return {
+      shouldShowAlert: !isActive,
+      shouldPlaySound: !isActive,
+      shouldSetBadge: true,
+    };
+  },
+});
+
+let cachedExpoToken = "";
+let pendingMemberId = "";
+
+async function saveExpoPushMember(memberId?: string) {
+  if (memberId) pendingMemberId = memberId;
+  const resolvedMember = memberId || pendingMemberId;
+  if (!cachedExpoToken || !FIREBASE_CONFIG.apiKey || !FIREBASE_CONFIG.projectId) return;
+  const app = getApps().length === 0 ? initializeApp(FIREBASE_CONFIG) : getApp();
+  const db = getFirestore(app);
+  const safeId = cachedExpoToken.replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 80);
+  await setDoc(
+    doc(db, "families", FAMILY_ROOM_ID, "expoPushSubs", safeId),
+    {
+      token: cachedExpoToken,
+      ...(resolvedMember ? { memberId: resolvedMember } : {}),
+      platform: Platform.OS,
+      updatedAtMs: Date.now(),
+      updatedAt: serverTimestamp(),
+    },
+    { merge: true }
+  );
+}
+
+async function registerNativePushToken() {
+  if (Platform.OS === "android") {
+    await Notifications.setNotificationChannelAsync("calls_cute", {
+      name: "부모님 전화 (귀여운 벨소리)",
+      importance: Notifications.AndroidImportance.MAX,
+      sound: "cute_ringtone.wav",
+      vibrationPattern: [0, 400, 150, 400, 150, 500],
+      lightColor: "#7360F2",
+      lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,
+      bypassDnd: true,
+    });
+
+    await Notifications.setNotificationChannelAsync("sos_cute", {
+      name: "긴급 SOS 단체 호출",
+      importance: Notifications.AndroidImportance.MAX,
+      sound: "sos_ringtone.wav",
+      vibrationPattern: [0, 600, 150, 600, 150, 600],
+      lightColor: "#E11D48",
+      lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,
+      bypassDnd: true,
+    });
+
+    await Notifications.setNotificationChannelAsync("messages_cute_v2", {
+      name: "가족 메시지 · 택시 · 약 알림 (귀여운 짧은음)",
+      importance: Notifications.AndroidImportance.HIGH,
+      sound: "msg_chime.wav",
+      vibrationPattern: [0, 150, 80, 150],
+    });
+  }
+
+  const existingPerm = await Notifications.getPermissionsAsync();
+  let finalStatus = existingPerm.status;
+  if (existingPerm.status !== "granted" && existingPerm.canAskAgain !== false) {
+    const alreadyAsked = await AsyncStorage.getItem("perm_notif_asked_v1").catch(() => null);
+    if (!alreadyAsked) {
+      await AsyncStorage.setItem("perm_notif_asked_v1", "1").catch(() => {});
+      const req = await Notifications.requestPermissionsAsync();
+      finalStatus = req.status;
+    }
+  }
+  if (finalStatus !== "granted") return;
+
+  const projectId =
+    Constants.expoConfig?.extra?.eas?.projectId ?? Constants.easConfig?.projectId;
+  if (!projectId) return;
+
+  const tokenResp = await Notifications.getExpoPushTokenAsync({ projectId });
+  const token = tokenResp.data;
+  if (!token) return;
+  cachedExpoToken = token;
+  await saveExpoPushMember();
+}
+
+function FamilyShell() {
+  const webViewRef = useRef<WebView>(null);
+  const [canGoBack, setCanGoBack] = useState(false);
+  const [inCallUrl, setInCallUrl] = useState<string | null>(null);
+
+  useEffect(() => {
+    (async () => {
+      try {
+        const mic = await Audio.getPermissionsAsync();
+        if (!mic.granted && mic.canAskAgain !== false) {
+          const alreadyAskedMic = await AsyncStorage.getItem("perm_mic_asked_v1").catch(() => null);
+          if (!alreadyAskedMic) {
+            await AsyncStorage.setItem("perm_mic_asked_v1", "1").catch(() => {});
+            await Audio.requestPermissionsAsync();
+          }
+        }
+      } catch {}
+      try {
+        await registerNativePushToken();
+      } catch {}
+      if (!__DEV__ && Updates.isEnabled) {
+        try {
+          const res = await Updates.checkForUpdateAsync();
+          if (res.isAvailable) {
+            await Updates.fetchUpdateAsync();
+            await Updates.reloadAsync();
+          }
+        } catch {}
+      }
+    })();
+  }, []);
+
+  useEffect(() => {
+    const sub = Notifications.addNotificationResponseReceivedListener((response) => {
+      const url = response.notification.request.content.data?.url;
+      if (typeof url === "string" && url.startsWith("https://vdo.ninja")) {
+        // Open the call INSIDE our clean in-app call UI instead of external black browser
+        const escaped = JSON.stringify(url);
+        webViewRef.current?.injectJavaScript(
+          `if (window.__answerIncomingCallFromPush) { window.__answerIncomingCallFromPush(${escaped}); } true;`
+        );
+      }
+    });
+    return () => sub.remove();
+  }, []);
+
+  useEffect(() => {
+    if (Platform.OS !== "android") return;
+    const sub = BackHandler.addEventListener("hardwareBackPress", () => {
+      if (canGoBack && webViewRef.current) {
+        webViewRef.current.goBack();
+        return true;
+      }
+      return false;
+    });
+    return () => sub.remove();
+  }, [canGoBack]);
+
+  return (
+    <SafeAreaView style={styles.container} edges={["top", "bottom"]}>
+      <StatusBar style="dark" backgroundColor="#F5F3FB" />
+      {inCallUrl ? (
+        <View style={styles.callBar}>
+          <Text style={styles.callBarText}>📞 통화 연결 중 (마이크 자동 허용됨)</Text>
+          <TouchableOpacity
+            style={styles.callBackBtn}
+            onPress={() => {
+              setInCallUrl(null);
+              webViewRef.current?.injectJavaScript(`window.location.href = "${FAMILY_WEB_URL}"; true;`);
+            }}
+          >
+            <Text style={styles.callBackBtnText}>통화 끝 · 돌아가기</Text>
+          </TouchableOpacity>
+        </View>
+      ) : null}
+      <WebView
+        ref={webViewRef}
+        source={{ uri: FAMILY_WEB_URL }}
+        javaScriptEnabled={true}
+        domStorageEnabled={true}
+        allowsInlineMediaPlayback={true}
+        mediaPlaybackRequiresUserAction={false}
+        mediaCapturePermissionGrantType="grant"
+        allowFileAccess={true}
+        onMessage={(event) => {
+          try {
+            const msg = JSON.parse(event.nativeEvent.data) as { type?: string; memberId?: string };
+            if (msg.type === "memberChanged" && msg.memberId) {
+              saveExpoPushMember(msg.memberId).catch(() => {});
+            }
+          } catch {}
+        }}
+        onNavigationStateChange={(nav) => {
+          setCanGoBack(nav.canGoBack);
+          setInCallUrl(nav.url.startsWith("https://vdo.ninja") ? nav.url : null);
+        }}
+        onShouldStartLoadWithRequest={(req) => {
+          if (
+            req.url.startsWith("https://kylieyoo55.github.io/-elder-care-app") ||
+            req.url.startsWith("https://vdo.ninja")
+          ) {
+            return true;
+          }
+          if (req.url.startsWith("http")) {
+            Linking.openURL(req.url).catch(() => {});
+            return false;
+          }
+          return true;
+        }}
+        style={styles.webview}
+      />
+    </SafeAreaView>
+  );
+}
+
+export default function App() {
+  return (
+    <SafeAreaProvider>
+      <View style={styles.container}>
+        <FamilyShell />
+      </View>
+    </SafeAreaProvider>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: "#F5F3FB" },
+  webview: { flex: 1, backgroundColor: "#F5F3FB" },
+  callBar: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    backgroundColor: "#0F9D6B",
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+  },
+  callBarText: { color: "#FFFFFF", fontSize: 14, fontWeight: "800" },
+  callBackBtn: {
+    backgroundColor: "#FFFFFF",
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 999,
+  },
+  callBackBtnText: { color: "#065F46", fontSize: 13, fontWeight: "900" },
+});
