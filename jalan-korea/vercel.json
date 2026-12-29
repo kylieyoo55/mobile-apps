@@ -1,0 +1,17 @@
+{
+  "buildCommand": "npx expo export -p web",
+  "outputDirectory": "dist",
+  "devCommand": "npx expo start --web",
+  "cleanUrls": true,
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/__/auth/:path*",
+      "destination": "https://jalan-korea-v2.firebaseapp.com/__/auth/:path*"
+    },
+    {
+      "source": "/((?!api/|__/auth/).*)",
+      "destination": "/"
+    }
+  ]
+}

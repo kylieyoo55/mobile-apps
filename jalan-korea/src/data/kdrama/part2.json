@@ -1,0 +1,5202 @@
+[
+  {
+    "g": 5,
+    "titleKo": "시간 될 때 보자",
+    "idSub": "Membuat janji ketemu di akhir pekan",
+    "enSub": "Making weekend plans with a friend",
+    "lines": [
+      [
+        "A",
+        "태현아, 이번 주말에 별일 있어?",
+        "Taehyun, akhir pekan ini ada acara khusus?",
+        "Taehyun, do you have anything going on this weekend?"
+      ],
+      [
+        "B",
+        "토요일 오전만 바쁘고 오후에는 괜찮아.",
+        "Sabtu pagi saja yang sibuk, siangnya aku bisa.",
+        "I am only busy Saturday morning, and the afternoon is fine."
+      ],
+      [
+        "A",
+        "그럼 시간 될 때 보자. 오랜만에 밥이나 먹자.",
+        "Kalau begitu ayo ketemu pas kamu sempat. Sudah lama tidak makan bareng.",
+        "Then let us meet when you are free. Let us grab a meal since it has been a while."
+      ],
+      [
+        "B",
+        "좋아. 토요일 두 시쯤에 강남역에서 만날까?",
+        "Oke. Gimana kalau ketemu di Stasiun Gangnam sekitar jam dua hari Sabtu?",
+        "Sounds good. Shall we meet at Gangnam Station around two on Saturday?"
+      ],
+      [
+        "A",
+        "응, 딱 좋아. 그때 보고 맛있는 거 먹으러 가자.",
+        "Iya, pas banget. Nanti kita ketemu dan cari makanan enak.",
+        "Yes, that works great. Let us meet then and go eat something tasty."
+      ]
+    ],
+    "expr": [
+      [
+        "이번 주말에 특별한 일정이 있습니까?",
+        "이번 주말에 별일 있어?",
+        "Akhir pekan ini ada acara khusus?",
+        "Got anything going on this weekend?",
+        "별일 있어? sangat alami untuk menanyakan kesibukan teman.",
+        "별일 있어? is a natural casual way to ask if a friend has plans."
+      ],
+      [
+        "시간이 가능할 때 만납시다.",
+        "시간 될 때 보자.",
+        "Ayo ketemu pas kamu sempat.",
+        "Let us meet when you are free.",
+        "시간 되다 berarti punya waktu luang; 보자 lebih santai dari 만나자.",
+        "시간 되다 means to be free; 보자 feels warmer than 만나자."
+      ],
+      [
+        "아주 좋습니다.",
+        "딱 좋아.",
+        "Pas banget.",
+        "That works great.",
+        "딱 memberi penekanan bahwa waktu atau pilihan itu sangat pas.",
+        "딱 emphasizes that a time or choice fits just right."
+      ]
+    ],
+    "vocab": [
+      [
+        "주말",
+        "akhir pekan",
+        "weekend"
+      ],
+      [
+        "별일",
+        "urusan khusus / hal penting",
+        "anything special"
+      ],
+      [
+        "오랜만에",
+        "setelah sekian lama",
+        "after a long time"
+      ],
+      [
+        "시간 되다",
+        "punya waktu / sempat",
+        "to be free"
+      ],
+      [
+        "바쁘다",
+        "sibuk",
+        "to be busy"
+      ],
+      [
+        "딱",
+        "pas sekali / tepat",
+        "just right"
+      ]
+    ],
+    "partner": "그럼 시간 될 때 보자. 오랜만에 밥이나 먹자.",
+    "replies": [
+      "좋아. 토요일 두 시쯤에 강남역에서 만날까?",
+      "아니요, 영수증은 버려 주세요.",
+      "죄송하지만 여기서는 흡연이 금지되어 있습니다."
+    ],
+    "explainId": "Saat teman mengajak ketemu santai, setujui dan langsung usulkan waktu serta tempatnya.",
+    "explainEn": "When a friend suggests catching up, agree warmly and propose a specific time and place."
+  },
+  {
+    "g": 5,
+    "titleKo": "버스를 놓쳤어",
+    "idSub": "Terlambat karena ketinggalan bus",
+    "enSub": "Running late and apologizing",
+    "lines": [
+      [
+        "B",
+        "유나야, 진짜 미안해. 방금 눈앞에서 버스를 놓쳤어.",
+        "Yuna, maaf banget. Barusan aku ketinggalan bus tepat di depan mata.",
+        "Yuna, I am really sorry. I just missed the bus right in front of me."
+      ],
+      [
+        "A",
+        "괜찮아, 서두르지 마. 다음 버스는 금방 와?",
+        "Nggak apa-apa, jangan buru-buru. Bus berikutnya cepat datang?",
+        "It is okay, do not rush. Is the next bus coming soon?"
+      ],
+      [
+        "B",
+        "십 분 정도 기다려야 해. 조금 늦을 것 같아.",
+        "Harus tunggu sekitar sepuluh menit. Kayaknya aku bakal agak telat.",
+        "I have to wait about ten minutes. I think I will be a little late."
+      ],
+      [
+        "A",
+        "알았어. 나 먼저 카페에 들어가서 자리 잡고 있을게.",
+        "Oke. Aku masuk ke kafe duluan dan cari tempat duduk ya.",
+        "Got it. I will go into the cafe first and save us a seat."
+      ],
+      [
+        "B",
+        "고마워. 도착하면 바로 연락할게.",
+        "Makasih ya. Begitu sampai aku langsung kabari.",
+        "Thanks. I will message you as soon as I arrive."
+      ]
+    ],
+    "expr": [
+      [
+        "버스를 타지 못했습니다.",
+        "버스를 놓쳤어.",
+        "Aku ketinggalan bus.",
+        "I missed the bus.",
+        "놓치다 dipakai untuk ketinggalan transportasi atau melewatkan kesempatan.",
+        "놓치다 is used for missing transit or missing a chance."
+      ],
+      [
+        "서두르지 마세요.",
+        "서두르지 마.",
+        "Jangan buru-buru.",
+        "Do not rush.",
+        "Kalimat hangat agar teman yang terlambat tidak panik di jalan.",
+        "A warm way to tell a late friend not to stress on the way."
+      ],
+      [
+        "먼저 자리를 맡아 놓겠습니다.",
+        "자리 잡고 있을게.",
+        "Aku cari dan jaga tempat duduk duluan ya.",
+        "I will grab us a seat first.",
+        "자리를 잡다 sangat sering dipakai di kafe atau restoran.",
+        "자리를 잡다 is the everyday phrase for finding a seat at a cafe."
+      ]
+    ],
+    "vocab": [
+      [
+        "놓치다",
+        "ketinggalan / melewatkan",
+        "to miss"
+      ],
+      [
+        "눈앞",
+        "depan mata",
+        "right in front of one's eyes"
+      ],
+      [
+        "서두르다",
+        "buru-buru",
+        "to rush"
+      ],
+      [
+        "금방",
+        "sebentar lagi / cepat",
+        "soon"
+      ],
+      [
+        "자리 잡다",
+        "mencari tempat duduk",
+        "to grab a seat"
+      ],
+      [
+        "연락하다",
+        "menghubungi",
+        "to contact"
+      ]
+    ],
+    "partner": "유나야, 진짜 미안해. 방금 눈앞에서 버스를 놓쳤어.",
+    "replies": [
+      "괜찮아, 서두르지 마. 다음 버스는 금방 와?",
+      "다음 정류장에서 꼭 내려 주세요.",
+      "이 옷은 다른 색상이 더 없나요?"
+    ],
+    "explainId": "Saat teman meminta maaf karena terlambat, tenangkan dengan \"괜찮아, 서두르지 마\" lalu tanya perkiraan waktunya.",
+    "explainEn": "When a friend apologizes for being late, reassure them with \"괜찮아, 서두르지 마\" and check their ETA."
+  },
+  {
+    "g": 5,
+    "titleKo": "내 말은 그게 아니잖아",
+    "idSub": "Meluruskan salah paham antar teman",
+    "enSub": "Clearing up a misunderstanding",
+    "lines": [
+      [
+        "B",
+        "아까 회의 끝나고 왜 그렇게 차갑게 말했어?",
+        "Tadi setelah rapat selesai, kenapa kamu ngomong sedingin itu?",
+        "Why did you speak so coldly after the meeting earlier?"
+      ],
+      [
+        "A",
+        "잠깐만, 내 말은 그게 아니잖아. 오해한 것 같아.",
+        "Tunggu dulu, maksudku bukan begitu. Kayaknya kamu salah paham.",
+        "Wait, that is not what I meant. I think you misunderstood."
+      ],
+      [
+        "B",
+        "그래? 나는 네가 내 의견이 별로라고 한 줄 알았어.",
+        "Benaran? Aku kira kamu bilang pendapatku jelek.",
+        "Really? I thought you were saying my idea was bad."
+      ],
+      [
+        "A",
+        "전혀 아니야. 시간이 부족할까 봐 걱정돼서 그랬어.",
+        "Sama sekali bukan. Aku ngomong begitu karena khawatir waktunya kurang.",
+        "Not at all. I only said that because I worried we would run out of time."
+      ],
+      [
+        "B",
+        "그랬구나. 내가 너무 넘겨짚었네. 설명해 줘서 고마워.",
+        "Oh gitu. Aku terlalu cepat berasumsi ya. Makasih sudah menjelaskan.",
+        "I see. I jumped to conclusions. Thanks for explaining."
+      ]
+    ],
+    "expr": [
+      [
+        "제 의도는 그것이 아닙니다.",
+        "내 말은 그게 아니잖아.",
+        "Maksudku bukan begitu.",
+        "That is not what I meant.",
+        "Akhiran -잖아 dipakai saat menjelaskan hal yang seharusnya jelas di antara teman.",
+        "-잖아 is used between friends to clarify a point gently or earnestly."
+      ],
+      [
+        "오해를 하신 것 같습니다.",
+        "오해한 것 같아.",
+        "Kayaknya kamu salah paham.",
+        "I think you misunderstood.",
+        "Nada lembut dengan -ㄴ 것 같아 menghindari kesan menyalahkan.",
+        "Adding -ㄴ 것 같아 softens the tone instead of sounding accusatory."
+      ],
+      [
+        "제가 잘못 추측했습니다.",
+        "내가 너무 넘겨짚었네.",
+        "Aku terlalu cepat berasumsi ya.",
+        "I jumped to conclusions.",
+        "넘겨짚다 berarti menebak-nebak maksud orang tanpa memastikan dulu.",
+        "넘겨짚다 means jumping to assumptions without checking first."
+      ]
+    ],
+    "vocab": [
+      [
+        "차갑다",
+        "dingin (sikap/nada)",
+        "to be cold"
+      ],
+      [
+        "오해하다",
+        "salah paham",
+        "to misunderstand"
+      ],
+      [
+        "의견",
+        "pendapat",
+        "opinion"
+      ],
+      [
+        "전혀",
+        "sama sekali (tidak)",
+        "not at all"
+      ],
+      [
+        "부족하다",
+        "kurang / tidak cukup",
+        "to be insufficient"
+      ],
+      [
+        "넘겨짚다",
+        "terlalu cepat berasumsi",
+        "to jump to conclusions"
+      ]
+    ],
+    "partner": "아까 회의 끝나고 왜 그렇게 차갑게 말했어?",
+    "replies": [
+      "잠깐만, 내 말은 그게 아니잖아. 오해한 것 같아.",
+      "이 서류에 서명해 주시면 됩니다.",
+      "오늘 날씨가 정말 따뜻하네요."
+    ],
+    "explainId": "Saat terjadi salah paham, segera luruskan dengan tenang menggunakan \"내 말은 그게 아니잖아\".",
+    "explainEn": "When a misunderstanding happens, clarify calmly right away using \"내 말은 그게 아니잖아\"."
+  },
+  {
+    "g": 5,
+    "titleKo": "아까는 내가 예민했어",
+    "idSub": "Baikan dengan tulus setelah sempat kesal",
+    "enSub": "Making up warmly after a tiff",
+    "lines": [
+      [
+        "A",
+        "태현아, 잠깐 얘기 좀 할 수 있어?",
+        "Taehyun, bisa ngobrol sebentar?",
+        "Taehyun, can we talk for a second?"
+      ],
+      [
+        "B",
+        "응, 무슨 일이야? 아직도 기분 안 좋아?",
+        "Iya, ada apa? Suasana hatimu masih kurang enak?",
+        "Yeah, what is up? Are you still upset?"
+      ],
+      [
+        "A",
+        "아니, 아까는 내가 예민했어. 괜히 너한테 짜증 내서 미안해.",
+        "Nggak, tadi aku yang terlalu sensitif. Maaf ya malah jadi kesal ke kamu.",
+        "No, I was too sensitive earlier. Sorry for taking my irritation out on you."
+      ],
+      [
+        "B",
+        "괜찮아. 요즘 피곤해서 그랬겠지. 나도 말을 좀 세게 했어.",
+        "Nggak apa-apa. Pasti karena akhir-akhir ini kamu capek. Aku juga ngomongnya agak keras.",
+        "It is fine. You must have been tired lately. I spoke a bit harshly too."
+      ],
+      [
+        "A",
+        "이해해 줘서 고마워. 오늘 커피는 내가 살게.",
+        "Makasih ya sudah mengerti. Hari ini kopinya aku yang traktir.",
+        "Thanks for understanding. Coffee is on me today."
+      ]
+    ],
+    "expr": [
+      [
+        "조금 전에는 제가 민감하게 반응했습니다.",
+        "아까는 내가 예민했어.",
+        "Tadi aku terlalu sensitif.",
+        "I was too sensitive earlier.",
+        "예민하다 sering dipakai untuk mengakui diri sendiri sedang mudah tersinggung.",
+        "예민하다 is commonly used to own up to being touchy or on edge."
+      ],
+      [
+        "이유 없이 화를 내서 죄송합니다.",
+        "괜히 너한테 짜증 내서 미안해.",
+        "Maaf malah melampiaskan kesal ke kamu.",
+        "Sorry for snapping at you for no reason.",
+        "괜히 berarti tanpa alasan jelas atau tidak seharusnya.",
+        "괜히 means unnecessarily or for no good reason."
+      ],
+      [
+        "커피 값은 제가 내겠습니다.",
+        "커피는 내가 살게.",
+        "Kopinya aku yang traktir.",
+        "Coffee is on me.",
+        "내가 살게 adalah cara paling hangat menutup permintaan maaf antar teman.",
+        "내가 살게 is the warmest everyday way to seal making up."
+      ]
+    ],
+    "vocab": [
+      [
+        "예민하다",
+        "sensitif / mudah tersinggung",
+        "to be sensitive"
+      ],
+      [
+        "괜히",
+        "tanpa alasan / malah jadi",
+        "unnecessarily"
+      ],
+      [
+        "짜증 내다",
+        "melampiaskan kesal",
+        "to get irritated at someone"
+      ],
+      [
+        "피곤하다",
+        "lelah / capek",
+        "to be tired"
+      ],
+      [
+        "세게",
+        "dengan keras (nada bicara)",
+        "harshly"
+      ],
+      [
+        "이해하다",
+        "mengerti / memahami",
+        "to understand"
+      ]
+    ],
+    "partner": "아니, 아까는 내가 예민했어. 괜히 너한테 짜증 내서 미안해.",
+    "replies": [
+      "괜찮아. 요즘 피곤해서 그랬겠지. 나도 말을 좀 세게 했어.",
+      "여기서 오른쪽으로 도시면 됩니다.",
+      "처방전을 약국에 내셔야 해요."
+    ],
+    "explainId": "Saat teman meminta maaf dengan tulus, terima dengan hangat dan tunjukkan empati.",
+    "explainEn": "When a friend apologizes sincerely, accept warmly and meet them halfway with empathy."
+  },
+  {
+    "g": 5,
+    "titleKo": "너무 속상해하지 마",
+    "idSub": "Menghibur teman yang sedang kecewa",
+    "enSub": "Comforting a friend after a setback",
+    "lines": [
+      [
+        "A",
+        "태현아, 얼굴이 안 좋아 보이는데 무슨 일 있었어?",
+        "Taehyun, wajahmu kelihatan murung, ada masalah apa?",
+        "Taehyun, you look down. Did something happen?"
+      ],
+      [
+        "B",
+        "오늘 면접 결과가 나왔는데 아쉽게 떨어졌어.",
+        "Hasil wawancara hari ini keluar, sayangnya aku tidak lolos.",
+        "My interview results came out today, and sadly I did not pass."
+      ],
+      [
+        "A",
+        "그랬구나. 그동안 열심히 준비했는데 너무 속상해하지 마.",
+        "Begitu ya. Padahal kamu sudah belajar keras, jangan terlalu sedih ya.",
+        "I see. You worked so hard for it, so please do not be too heartbroken."
+      ],
+      [
+        "B",
+        "최선을 다하긴 했는데 그래도 마음이 좀 무겁네.",
+        "Memang aku sudah berusaha maksimal, tapi tetap saja hatiku terasa berat.",
+        "I did my best, yet my heart still feels a bit heavy."
+      ],
+      [
+        "A",
+        "충분히 잘했어. 분명히 더 좋은 기회가 올 거야.",
+        "Kamu sudah melakukan yang terbaik. Pasti akan datang kesempatan yang lebih baik.",
+        "You did more than enough. A better opportunity will definitely come."
+      ]
+    ],
+    "expr": [
+      [
+        "너무 슬퍼하지 마세요.",
+        "너무 속상해하지 마.",
+        "Jangan terlalu sedih ya.",
+        "Do not be too upset.",
+        "속상하다 berarti kecewa atau sedih karena hal tidak berjalan sesuai harapan.",
+        "속상하다 captures feeling hurt or disappointed when things go wrong."
+      ],
+      [
+        "기분이 좋지 않습니다.",
+        "마음이 좀 무겁네.",
+        "Hatiku terasa agak berat.",
+        "My heart feels a bit heavy.",
+        "Ungkapan halus dan dewasa untuk menggambarkan perasaan terbebani.",
+        "A natural, understated way to express feeling weighed down."
+      ],
+      [
+        "더 좋은 기회가 반드시 올 것입니다.",
+        "분명히 더 좋은 기회가 올 거야.",
+        "Pasti akan datang kesempatan yang lebih baik.",
+        "A better opportunity will surely come.",
+        "Kalimat penyemangat klasik yang tulus untuk teman.",
+        "A sincere, comforting phrase Koreans often share with friends."
+      ]
+    ],
+    "vocab": [
+      [
+        "면접",
+        "wawancara kerja",
+        "job interview"
+      ],
+      [
+        "아쉽다",
+        "disayangkan",
+        "to be regrettable"
+      ],
+      [
+        "떨어지다",
+        "tidak lolos / gagal (ujian)",
+        "to fail / not pass"
+      ],
+      [
+        "속상하다",
+        "sedih / kecewa",
+        "to be upset"
+      ],
+      [
+        "최선을 다하다",
+        "berusaha sebaik mungkin",
+        "to do one's best"
+      ],
+      [
+        "기회",
+        "kesempatan",
+        "opportunity"
+      ]
+    ],
+    "partner": "오늘 면접 결과가 나왔는데 아쉽게 떨어졌어.",
+    "replies": [
+      "그랬구나. 그동안 열심히 준비했는데 너무 속상해하지 마.",
+      "진심으로 축하해. 오늘 한턱내야겠네.",
+      "교통카드 만 원만 충전해 주세요."
+    ],
+    "explainId": "Saat teman gagal wawancara, akui usahanya dulu lalu hibur dengan \"너무 속상해하지 마\".",
+    "explainEn": "When a friend fails an interview, validate their effort first and comfort them with \"너무 속상해하지 마\"."
+  },
+  {
+    "g": 5,
+    "titleKo": "진심으로 축하해",
+    "idSub": "Mengucapkan selamat atas kabar gembira",
+    "enSub": "Congratulating a friend on good news",
+    "lines": [
+      [
+        "A",
+        "태현아, 나 드디어 원하던 회사에 최종 합격했어!",
+        "Taehyun, akhirnya aku lolos tahap akhir di perusahaan yang aku mau!",
+        "Taehyun, I finally passed the final round at the company I wanted!"
+      ],
+      [
+        "B",
+        "정말? 와, 진심으로 축하해! 그동안 고생 많았어.",
+        "Benaran? Wah, selamat ya, ikut senang banget! Selama ini kamu sudah kerja keras.",
+        "Really? Wow, congratulations from the bottom of my heart! You worked so hard."
+      ],
+      [
+        "A",
+        "고마워. 네가 옆에서 많이 응원해 준 덕분이야.",
+        "Makasih ya. Ini semua berkat kamu yang selalu mendukungku.",
+        "Thank you. It is all thanks to you cheering me on."
+      ],
+      [
+        "B",
+        "아니야, 네가 열심히 해서 이뤄 낸 거지.",
+        "Nggak kok, itu karena kamu sendiri yang berjuang sampai berhasil.",
+        "Not at all, you achieved it because of your own hard work."
+      ],
+      [
+        "A",
+        "이번 주 금요일에 내가 저녁 살게. 꼭 나와.",
+        "Jumat ini aku traktir makan malam ya. Pokoknya harus datang.",
+        "Dinner is on me this Friday. Make sure you come."
+      ]
+    ],
+    "expr": [
+      [
+        "정말 축하드립니다.",
+        "진심으로 축하해!",
+        "Selamat ya, tulus dari hati!",
+        "Congratulations sincerely!",
+        "진심으로 menambahkan ketulusan yang hangat pada ucapan selamat.",
+        "진심으로 adds genuine warmth to a congratulatory message."
+      ],
+      [
+        "그동안 수고가 많았습니다.",
+        "그동안 고생 많았어.",
+        "Selama ini kamu sudah berjuang keras.",
+        "You have worked so hard.",
+        "Orang Korea hampir selalu mengakui kerja keras teman saat memberi selamat.",
+        "Koreans often pair congratulations with acknowledging the effort behind it."
+      ],
+      [
+        "당신의 응원 때문입니다.",
+        "응원해 준 덕분이야.",
+        "Berkat dukungan kamu.",
+        "It is thanks to your support.",
+        "-ㄴ 덕분에 digunakan untuk berterima kasih atas kontribusi positif seseorang.",
+        "-ㄴ 덕분에 expresses gratitude for someone's positive support."
+      ]
+    ],
+    "vocab": [
+      [
+        "드디어",
+        "akhirnya",
+        "finally"
+      ],
+      [
+        "최종 합격",
+        "lolos tahap akhir",
+        "final acceptance"
+      ],
+      [
+        "진심으로",
+        "dengan tulus",
+        "sincerely"
+      ],
+      [
+        "고생",
+        "kerja keras / susah payah",
+        "hard work"
+      ],
+      [
+        "응원하다",
+        "mendukung / menyemangati",
+        "to cheer on"
+      ],
+      [
+        "덕분에",
+        "berkat",
+        "thanks to"
+      ]
+    ],
+    "partner": "태현아, 나 드디어 원하던 회사에 최종 합격했어!",
+    "replies": [
+      "정말? 와, 진심으로 축하해! 그동안 고생 많았어.",
+      "어금니가 시려서 치과에 가야 할 것 같아.",
+      "죄송한데 영수증을 잃어버렸어요."
+    ],
+    "explainId": "Saat teman membawa kabar kelulusan, ucapkan selamat tulus dan hargai kerja kerasnya.",
+    "explainEn": "When a friend shares great news, congratulate them warmly and acknowledge their hard work."
+  },
+  {
+    "g": 5,
+    "titleKo": "부탁 하나만 해도 돼?",
+    "idSub": "Meminta bantuan kecil pada teman",
+    "enSub": "Asking a friend for a small favor",
+    "lines": [
+      [
+        "A",
+        "태현아, 지금 시간 괜찮아? 부탁 하나만 해도 돼?",
+        "Taehyun, sekarang sempat nggak? Boleh minta tolong satu hal?",
+        "Taehyun, do you have a moment? Can I ask you one small favor?"
+      ],
+      [
+        "B",
+        "응, 괜찮아. 무슨 부탁인데? 말해 봐.",
+        "Iya, nggak masalah. Minta tolong apa? Bilang saja.",
+        "Sure, go ahead. What is the favor? Tell me."
+      ],
+      [
+        "A",
+        "내일 집에 택배가 오는데 내가 지방에 가서 못 받아. 잠깐만 맡아 줄 수 있어?",
+        "Besok ada paket datang ke rumah tapi aku lagi ke luar kota jadi nggak bisa terima. Bisa tolong titip sebentar?",
+        "A package is arriving tomorrow, but I am out of town and cannot receive it. Could you hold onto it for a bit?"
+      ],
+      [
+        "B",
+        "그 정도야 쉽지. 경비실에 맡겨 두라고 하면 내가 챙겨 둘게.",
+        "Kalau cuma itu gampang. Minta ditaruh di pos satpam nanti aku ambilkan.",
+        "That is easy. Have them leave it at the security office and I will pick it up."
+      ],
+      [
+        "A",
+        "정말 고마워. 돌아올 때 맛있는 빵 사 올게.",
+        "Makasih banget ya. Nanti pas pulang aku belikan roti enak.",
+        "Thank you so much. I will bring you some nice bread when I get back."
+      ]
+    ],
+    "expr": [
+      [
+        "한 가지 부탁을 드려도 되겠습니까?",
+        "부탁 하나만 해도 돼?",
+        "Boleh minta tolong satu hal?",
+        "Can I ask you one favor?",
+        "하나만 membuat permintaan terdengar lebih ringan dan sopan.",
+        "Adding 하나만 makes asking a friend for a favor feel light and considerate."
+      ],
+      [
+        "잠시 보관해 주실 수 있습니까?",
+        "잠깐만 맡아 줄 수 있어?",
+        "Bisa tolong titip sebentar?",
+        "Could you hold onto it for a bit?",
+        "맡아 주다 berarti menjaga atau menyimpan barang titipan sementara.",
+        "맡아 주다 means to look after or hold something for someone."
+      ],
+      [
+        "그 일은 어렵지 않습니다.",
+        "그 정도야 쉽지.",
+        "Kalau cuma segitu sih gampang.",
+        "That is no trouble at all.",
+        "Jawaban santai untuk membuat teman tidak merasa sungkan.",
+        "An easygoing reply that puts your friend at ease."
+      ]
+    ],
+    "vocab": [
+      [
+        "부탁",
+        "permintaan tolong",
+        "favor"
+      ],
+      [
+        "택배",
+        "paket pengiriman",
+        "delivery parcel"
+      ],
+      [
+        "지방",
+        "daerah / luar kota",
+        "out of town / province"
+      ],
+      [
+        "맡아 주다",
+        "menjaga titipan",
+        "to hold onto / look after"
+      ],
+      [
+        "경비실",
+        "pos satpam apartemen",
+        "security office"
+      ],
+      [
+        "챙기다",
+        "mengambilkan / mengurus",
+        "to take care of / pick up"
+      ]
+    ],
+    "partner": "태현아, 지금 시간 괜찮아? 부탁 하나만 해도 돼?",
+    "replies": [
+      "응, 괜찮아. 무슨 부탁인데? 말해 봐.",
+      "앞 사거리에서 우회전해 주세요.",
+      "식후 삼십 분에 하루 세 번 드세요."
+    ],
+    "explainId": "Saat teman bertanya apakah boleh minta tolong, tanggapi dengan terbuka dan ramah.",
+    "explainEn": "When a friend asks if they can ask a favor, respond openly and warmly."
+  },
+  {
+    "g": 5,
+    "titleKo": "다음에 꼭 같이 가자",
+    "idSub": "Menolak ajakan teman dengan sopan",
+    "enSub": "Politely declining an invitation",
+    "lines": [
+      [
+        "B",
+        "유나야, 오늘 저녁에 새로 생긴 전시회 같이 보러 갈래?",
+        "Yuna, malam ini mau pergi lihat pameran baru bareng nggak?",
+        "Yuna, want to go see the new exhibition together this evening?"
+      ],
+      [
+        "A",
+        "가고 싶은데 어떡하지? 오늘 가족 모임이 있어서 어렵겠어.",
+        "Sebenarnya mau banget, gimana ya? Hari ini ada acara keluarga jadi susah.",
+        "I want to go, what should I do? I have a family gathering today, so it will be tough."
+      ],
+      [
+        "B",
+        "아, 가족 모임이면 어쩔 수 없지. 아쉽다.",
+        "Oh, kalau acara keluarga ya nggak bisa dihindari. Sayang banget.",
+        "Oh, if it is a family gathering, it cannot be helped. That is a shame."
+      ],
+      [
+        "A",
+        "미안해. 다음에 꼭 같이 가자. 내가 시간 먼저 맞출게.",
+        "Maaf ya. Lain kali kita pasti pergi bareng. Nanti aku yang sesuaikan waktuku duluan.",
+        "Sorry. Let us definitely go together next time. I will match your schedule next time."
+      ],
+      [
+        "B",
+        "알았어. 가족들이랑 즐거운 시간 보내고 와.",
+        "Oke. Selamat bersenang-senang bareng keluarga ya.",
+        "Got it. Have a great time with your family."
+      ]
+    ],
+    "expr": [
+      [
+        "오늘 일정이 있어서 가기 어렵습니다.",
+        "오늘 가족 모임이 있어서 어렵겠어.",
+        "Hari ini ada acara keluarga jadi susah.",
+        "I have a family gathering, so it will be tough.",
+        "어렵겠어 lebih halus daripada 안 돼 saat menolak ajakan.",
+        "어렵겠어 is much softer than a blunt 안 돼 when declining."
+      ],
+      [
+        "피할 수 없는 상황입니다.",
+        "어쩔 수 없지.",
+        "Mau gimana lagi / tidak bisa dihindari.",
+        "It cannot be helped.",
+        "Ungkapan pengertian agar teman tidak merasa bersalah.",
+        "An understanding phrase so your friend does not feel bad."
+      ],
+      [
+        "다음 기회에 반드시 함께 갑시다.",
+        "다음에 꼭 같이 가자.",
+        "Lain kali pasti kita pergi bareng ya.",
+        "Let us definitely go together next time.",
+        "Menjaga hubungan tetap hangat setelah menolak ajakan.",
+        "Keeps the friendship warm right after turning down an invite."
+      ]
+    ],
+    "vocab": [
+      [
+        "전시회",
+        "pameran",
+        "exhibition"
+      ],
+      [
+        "가족 모임",
+        "acara kumpul keluarga",
+        "family gathering"
+      ],
+      [
+        "어렵다",
+        "sulit / tidak bisa (halus)",
+        "to be difficult / tough"
+      ],
+      [
+        "어쩔 수 없다",
+        "tidak bisa dihindari",
+        "cannot be helped"
+      ],
+      [
+        "시간 맞추다",
+        "menyesuaikan jadwal",
+        "to coordinate schedules"
+      ],
+      [
+        "보내다",
+        "menghabiskan (waktu)",
+        "to spend (time)"
+      ]
+    ],
+    "partner": "아, 가족 모임이면 어쩔 수 없지. 아쉽다.",
+    "replies": [
+      "미안해. 다음에 꼭 같이 가자. 내가 시간 먼저 맞출게.",
+      "네, 이쪽으로 쭉 가시면 은행이 나옵니다.",
+      "내일 오전까지 보고서를 보내 드리겠습니다."
+    ],
+    "explainId": "Setelah teman mengerti penolakanmu, ucapkan maaf singkat dan tawarkan janji untuk lain kali.",
+    "explainEn": "After your friend understands your decline, apologize briefly and promise to make it up next time."
+  },
+  {
+    "g": 5,
+    "titleKo": "오랜만이다, 잘 지냈어?",
+    "idSub": "Menyapa teman lama setelah sekian lama",
+    "enSub": "Catching up after a long time",
+    "lines": [
+      [
+        "A",
+        "어, 태현이 아니야? 진짜 오랜만이다, 잘 지냈어?",
+        "Eh, ini Taehyun kan? Lama banget nggak ketemu, apa kabar?",
+        "Hey, is that Taehyun? Long time no see, how have you been?"
+      ],
+      [
+        "B",
+        "유나야! 여기서 다 만나네. 나는 잘 지냈지, 너는?",
+        "Yuna! Nggak nyangka ketemu di sini. Aku baik, kamu gimana?",
+        "Yuna! Fancy meeting you here. I have been good, how about you?"
+      ],
+      [
+        "A",
+        "나도 잘 지내. 요즘은 이 근처에서 일해?",
+        "Aku juga baik. Akhir-akhir ini kerja di sekitar sini?",
+        "I am doing well too. Do you work around here these days?"
+      ],
+      [
+        "B",
+        "응, 지난달에 회사를 이쪽으로 옮겼어. 너는 아직 그대로야?",
+        "Iya, bulan lalu kantorku pindah ke daerah sini. Kamu masih sama?",
+        "Yes, I moved to a company around here last month. Are you still at the same place?"
+      ],
+      [
+        "A",
+        "응, 똑같아. 잠깐 시간 있으면 커피 한잔하면서 얘기하자.",
+        "Iya, masih sama. Kalau ada waktu sebentar, yuk ngobrol sambil ngopi.",
+        "Yes, same as before. If you have a minute, let us catch up over coffee."
+      ]
+    ],
+    "expr": [
+      [
+        "오랜만입니다. 잘 지내셨습니까?",
+        "오랜만이다, 잘 지냈어?",
+        "Lama nggak ketemu, apa kabar?",
+        "Long time no see, how have you been?",
+        "Sapaan paling alami dan hangat saat bertemu teman lama.",
+        "The most natural, warm greeting when running into an old friend."
+      ],
+      [
+        "이곳에서 우연히 만나게 되었습니다.",
+        "여기서 다 만나네.",
+        "Nggak nyangka ketemu di sini ya.",
+        "Fancy meeting you here.",
+        "다 dipakai untuk mengekspresikan rasa terkejut yang menyenangkan.",
+        "다 adds a surprised, delighted nuance to running into someone."
+      ],
+      [
+        "커피를 마시면서 이야기합시다.",
+        "커피 한잔하면서 얘기하자.",
+        "Yuk ngobrol sambil minum kopi.",
+        "Let us chat over a cup of coffee.",
+        "한잔하다 berarti minum bersama, bisa kopi atau minuman lain.",
+        "한잔하다 means having a drink together, often coffee in daytime."
+      ]
+    ],
+    "vocab": [
+      [
+        "오랜만",
+        "lama tidak bertemu",
+        "long time no see"
+      ],
+      [
+        "근처",
+        "sekitar / dekat sini",
+        "nearby"
+      ],
+      [
+        "지난달",
+        "bulan lalu",
+        "last month"
+      ],
+      [
+        "옮기다",
+        "pindah (tempat/kerja)",
+        "to move / transfer"
+      ],
+      [
+        "그대로",
+        "masih sama seperti dulu",
+        "still the same"
+      ],
+      [
+        "한잔하다",
+        "minum segelas (kopi/teh)",
+        "to have a cup of something"
+      ]
+    ],
+    "partner": "어, 태현이 아니야? 진짜 오랜만이다, 잘 지냈어?",
+    "replies": [
+      "유나야! 여기서 다 만나네. 나는 잘 지냈지, 너는?",
+      "죄송하지만 반품은 일주일 이내만 가능합니다.",
+      "먼저 들어가 보겠습니다. 수고하셨습니다."
+    ],
+    "explainId": "Saat tak sengaja bertemu teman lama, balas dengan antusias lalu tanyakan kabarnya balik.",
+    "explainEn": "When bumping into an old friend, respond warmly and ask how they have been in return."
+  },
+  {
+    "g": 5,
+    "titleKo": "고민이 있으면 편하게 말해",
+    "idSub": "Mendengarkan curhatan teman dengan hangat",
+    "enSub": "Talking over a personal worry",
+    "lines": [
+      [
+        "A",
+        "태현아, 요즘 무슨 생각 많아 보여. 고민이 있으면 편하게 말해.",
+        "Taehyun, belakangan ini kamu kelihatan banyak pikiran. Kalau ada yang bikin bingung, cerita saja santai.",
+        "Taehyun, you look like you have a lot on your mind lately. If something is bothering you, feel free to tell me."
+      ],
+      [
+        "B",
+        "사실 이직을 할지 말지 계속 망설이고 있어.",
+        "Sebenarnya aku masih terus ragu mau pindah kerja atau tidak.",
+        "Honestly, I keep hesitating over whether to change jobs or not."
+      ],
+      [
+        "A",
+        "그래? 지금 회사에서 힘든 점이 있어?",
+        "Begitu ya? Ada hal yang berat di kantor yang sekarang?",
+        "Really? Is something difficult at your current company?"
+      ],
+      [
+        "B",
+        "사람들은 좋은데 내가 배우고 싶은 분야가 달라서 고민이야.",
+        "Orang-orangnya baik, tapi bidang yang ingin aku pelajari berbeda jadi aku bingung.",
+        "The people are nice, but the field I want to learn is different, so I am torn."
+      ],
+      [
+        "A",
+        "충분히 고민될 만하네. 천천히 장단점을 같이 정리해 보자.",
+        "Wajar banget kalau bingung. Yuk pelan-pelan kita susun kelebihan dan kekurangannya bareng.",
+        "That is totally understandable. Let us slowly list the pros and cons together."
+      ]
+    ],
+    "expr": [
+      [
+        "고민이 있다면 부담 없이 말씀하세요.",
+        "고민이 있으면 편하게 말해.",
+        "Kalau ada masalah, cerita saja santai.",
+        "If you have a worry, feel free to share.",
+        "편하게 말해 membuat teman merasa aman untuk terbuka.",
+        "편하게 말해 makes a friend feel safe opening up."
+      ],
+      [
+        "결정을 못 하고 있습니다.",
+        "계속 망설이고 있어.",
+        "Aku terus ragu-ragu.",
+        "I keep hesitating.",
+        "망설이다 berarti bimbang saat menghadapi pilihan penting.",
+        "망설이다 means to hesitate over a big decision."
+      ],
+      [
+        "충분히 고민할 이유가 있습니다.",
+        "충분히 고민될 만하네.",
+        "Wajar banget kalau jadi kepikiran.",
+        "That is totally worth thinking over.",
+        "-ㄹ 만하다 berarti pantas atau masuk akal.",
+        "-ㄹ 만하다 expresses that a reaction is completely reasonable."
+      ]
+    ],
+    "vocab": [
+      [
+        "고민",
+        "kekhawatiran / kegalauan",
+        "worry / dilemma"
+      ],
+      [
+        "편하게",
+        "dengan nyaman / santai",
+        "comfortably / freely"
+      ],
+      [
+        "이직",
+        "pindah kerja",
+        "changing jobs"
+      ],
+      [
+        "망설이다",
+        "ragu-ragu",
+        "to hesitate"
+      ],
+      [
+        "분야",
+        "bidang",
+        "field / area"
+      ],
+      [
+        "장단점",
+        "kelebihan dan kekurangan",
+        "pros and cons"
+      ]
+    ],
+    "partner": "태현아, 요즘 무슨 생각 많아 보여. 고민이 있으면 편하게 말해.",
+    "replies": [
+      "사실 이직을 할지 말지 계속 망설이고 있어.",
+      "몇 번 출구로 나가야 시청이 나오나요?",
+      "기장만 조금 줄여 주실 수 있어요?"
+    ],
+    "explainId": "Saat teman menawarkan diri untuk mendengarkan, mulailah bercerita secara jujur dengan \"사실...\".",
+    "explainEn": "When a friend invites you to open up, share honestly starting with \"사실...\" (honestly)."
+  },
+  {
+    "g": 6,
+    "titleKo": "앞 사거리에서 세워 주세요",
+    "idSub": "Memberi tahu sopir taksi tempat berhenti",
+    "enSub": "Telling a taxi driver where to stop",
+    "lines": [
+      [
+        "A",
+        "어서 오세요. 어디로 모실까요?",
+        "Selamat datang. Mau diantar ke mana?",
+        "Welcome. Where can I take you?"
+      ],
+      [
+        "B",
+        "시청역 쪽으로 가 주세요. 조금 급해서 부탁드릴게요.",
+        "Tolong ke arah Stasiun Balai Kota. Saya agak buru-buru, mohon bantuannya.",
+        "Please head toward City Hall Station. I am in a bit of a hurry, thank you."
+      ],
+      [
+        "A",
+        "네, 알겠습니다. 출발하겠습니다.",
+        "Baik, saya mengerti. Kita berangkat ya.",
+        "Understood. We will head out now."
+      ],
+      [
+        "B",
+        "기사님, 저 앞 사거리에서 세워 주세요. 여기서 내릴게요.",
+        "Pak sopir, tolong berhenti di perempatan depan itu ya. Saya turun di sini.",
+        "Driver, please stop at the intersection ahead. I will get off here."
+      ],
+      [
+        "A",
+        "네, 안전하게 우측에 세워 드리겠습니다. 카드 결제하시나요?",
+        "Baik, saya berhenti dengan aman di sisi kanan. Bayar pakai kartu?",
+        "Sure, I will pull over safely on the right. Are you paying by card?"
+      ]
+    ],
+    "expr": [
+      [
+        "어디로 가시겠습니까?",
+        "어디로 모실까요?",
+        "Mau diantar ke mana?",
+        "Where may I take you?",
+        "모시다 adalah bentuk sangat sopan yang biasa dipakai sopir taksi di Korea.",
+        "모시다 is the polite honorific phrase Korean taxi drivers use."
+      ],
+      [
+        "앞에 있는 교차로에서 멈춰 주세요.",
+        "앞 사거리에서 세워 주세요.",
+        "Tolong berhenti di perempatan depan.",
+        "Please stop at the intersection ahead.",
+        "차를 세우다 berarti menghentikan mobil; wajib dikuasai saat naik taksi.",
+        "세우다 means to pull over a vehicle; essential for taking taxis."
+      ],
+      [
+        "이곳에서 하차하겠습니다.",
+        "여기서 내릴게요.",
+        "Saya turun di sini ya.",
+        "I will get off here.",
+        "내리다 digunakan untuk turun dari semua jenis kendaraan.",
+        "내리다 is the everyday verb for getting off any transit."
+      ]
+    ],
+    "vocab": [
+      [
+        "모시다",
+        "mengantar (sangat sopan)",
+        "to take / escort (polite)"
+      ],
+      [
+        "사거리",
+        "perempatan jalan",
+        "intersection"
+      ],
+      [
+        "세우다",
+        "menghentikan kendaraan",
+        "to pull over / stop"
+      ],
+      [
+        "내리다",
+        "turun (dari kendaraan)",
+        "to get off"
+      ],
+      [
+        "우측",
+        "sisi kanan",
+        "right side"
+      ],
+      [
+        "결제하다",
+        "membayar",
+        "to pay"
+      ]
+    ],
+    "partner": "기사님, 저 앞 사거리에서 세워 주세요. 여기서 내릴게요.",
+    "replies": [
+      "네, 안전하게 우측에 세워 드리겠습니다. 카드 결제하시나요?",
+      "다음 주 금요일에 연차 써도 될까요?",
+      "목이 칼칼하고 열이 조금 나요."
+    ],
+    "explainId": "Saat penumpang meminta berhenti, sopir akan menepi dengan aman dan menanyakan metode pembayaran.",
+    "explainEn": "When a passenger asks to stop, the driver pulls over safely and asks how they will pay."
+  },
+  {
+    "g": 6,
+    "titleKo": "반대편으로 탔네요",
+    "idSub": "Sadar naik kereta arah yang salah",
+    "enSub": "Realizing you took the wrong subway direction",
+    "lines": [
+      [
+        "B",
+        "저기요, 제가 홍대입구로 가야 하는데 반대편으로 탔네요.",
+        "Permisi, saya harus ke Hongik Univ., tapi ternyata naik arah sebaliknya.",
+        "Excuse me, I need to go to Hongik Univ., but I got on going the opposite way."
+      ],
+      [
+        "A",
+        "아, 다음 역에서 내리신 다음 반대쪽 승강장으로 건너가시면 돼요.",
+        "Oh, turun di stasiun berikutnya lalu menyeberang ke peron seberang saja.",
+        "Oh, just get off at the next station and cross over to the opposite platform."
+      ],
+      [
+        "B",
+        "개찰구를 나갔다가 다시 들어가야 하나요?",
+        "Apakah saya harus keluar gerbang tiket lalu masuk lagi?",
+        "Do I need to exit the ticket gate and go back in?"
+      ],
+      [
+        "A",
+        "이 역은 안에서 바로 건너갈 수 있어서 카드를 다시 안 찍으셔도 돼요.",
+        "Di stasiun ini bisa langsung menyeberang di dalam, jadi tidak perlu tap kartu lagi.",
+        "You can cross over inside at this station, so you do not need to tap your card again."
+      ],
+      [
+        "B",
+        "정말 다행이네요. 친절하게 알려 주셔서 감사합니다.",
+        "Syukurlah. Terima kasih banyak sudah memberi tahu dengan ramah.",
+        "What a relief. Thank you for explaining so kindly."
+      ]
+    ],
+    "expr": [
+      [
+        "반대 방향 열차를 탔습니다.",
+        "반대편으로 탔네요.",
+        "Ternyata saya naik arah sebaliknya.",
+        "I ended up going the opposite direction.",
+        "-네요 mengekspresikan momen saat baru menyadari kesalahan.",
+        "-네요 expresses the moment you realize a mistake."
+      ],
+      [
+        "반대편 승강장으로 이동하시면 됩니다.",
+        "반대쪽 승강장으로 건너가시면 돼요.",
+        "Tinggal menyeberang ke peron seberang.",
+        "Just cross over to the opposite platform.",
+        "건너가다 adalah kata tepat untuk pindah ke peron seberang.",
+        "건너가다 is the natural verb for crossing to the other platform."
+      ],
+      [
+        "교통카드를 태그하지 않으셔도 됩니다.",
+        "카드를 다시 안 찍으셔도 돼요.",
+        "Tidak perlu tap kartu lagi.",
+        "You do not need to tap your card again.",
+        "카드를 찍다 adalah ungkapan sehari-hari untuk tap kartu transportasi.",
+        "카드를 찍다 is the everyday Korean phrase for tapping a transit card."
+      ]
+    ],
+    "vocab": [
+      [
+        "반대편",
+        "arah sebaliknya / seberang",
+        "opposite side / direction"
+      ],
+      [
+        "승강장",
+        "peron kereta",
+        "platform"
+      ],
+      [
+        "건너가다",
+        "menyeberang",
+        "to cross over"
+      ],
+      [
+        "개찰구",
+        "gerbang tiket",
+        "ticket gate"
+      ],
+      [
+        "카드를 찍다",
+        "tap kartu",
+        "to tap a card"
+      ],
+      [
+        "다행이다",
+        "syukurlah / untunglah",
+        "to be a relief"
+      ]
+    ],
+    "partner": "개찰구를 나갔다가 다시 들어가야 하나요?",
+    "replies": [
+      "이 역은 안에서 바로 건너갈 수 있어서 카드를 다시 안 찍으셔도 돼요.",
+      "이 옷은 한 치수 큰 걸로 가져다 드릴게요.",
+      "아까는 내가 너무 예민했어. 미안해."
+    ],
+    "explainId": "Saat bertanya apakah harus keluar gerbang tiket, petugas menjelaskan cara pindah peron di dalam stasiun.",
+    "explainEn": "When asking about exiting the gate, the staff explains whether you can cross inside without tapping again."
+  },
+  {
+    "g": 6,
+    "titleKo": "가방을 두고 내렸어요",
+    "idSub": "Melaporkan barang tertinggal di kereta",
+    "enSub": "Reporting a lost item on transit",
+    "lines": [
+      [
+        "B",
+        "실례합니다. 방금 지하철 선반에 가방을 두고 내렸어요.",
+        "Permisi. Barusan tas saya tertinggal di rak kereta bawah tanah.",
+        "Excuse me. I just left my bag on the subway overhead rack."
+      ],
+      [
+        "A",
+        "당황하지 마세요. 몇 시쯤 어떤 열차에서 내리셨는지 기억나세요?",
+        "Jangan panik. Ingat sekitar jam berapa dan dari kereta mana Anda turun?",
+        "Do not panic. Do you remember what time and which train you got off?"
+      ],
+      [
+        "B",
+        "오 분 전에 이호선 외선순환 열차 세 번째 칸에서 내렸어요.",
+        "Lima menit lalu saya turun dari gerbong ketiga Jalur 2 arah luar.",
+        "Five minutes ago, I got off the third car of the Line 2 outer circle train."
+      ],
+      [
+        "A",
+        "가방 색깔이 어떻게 되나요? 바로 다음 역에 연락해 드릴게요.",
+        "Warna tasnya apa ya? Saya langsung hubungi stasiun berikutnya.",
+        "What color is the bag? I will call the next station right away."
+      ],
+      [
+        "B",
+        "검은색 백팩이고 안에 우산이 들어 있어요. 정말 감사합니다.",
+        "Ransel warna hitam dan di dalamnya ada payung. Terima kasih banyak.",
+        "It is a black backpack with an umbrella inside. Thank you so much."
+      ]
+    ],
+    "expr": [
+      [
+        "가방을 잊어버리고 하차했습니다.",
+        "가방을 두고 내렸어요.",
+        "Tas saya tertinggal saat turun.",
+        "I left my bag behind when I got off.",
+        "두고 내리다 adalah frasa wajib saat barang tertinggal di bus, taksi, atau kereta.",
+        "두고 내리다 is the exact phrase for leaving something behind on transit."
+      ],
+      [
+        "놀라지 마세요.",
+        "당황하지 마세요.",
+        "Jangan panik.",
+        "Do not panic.",
+        "Ucapan petugas untuk menenangkan penumpang yang kehilangan barang.",
+        "Staff use this to calm passengers who have lost an item."
+      ],
+      [
+        "가방의 색상은 무엇입니까?",
+        "가방 색깔이 어떻게 되나요?",
+        "Warna tasnya apa ya?",
+        "What color is the bag?",
+        "어떻게 되나요? adalah pola sopan untuk menanyakan detail informasi.",
+        "어떻게 되나요? is a polite pattern for asking details."
+      ]
+    ],
+    "vocab": [
+      [
+        "선반",
+        "rak atas (di kereta)",
+        "overhead rack"
+      ],
+      [
+        "두고 내리다",
+        "meninggalkan barang saat turun",
+        "to leave behind on transit"
+      ],
+      [
+        "당황하다",
+        "panik / bingung",
+        "to panic"
+      ],
+      [
+        "열차",
+        "kereta api",
+        "train"
+      ],
+      [
+        "칸",
+        "gerbong kereta",
+        "train car"
+      ],
+      [
+        "색깔",
+        "warna",
+        "color"
+      ]
+    ],
+    "partner": "실례합니다. 방금 지하철 선반에 가방을 두고 내렸어요.",
+    "replies": [
+      "당황하지 마세요. 몇 시쯤 어떤 열차에서 내리셨는지 기억나세요?",
+      "끝만 조금 다듬어 드릴까요?",
+      "회의 자료 준비가 다 끝났습니다."
+    ],
+    "explainId": "Petugas akan menenangkan penumpang lalu menanyakan waktu dan nomor kereta untuk melacak barang.",
+    "explainEn": "Station staff reassure you first and ask for the time and train details to locate the item."
+  },
+  {
+    "g": 6,
+    "titleKo": "몇 번 출구로 나가야 해요?",
+    "idSub": "Menanyakan nomor pintu keluar stasiun",
+    "enSub": "Asking which subway exit to take",
+    "lines": [
+      [
+        "B",
+        "저기요, 국립중앙박물관에 가려면 몇 번 출구로 나가야 해요?",
+        "Permisi, kalau mau ke Museum Nasional Korea harus keluar pintu nomor berapa?",
+        "Excuse me, which exit should I take to go to the National Museum of Korea?"
+      ],
+      [
+        "A",
+        "이촌역 이번 출구로 나가시면 박물관 나들길로 바로 연결돼요.",
+        "Keluar lewat Pintu 2 Stasiun Ichon, langsung terhubung ke lorong museum.",
+        "Go out Exit 2 of Ichon Station, and it connects straight to the museum walkway."
+      ],
+      [
+        "B",
+        "엘리베이터도 이번 출구 쪽에 있나요?",
+        "Apakah lift juga ada di arah Pintu 2?",
+        "Is there an elevator near Exit 2 as well?"
+      ],
+      [
+        "A",
+        "네, 에스컬레이터 옆에 엘리베이터가 있어서 편하게 올라가실 수 있어요.",
+        "Ya, ada lift di sebelah eskalator jadi Anda bisa naik dengan nyaman.",
+        "Yes, there is an elevator next to the escalator, so you can go up comfortably."
+      ],
+      [
+        "B",
+        "알려 주셔서 감사합니다. 덕분에 쉽게 찾겠어요.",
+        "Terima kasih sudah memberi tahu. Berkat Anda saya jadi mudah menemukannya.",
+        "Thank you for telling me. I will find it easily thanks to you."
+      ]
+    ],
+    "expr": [
+      [
+        "어느 출구로 나가야 합니까?",
+        "몇 번 출구로 나가야 해요?",
+        "Harus keluar lewat pintu nomor berapa?",
+        "Which exit should I take?",
+        "Stasiun di Korea punya banyak nomor pintu keluar, kalimat ini sangat sering dipakai.",
+        "Korean stations have many numbered exits, making this question essential."
+      ],
+      [
+        "바로 이어져 있습니다.",
+        "바로 연결돼요.",
+        "Langsung terhubung.",
+        "It connects directly.",
+        "연결되다 dipakai untuk jalur bawah tanah yang terhubung ke gedung tujuan.",
+        "연결되다 is used when an underground passage leads straight into a building."
+      ],
+      [
+        "편리하게 이동하실 수 있습니다.",
+        "편하게 올라가실 수 있어요.",
+        "Anda bisa naik dengan nyaman.",
+        "You can go up comfortably.",
+        "Sangat berguna saat membawa koper atau kereta bayi.",
+        "Helpful phrasing when carrying luggage or a stroller."
+      ]
+    ],
+    "vocab": [
+      [
+        "박물관",
+        "museum",
+        "museum"
+      ],
+      [
+        "출구",
+        "pintu keluar",
+        "exit"
+      ],
+      [
+        "연결되다",
+        "terhubung",
+        "to be connected"
+      ],
+      [
+        "엘리베이터",
+        "lift",
+        "elevator"
+      ],
+      [
+        "에스컬레이터",
+        "eskalator",
+        "escalator"
+      ],
+      [
+        "쉽다",
+        "mudah",
+        "to be easy"
+      ]
+    ],
+    "partner": "저기요, 국립중앙박물관에 가려면 몇 번 출구로 나가야 해요?",
+    "replies": [
+      "이촌역 이번 출구로 나가시면 박물관 나들길로 바로 연결돼요.",
+      "약 알레르기가 있으시면 꼭 말씀해 주세요.",
+      "시간 될 때 오랜만에 밥이나 먹자."
+    ],
+    "explainId": "Saat ditanya nomor pintu keluar, sebutkan nomor pintu yang tepat dan petunjuk tambahannya.",
+    "explainEn": "When asked for an exit number, give the exact exit number and a clear landmark or connection."
+  },
+  {
+    "g": 6,
+    "titleKo": "여기서 갈아타면 되나요?",
+    "idSub": "Memastikan jalur transit kereta bawah tanah",
+    "enSub": "Checking a subway transfer line",
+    "lines": [
+      [
+        "B",
+        "실례합니다. 잠실로 가려고 하는데 여기서 갈아타면 되나요?",
+        "Permisi. Saya mau ke Jamsil, apakah benar transit di sini?",
+        "Excuse me. I am heading to Jamsil, should I transfer here?"
+      ],
+      [
+        "A",
+        "네, 맞아요. 여기서 이호선으로 갈아타시면 잠실까지 한 번에 가요.",
+        "Ya, benar. Transit ke Jalur 2 di sini, nanti langsung sampai ke Jamsil.",
+        "Yes, that is right. Transfer to Line 2 here and it goes straight to Jamsil."
+      ],
+      [
+        "B",
+        "이호선 타는 곳은 어느 방향 표지판을 따라가면 되나요?",
+        "Untuk naik Jalur 2, saya harus ikuti papan petunjuk arah mana?",
+        "Which sign should I follow to get to Line 2?"
+      ],
+      [
+        "A",
+        "바닥에 있는 초록색 선을 따라가시면 돼요. 환승 통로가 바로 나와요.",
+        "Ikuti saja garis hijau di lantai. Lorong transitnya langsung kelihatan.",
+        "Just follow the green line on the floor. You will reach the transfer passage right away."
+      ],
+      [
+        "B",
+        "바닥에 색깔로 표시가 되어 있군요. 정말 감사합니다.",
+        "Oh, ternyata ada tanda warna di lantai. Terima kasih banyak.",
+        "Oh, it is color-coded on the floor. Thank you so much."
+      ]
+    ],
+    "expr": [
+      [
+        "이 역에서 환승하면 됩니까?",
+        "여기서 갈아타면 되나요?",
+        "Apakah saya transit di sini?",
+        "Should I transfer here?",
+        "갈아타다 adalah kata sehari-hari untuk ganti kereta atau bus.",
+        "갈아타다 is the everyday verb for transferring trains or buses."
+      ],
+      [
+        "환승 없이 도착합니다.",
+        "잠실까지 한 번에 가요.",
+        "Langsung sampai ke Jamsil sekali jalan.",
+        "It goes straight to Jamsil in one ride.",
+        "한 번에 가다 berarti tidak perlu transit lagi setelah itu.",
+        "한 번에 가다 means going directly without another transfer."
+      ],
+      [
+        "안내선을 따라 이동하세요.",
+        "초록색 선을 따라가시면 돼요.",
+        "Ikuti saja garis warna hijaunya.",
+        "Just follow the green line.",
+        "Di Seoul, setiap jalur kereta punya warna khusus di lantai dan dinding.",
+        "In Seoul subways, each line has its own color guide on the floor."
+      ]
+    ],
+    "vocab": [
+      [
+        "갈아타다",
+        "transit / ganti kereta",
+        "to transfer"
+      ],
+      [
+        "한 번에",
+        "sekali jalan / langsung",
+        "in one go / directly"
+      ],
+      [
+        "표지판",
+        "papan petunjuk",
+        "signboard"
+      ],
+      [
+        "따라가다",
+        "mengikuti",
+        "to follow"
+      ],
+      [
+        "환승 통로",
+        "lorong transit",
+        "transfer passage"
+      ],
+      [
+        "표시",
+        "tanda / penanda",
+        "marking / indicator"
+      ]
+    ],
+    "partner": "실례합니다. 잠실로 가려고 하는데 여기서 갈아타면 되나요?",
+    "replies": [
+      "네, 맞아요. 여기서 이호선으로 갈아타시면 잠실까지 한 번에 가요.",
+      "봉투 하나 필요하신가요?",
+      "발목을 삐끗해서 많이 부었어요."
+    ],
+    "explainId": "Konfirmasi bahwa stasiunnya benar lalu sebutkan nomor jalur transit yang harus diambil.",
+    "explainEn": "Confirm it is the right transfer station and clearly state which line to switch to."
+  },
+  {
+    "g": 6,
+    "titleKo": "막차가 몇 시예요?",
+    "idSub": "Menanyakan jam kereta terakhir",
+    "enSub": "Asking about the last train",
+    "lines": [
+      [
+        "B",
+        "저기요, 서울역 방면 막차가 몇 시예요?",
+        "Permisi, kereta terakhir ke arah Stasiun Seoul jam berapa?",
+        "Excuse me, what time is the last train toward Seoul Station?"
+      ],
+      [
+        "A",
+        "평일 기준으로 열한 시 오십 분이 막차입니다.",
+        "Untuk hari kerja, kereta terakhir jam 11.50 malam.",
+        "On weekdays, the last train is at 11:50 p.m."
+      ],
+      [
+        "B",
+        "주말에는 시간이 조금 더 이른가요?",
+        "Apakah di akhir pekan waktunya sedikit lebih awal?",
+        "Is it a little earlier on weekends?"
+      ],
+      [
+        "A",
+        "네, 토요일하고 일요일은 열한 시에 끊겨요. 미리 확인하셔야 해요.",
+        "Ya, hari Sabtu dan Minggu berhenti beroperasi jam sebelas. Anda harus cek sebelumnya.",
+        "Yes, on Saturdays and Sundays service stops at eleven. Be sure to check ahead."
+      ],
+      [
+        "B",
+        "미리 물어보길 잘했네요. 감사합니다.",
+        "Untung saya tanya dulu. Terima kasih.",
+        "I am glad I asked in advance. Thank you."
+      ]
+    ],
+    "expr": [
+      [
+        "마지막 열차 시각이 언제입니까?",
+        "막차가 몇 시예요?",
+        "Kereta terakhir jam berapa?",
+        "What time is the last train?",
+        "막차 dipakai untuk kereta atau bus terakhir di malam hari.",
+        "막차 refers to the last train or bus of the night."
+      ],
+      [
+        "열한 시에 운행이 종료됩니다.",
+        "열한 시에 끊겨요.",
+        "Jam sebelas sudah habis/berhenti beroperasi.",
+        "Service stops at eleven.",
+        "차가 끊기다 adalah ungkapan alami untuk transportasi umum yang sudah selesai beroperasi.",
+        "차가 끊기다 is the idiomatic phrase for transit stopping for the night."
+      ],
+      [
+        "미리 질문하길 잘했습니다.",
+        "미리 물어보길 잘했네요.",
+        "Untung saya tanya dulu sebelumnya.",
+        "I am glad I asked ahead of time.",
+        "-길 잘하다 mengungkapkan rasa lega atas keputusan yang tepat.",
+        "-길 잘하다 expresses being glad you did something."
+      ]
+    ],
+    "vocab": [
+      [
+        "방면",
+        "arah menuju",
+        "bound for / direction"
+      ],
+      [
+        "막차",
+        "kereta/bus terakhir",
+        "last train or bus"
+      ],
+      [
+        "평일",
+        "hari kerja",
+        "weekday"
+      ],
+      [
+        "이르다",
+        "lebih awal",
+        "to be early"
+      ],
+      [
+        "끊기다",
+        "berhenti beroperasi / habis",
+        "to stop running"
+      ],
+      [
+        "미리",
+        "sebelumnya / terlebih dahulu",
+        "in advance"
+      ]
+    ],
+    "partner": "주말에는 시간이 조금 더 이른가요?",
+    "replies": [
+      "네, 토요일하고 일요일은 열한 시에 끊겨요. 미리 확인하셔야 해요.",
+      "이 색깔이 피부 톤에 정말 잘 어울리네요.",
+      "오랜만이다, 잘 지냈어?"
+    ],
+    "explainId": "Saat ditanya jadwal akhir pekan, beri tahu jam berakhirnya layanan dengan jelas agar penumpang tidak ketinggalan.",
+    "explainEn": "When asked about weekend hours, clearly give the cutoff time so the rider does not get stranded."
+  },
+  {
+    "g": 6,
+    "titleKo": "교통카드 충전해 주세요",
+    "idSub": "Mengisi saldo kartu transportasi",
+    "enSub": "Recharging a transit card",
+    "lines": [
+      [
+        "B",
+        "안녕하세요. 교통카드 충전해 주세요.",
+        "Halo. Tolong isi saldo kartu transportasi saya.",
+        "Hello. Please recharge my transit card."
+      ],
+      [
+        "A",
+        "네, 얼마 충전해 드릴까요?",
+        "Baik, mau isi berapa?",
+        "Sure, how much would you like to add?"
+      ],
+      [
+        "B",
+        "만 원 충전해 주세요. 현금으로 드릴게요.",
+        "Tolong isi sepuluh ribu won. Saya bayar pakai tunai.",
+        "Please add ten thousand won. I will pay in cash."
+      ],
+      [
+        "A",
+        "카드를 여기 단말기에 올려 두세요. 잔액이 만 이천삼백 원이 되었습니다.",
+        "Silakan letakkan kartunya di mesin ini. Saldonya sekarang menjadi 12.300 won.",
+        "Please place your card on this reader. Your balance is now 12,300 won."
+      ],
+      [
+        "B",
+        "영수증은 괜찮아요. 감사합니다.",
+        "Struknya tidak usah. Terima kasih.",
+        "I do not need a receipt. Thank you."
+      ]
+    ],
+    "expr": [
+      [
+        "교통카드 금액을 충전해 주십시오.",
+        "교통카드 충전해 주세요.",
+        "Tolong isi saldo kartu transportasi.",
+        "Please top up my transit card.",
+        "Bisa dipakai di loket stasiun maupun minimarket di seluruh Korea.",
+        "Works at both subway booths and convenience stores across Korea."
+      ],
+      [
+        "카드를 기기에 올려놓으세요.",
+        "단말기에 올려 두세요.",
+        "Letakkan di mesin pembaca kartu.",
+        "Place it on the card reader.",
+        "올려 두다 berarti meletakkan kartu sampai proses selesai.",
+        "올려 두다 means to leave the card resting on the pad until it finishes."
+      ],
+      [
+        "영수증은 필요 없습니다.",
+        "영수증은 괜찮아요.",
+        "Struknya tidak usah.",
+        "No receipt needed, thanks.",
+        "괜찮아요 adalah cara sopan dan alami menolak struk atau kantong.",
+        "괜찮아요 is the polite, natural way to decline a receipt."
+      ]
+    ],
+    "vocab": [
+      [
+        "교통카드",
+        "kartu transportasi",
+        "transit card"
+      ],
+      [
+        "충전하다",
+        "mengisi saldo",
+        "to recharge / top up"
+      ],
+      [
+        "현금",
+        "uang tunai",
+        "cash"
+      ],
+      [
+        "단말기",
+        "mesin pembaca kartu",
+        "card reader / terminal"
+      ],
+      [
+        "잔액",
+        "sisa saldo",
+        "balance"
+      ],
+      [
+        "영수증",
+        "struk / kuitansi",
+        "receipt"
+      ]
+    ],
+    "partner": "안녕하세요. 교통카드 충전해 주세요.",
+    "replies": [
+      "네, 얼마 충전해 드릴까요?",
+      "소화가 안 되고 속이 더부룩해요.",
+      "내일 오전까지 드려도 될까요?"
+    ],
+    "explainId": "Saat pelanggan ingin mengisi kartu transportasi, petugas menanyakan nominal yang ingin diisi.",
+    "explainEn": "When a customer asks to top up a transit card, staff ask how much they would like to add."
+  },
+  {
+    "g": 6,
+    "titleKo": "인천공항 가는 버스 맞나요?",
+    "idSub": "Memastikan bus limusin menuju bandara",
+    "enSub": "Boarding the airport bus",
+    "lines": [
+      [
+        "B",
+        "기사님, 이 버스 인천공항 가는 버스 맞나요?",
+        "Pak sopir, apakah benar bus ini menuju Bandara Incheon?",
+        "Driver, is this the right bus to Incheon Airport?"
+      ],
+      [
+        "A",
+        "네, 맞습니다. 일 터미널 가세요, 이 터미널 가세요?",
+        "Ya, benar. Mau ke Terminal 1 atau Terminal 2?",
+        "Yes, it is. Are you going to Terminal 1 or Terminal 2?"
+      ],
+      [
+        "B",
+        "이 터미널로 가요. 이 캐리어는 아래 짐칸에 실어 주실 수 있나요?",
+        "Saya ke Terminal 2. Koper ini bisa tolong dimasukkan ke bagasi bawah?",
+        "I am going to Terminal 2. Could you put this suitcase in the lower luggage compartment?"
+      ],
+      [
+        "A",
+        "네, 여기 짐표 받으세요. 자리에 편히 앉아 계세요.",
+        "Ya, silakan ambil nomor bagasinya. Duduk dengan nyaman di dalam ya.",
+        "Sure, please take this luggage tag. Have a comfortable seat inside."
+      ],
+      [
+        "B",
+        "감사합니다. 잘 부탁드립니다.",
+        "Terima kasih. Mohon bantuannya ya.",
+        "Thank you. I appreciate your help."
+      ]
+    ],
+    "expr": [
+      [
+        "인천공항으로 가는 버스가 맞습니까?",
+        "인천공항 가는 버스 맞나요?",
+        "Benar ini bus ke Bandara Incheon?",
+        "Is this the bus to Incheon Airport?",
+        "맞나요? sangat berguna untuk memastikan rute sebelum naik.",
+        "맞나요? is super useful for confirming a route before boarding."
+      ],
+      [
+        "수하물 칸에 넣어 주시겠습니까?",
+        "아래 짐칸에 실어 주실 수 있나요?",
+        "Bisa tolong taruh di bagasi bawah?",
+        "Could you load it in the luggage bay?",
+        "짐을 싣다 adalah kata kerja khusus untuk memuat koper ke bagasi.",
+        "짐을 싣다 is the natural verb for loading luggage onto a bus."
+      ],
+      [
+        "이 수하물 표를 보관하세요.",
+        "여기 짐표 받으세요.",
+        "Silakan ambil nomor bagasinya.",
+        "Please take this luggage tag.",
+        "짐표 harus disimpan untuk mengambil koper saat tiba di bandara.",
+        "Keep the 짐표 to claim your suitcase when you arrive at the airport."
+      ]
+    ],
+    "vocab": [
+      [
+        "공항",
+        "bandara",
+        "airport"
+      ],
+      [
+        "터미널",
+        "terminal",
+        "terminal"
+      ],
+      [
+        "캐리어",
+        "koper",
+        "suitcase"
+      ],
+      [
+        "짐칸",
+        "bagasi bawah bus",
+        "luggage compartment"
+      ],
+      [
+        "싣다",
+        "memuat (barang)",
+        "to load"
+      ],
+      [
+        "짐표",
+        "label/nomor bagasi",
+        "luggage tag"
+      ]
+    ],
+    "partner": "기사님, 이 버스 인천공항 가는 버스 맞나요?",
+    "replies": [
+      "네, 맞습니다. 일 터미널 가세요, 이 터미널 가세요?",
+      "다음에 꼭 같이 가자. 미안해.",
+      "이 바지 기장 좀 줄여 주세요."
+    ],
+    "explainId": "Karena Bandara Incheon memiliki dua terminal, sopir memastikan terminal tujuan agar bagasi dikelompokkan dengan benar.",
+    "explainEn": "Because Incheon Airport has two terminals, drivers always check which terminal you need for proper luggage sorting."
+  },
+  {
+    "g": 6,
+    "titleKo": "이쪽으로 쭉 가시면 돼요",
+    "idSub": "Bertanya dan berterima kasih atas petunjuk arah",
+    "enSub": "Asking for walking directions",
+    "lines": [
+      [
+        "B",
+        "실례합니다. 이 근처에 우체국이 어디 있는지 아세요?",
+        "Permisi. Apakah Anda tahu di mana kantor pos di sekitar sini?",
+        "Excuse me. Do you happen to know where the post office is around here?"
+      ],
+      [
+        "A",
+        "네, 이쪽으로 쭉 가시면 돼요. 조금 가시면 큰 횡단보도가 나와요.",
+        "Ya, tinggal jalan lurus terus ke arah sini. Jalan sedikit nanti ada zebra cross besar.",
+        "Yes, just go straight this way. Walk a bit and you will see a large crosswalk."
+      ],
+      [
+        "B",
+        "횡단보도를 건너야 하나요?",
+        "Apakah saya harus menyeberangi zebra cross itu?",
+        "Do I need to cross the crosswalk?"
+      ],
+      [
+        "A",
+        "건너셔서 왼쪽으로 조금만 걸어가시면 바로 보여요. 오 분도 안 걸려요.",
+        "Seberangi lalu jalan sedikit ke kiri, langsung kelihatan. Tidak sampai lima menit.",
+        "Cross it and walk a little to the left, and you will see it right away. It takes less than five minutes."
+      ],
+      [
+        "B",
+        "자세히 알려 주셔서 정말 감사합니다. 좋은 하루 보내세요.",
+        "Terima kasih banyak sudah memberi tahu dengan jelas. Semoga harinya menyenangkan.",
+        "Thank you so much for the clear directions. Have a great day."
+      ]
+    ],
+    "expr": [
+      [
+        "이 방향으로 계속 직진하십시오.",
+        "이쪽으로 쭉 가시면 돼요.",
+        "Tinggal jalan lurus terus ke arah sini.",
+        "Just go straight this way.",
+        "쭉 berarti lurus terus tanpa belok; sangat sering dipakai saat memberi arah.",
+        "쭉 means straight ahead without turning; essential for directions."
+      ],
+      [
+        "오 분 이내에 도착합니다.",
+        "오 분도 안 걸려요.",
+        "Tidak sampai lima menit.",
+        "It takes less than five minutes.",
+        "Memberi gambaran bahwa lokasinya sangat dekat.",
+        "Reassures the listener that the destination is very close."
+      ],
+      [
+        "상세하게 안내해 주셔서 고맙습니다.",
+        "자세히 알려 주셔서 정말 감사합니다.",
+        "Terima kasih banyak sudah menjelaskan dengan detail.",
+        "Thank you so much for the detailed directions.",
+        "Ucapan terima kasih yang sopan saat orang lain membantu menunjukkan jalan.",
+        "A warm, polite way to thank someone who guided you."
+      ]
+    ],
+    "vocab": [
+      [
+        "우체국",
+        "kantor pos",
+        "post office"
+      ],
+      [
+        "쭉",
+        "lurus terus",
+        "straight ahead"
+      ],
+      [
+        "횡단보도",
+        "zebra cross / penyeberangan",
+        "crosswalk"
+      ],
+      [
+        "건너다",
+        "menyeberang",
+        "to cross"
+      ],
+      [
+        "왼쪽",
+        "sebelah kiri",
+        "left side"
+      ],
+      [
+        "자세히",
+        "dengan rinci / jelas",
+        "in detail"
+      ]
+    ],
+    "partner": "횡단보도를 건너야 하나요?",
+    "replies": [
+      "건너셔서 왼쪽으로 조금만 걸어가시면 바로 보여요. 오 분도 안 걸려요.",
+      "처방전하고 영수증 같이 드릴게요.",
+      "잘 다녀왔습니다, 팀장님."
+    ],
+    "explainId": "Jelaskan langkah setelah menyeberang (belok kiri/kanan) dan perkiraan waktu jalan kaki.",
+    "explainEn": "Explain what to do after crossing (turn left or right) along with the short walking time."
+  },
+  {
+    "g": 6,
+    "titleKo": "얼마나 걸릴까요?",
+    "idSub": "Menanyakan perkiraan waktu tempuh di taksi",
+    "enSub": "Asking estimated arrival time",
+    "lines": [
+      [
+        "B",
+        "기사님, 지금 서울역까지 가면 얼마나 걸릴까요?",
+        "Pak sopir, kalau sekarang ke Stasiun Seoul kira-kira butuh waktu berapa lama?",
+        "Driver, about how long will it take to get to Seoul Station right now?"
+      ],
+      [
+        "A",
+        "지금 퇴근 시간이라 차가 좀 막혀요. 삼십 분 정도 걸릴 것 같아요.",
+        "Sekarang jam pulang kantor jadi agak macet. Sepertinya sekitar tiga puluh menit.",
+        "It is rush hour now so traffic is a bit heavy. It will probably take about thirty minutes."
+      ],
+      [
+        "B",
+        "기차가 일곱 시에 출발하는데 제시간에 도착할 수 있을까요?",
+        "Kereta saya berangkat jam tujuh, kira-kira sempat sampai tepat waktu tidak ya?",
+        "My train leaves at seven, do you think we can make it on time?"
+      ],
+      [
+        "A",
+        "네, 지금 출발하시면 충분히 여유 있게 도착하실 거예요.",
+        "Ya, kalau berangkat sekarang pasti sampai dengan waktu yang cukup longgar.",
+        "Yes, leaving now, you will arrive with plenty of time to spare."
+      ],
+      [
+        "B",
+        "다행이네요. 안전하게 부탁드릴게요.",
+        "Syukurlah. Mohon hati-hati di jalan ya.",
+        "That is a relief. Please drive safely."
+      ]
+    ],
+    "expr": [
+      [
+        "소요 시간이 어느 정도입니까?",
+        "얼마나 걸릴까요?",
+        "Kira-kira butuh waktu berapa lama?",
+        "About how long will it take?",
+        "Ungkapan paling praktis untuk menanyakan durasi perjalanan.",
+        "The go-to polite question for asking travel duration."
+      ],
+      [
+        "교통이 혼잡합니다.",
+        "차가 좀 막혀요.",
+        "Jalannya agak macet.",
+        "Traffic is a bit backed up.",
+        "차가 막히다 adalah ungkapan alami untuk macet di Korea.",
+        "차가 막히다 is the everyday phrase for heavy traffic."
+      ],
+      [
+        "시간이 넉넉하게 도착할 것입니다.",
+        "충분히 여유 있게 도착하실 거예요.",
+        "Pasti sampai dengan waktu yang cukup longgar.",
+        "You will arrive with plenty of time to spare.",
+        "여유 있게 berarti tanpa terburu-buru, masih ada sisa waktu.",
+        "여유 있게 means comfortably with spare time left."
+      ]
+    ],
+    "vocab": [
+      [
+        "걸리다",
+        "memakan waktu",
+        "to take (time)"
+      ],
+      [
+        "퇴근 시간",
+        "jam pulang kantor",
+        "evening rush hour"
+      ],
+      [
+        "막히다",
+        "macet",
+        "to be congested / jammed"
+      ],
+      [
+        "출발하다",
+        "berangkat",
+        "to depart"
+      ],
+      [
+        "제시간에",
+        "tepat waktu",
+        "on time"
+      ],
+      [
+        "여유 있다",
+        "punya waktu longgar",
+        "to have time to spare"
+      ]
+    ],
+    "partner": "기사님, 지금 서울역까지 가면 얼마나 걸릴까요?",
+    "replies": [
+      "지금 퇴근 시간이라 차가 좀 막혀요. 삼십 분 정도 걸릴 것 같아요.",
+      "환전하시려면 신분증을 보여 주세요.",
+      "너무 속상해하지 마. 다음엔 잘될 거야."
+    ],
+    "explainId": "Saat ditanya lama perjalanan, beri tahu kondisi lalu lintas dan perkiraan menitnya.",
+    "explainEn": "When asked how long a ride takes, mention traffic conditions and give an estimated time."
+  },
+  {
+    "g": 7,
+    "titleKo": "목이 칼칼하고 몸살 기운이 있어요",
+    "idSub": "Menjelaskan gejala flu dan badan pegal di klinik",
+    "enSub": "Describing cold and body ache symptoms",
+    "lines": [
+      [
+        "A",
+        "어디가 불편해서 오셨나요?",
+        "Keluhannya apa sehingga datang hari ini?",
+        "What brings you in today?"
+      ],
+      [
+        "B",
+        "어제부터 목이 칼칼하고 몸살 기운이 있어요.",
+        "Sejak kemarin tenggorokan terasa gatal kering dan badan seperti mau meriang.",
+        "Since yesterday, my throat has felt scratchy and I feel body aches coming on."
+      ],
+      [
+        "A",
+        "열이나 기침도 같이 있나요? 입을 크게 벌려 보세요.",
+        "Apakah disertai demam atau batuk juga? Coba buka mulut lebar-lebar.",
+        "Do you also have a fever or a cough? Please open your mouth wide."
+      ],
+      [
+        "B",
+        "미열이 조금 있고 온몸이 찌뿌둥해요.",
+        "Ada demam ringan sedikit dan seluruh badan terasa pegal tidak enak.",
+        "I have a slight fever and my whole body feels sore and heavy."
+      ],
+      [
+        "A",
+        "목이 많이 부었네요. 감기약을 처방해 드릴 테니 며칠 푹 쉬세요.",
+        "Tenggorokannya cukup bengkak ya. Saya resepkan obat flu, istirahat yang cukup beberapa hari.",
+        "Your throat is quite swollen. I will prescribe cold medicine, so get plenty of rest for a few days."
+      ]
+    ],
+    "expr": [
+      [
+        "어디가 아프십니까?",
+        "어디가 불편해서 오셨나요?",
+        "Keluhannya apa?",
+        "What symptoms brought you in?",
+        "Dokter di Korea hampir selalu membuka konsultasi dengan kalimat sopan ini.",
+        "Korean doctors almost always open a checkup with this polite question."
+      ],
+      [
+        "목이 따갑고 몸이 아픕니다.",
+        "목이 칼칼하고 몸살 기운이 있어요.",
+        "Tenggorokan gatal kering dan badan mulai meriang.",
+        "My throat feels scratchy and I feel a body ache coming on.",
+        "칼칼하다 untuk tenggorokan kering; 몸살 기운 berarti mulai meriang.",
+        "칼칼하다 describes a dry scratchy throat; 몸살 기운 means feeling achy/flu-like."
+      ],
+      [
+        "온몸이 무겁고 뻐근합니다.",
+        "온몸이 찌뿌둥해요.",
+        "Seluruh badan terasa pegal dan tidak segar.",
+        "My whole body feels stiff and heavy.",
+        "찌뿌둥하다 sangat alami saat badan kurang fit atau masuk angin.",
+        "찌뿌둥하다 is the natural word for feeling heavy and under the weather."
+      ]
+    ],
+    "vocab": [
+      [
+        "불편하다",
+        "tidak nyaman / ada keluhan",
+        "to be uncomfortable"
+      ],
+      [
+        "칼칼하다",
+        "kering dan gatal (tenggorokan)",
+        "to feel dry and scratchy"
+      ],
+      [
+        "몸살 기운",
+        "gejala meriang / badan pegal",
+        "signs of body ache / flu"
+      ],
+      [
+        "미열",
+        "demam ringan",
+        "low-grade fever"
+      ],
+      [
+        "찌뿌둥하다",
+        "pegal dan lemas",
+        "to feel stiff and heavy"
+      ],
+      [
+        "붓다",
+        "bengkak",
+        "to be swollen"
+      ]
+    ],
+    "partner": "어디가 불편해서 오셨나요?",
+    "replies": [
+      "어제부터 목이 칼칼하고 몸살 기운이 있어요.",
+      "이쪽으로 쭉 가시면 은행이 나와요.",
+      "한 치수 큰 걸로 입어 봐도 될까요?"
+    ],
+    "explainId": "Saat dokter menanyakan keluhan, sebutkan kapan gejala dimulai dan apa yang dirasakan.",
+    "explainEn": "When the doctor asks what is wrong, state when your symptoms started and describe how you feel."
+  },
+  {
+    "g": 7,
+    "titleKo": "어금니가 시려요",
+    "idSub": "Mengeluhkan gigi ngilu di dokter gigi",
+    "enSub": "Describing a sensitive tooth at the dentist",
+    "lines": [
+      [
+        "A",
+        "지민 씨, 오늘 치아 어느 쪽이 불편하세요?",
+        "Jimin, hari ini gigi sebelah mana yang terasa tidak nyaman?",
+        "Jimin, which side of your teeth is bothering you today?"
+      ],
+      [
+        "B",
+        "찬물을 마실 때마다 오른쪽 아래 어금니가 시려요.",
+        "Setiap minum air dingin, gigi geraham kanan bawah terasa ngilu.",
+        "Every time I drink cold water, my lower right molar feels sensitive."
+      ],
+      [
+        "A",
+        "씹을 때도 통증이 느껴지시나요?",
+        "Apakah saat mengunyah juga terasa nyeri?",
+        "Do you also feel pain when you chew?"
+      ],
+      [
+        "B",
+        "딱딱한 걸 씹으면 가끔 욱신거려요.",
+        "Kalau mengunyah makanan keras, kadang terasa berdenyut nyeri.",
+        "When I chew something hard, it throbs occasionally."
+      ],
+      [
+        "A",
+        "일단 사진부터 찍고 충치가 있는지 정확히 확인해 볼게요.",
+        "Pertama kita rontgen dulu lalu periksa dengan teliti apakah ada gigi berlubang.",
+        "First let us take an X-ray and check carefully if there is a cavity."
+      ]
+    ],
+    "expr": [
+      [
+        "어금니가 차갑게 아픕니다.",
+        "어금니가 시려요.",
+        "Gigi geraham saya terasa ngilu.",
+        "My molar feels sensitive.",
+        "시리다 adalah kata khusus dalam bahasa Korea untuk rasa ngilu pada gigi.",
+        "시리다 is the exact Korean word for tooth sensitivity to cold."
+      ],
+      [
+        "가끔 찌릿하게 아픕니다.",
+        "가끔 욱신거려요.",
+        "Kadang terasa nyeri berdenyut.",
+        "It throbs occasionally.",
+        "욱신거리다 menggambarkan rasa nyeri yang berdenyut-denyut.",
+        "욱신거리다 describes a dull throbbing ache."
+      ],
+      [
+        "치아 엑스레이를 촬영하겠습니다.",
+        "사진부터 찍고",
+        "Kita foto rontgen dulu lalu",
+        "Let us take an X-ray first and",
+        "Di klinik Korea, rontgen gigi sering disebut secara sederhana sebagai 사진 찍다.",
+        "Korean dental clinics casually refer to taking an X-ray as 사진 찍다."
+      ]
+    ],
+    "vocab": [
+      [
+        "치아",
+        "gigi (medis)",
+        "teeth"
+      ],
+      [
+        "찬물",
+        "air dingin",
+        "cold water"
+      ],
+      [
+        "어금니",
+        "gigi geraham",
+        "molar"
+      ],
+      [
+        "시리다",
+        "ngilu",
+        "to feel sensitive (teeth)"
+      ],
+      [
+        "욱신거리다",
+        "nyeri berdenyut",
+        "to throb with pain"
+      ],
+      [
+        "충치",
+        "gigi berlubang",
+        "cavity"
+      ]
+    ],
+    "partner": "지민 씨, 오늘 치아 어느 쪽이 불편하세요?",
+    "replies": [
+      "찬물을 마실 때마다 오른쪽 아래 어금니가 시려요.",
+      "교통카드 만 원만 충전해 주세요.",
+      "오늘 자리 마련해 주셔서 감사합니다."
+    ],
+    "explainId": "Jelaskan lokasi gigi yang sakit dan pemicunya seperti air dingin dengan kata \"시려요\".",
+    "explainEn": "Explain which tooth hurts and what triggers it, using \"시려요\" for cold sensitivity."
+  },
+  {
+    "g": 7,
+    "titleKo": "발목을 삐끗했어요",
+    "idSub": "Keseleo pergelangan kaki saat berjalan",
+    "enSub": "Treating a sprained ankle at the clinic",
+    "lines": [
+      [
+        "A",
+        "어떻게 하다가 다치셨어요?",
+        "Bagaimana ceritanya bisa sampai cedera?",
+        "How did you end up getting hurt?"
+      ],
+      [
+        "B",
+        "계단에서 내려오다가 발을 헛디뎌서 발목을 삐끗했어요.",
+        "Saat turun tangga saya salah langkah lalu pergelangan kaki terkilir.",
+        "I misstepped coming down the stairs and twisted my ankle."
+      ],
+      [
+        "A",
+        "많이 부었네요. 발을 디딜 때 많이 아프세요?",
+        "Cukup bengkak ya. Apakah sangat sakit saat menapakkan kaki?",
+        "It is quite swollen. Does it hurt a lot when you put weight on it?"
+      ],
+      [
+        "B",
+        "네, 걸을 때마다 찌릿하고 힘이 잘 안 들어가요.",
+        "Ya, setiap berjalan terasa nyeri tajam dan susah dipakai bertumpu.",
+        "Yes, it stings every time I walk and I cannot put strength on it."
+      ],
+      [
+        "A",
+        "뼈에 이상이 없는지 확인하고 며칠간 냉찜질해 주셔야 해요.",
+        "Kita periksa dulu apakah tulangnya aman, dan beberapa hari ini harus dikompres dingin.",
+        "Let us check if the bone is fine, and you will need to ice it for a few days."
+      ]
+    ],
+    "expr": [
+      [
+        "발목을 접질렸습니다.",
+        "발목을 삐끗했어요.",
+        "Pergelangan kaki saya terkilir.",
+        "I twisted my ankle.",
+        "삐끗하다 dipakai untuk keseleo ringan di pergelangan kaki atau pinggang.",
+        "삐끗하다 is the everyday verb for twisting an ankle or straining a back."
+      ],
+      [
+        "계단에서 발을 잘못 디뎠습니다.",
+        "발을 헛디뎌서",
+        "Karena salah menginjak langkah",
+        "Because I misstepped",
+        "헛디디다 berarti melangkah meleset di tangga atau jalan tidak rata.",
+        "헛디디다 means to miss a step on stairs or uneven ground."
+      ],
+      [
+        "얼음 찜질을 하셔야 합니다.",
+        "냉찜질해 주셔야 해요.",
+        "Harus dikompres dingin.",
+        "You need to apply a cold compress.",
+        "냉찜질 adalah kompres dingin untuk meredakan bengkak keseleo.",
+        "냉찜질 means icing or cold compress to reduce swelling."
+      ]
+    ],
+    "vocab": [
+      [
+        "다치다",
+        "terluka / cedera",
+        "to get hurt"
+      ],
+      [
+        "헛디디다",
+        "salah langkah",
+        "to misstep"
+      ],
+      [
+        "발목",
+        "pergelangan kaki",
+        "ankle"
+      ],
+      [
+        "삐끗하다",
+        "terkilir / keseleo",
+        "to sprain / twist"
+      ],
+      [
+        "디디다",
+        "menapakkan kaki",
+        "to step on"
+      ],
+      [
+        "냉찜질",
+        "kompres dingin",
+        "cold compress"
+      ]
+    ],
+    "partner": "어떻게 하다가 다치셨어요?",
+    "replies": [
+      "계단에서 내려오다가 발을 헛디뎌서 발목을 삐끗했어요.",
+      "반대편으로 탔네요. 다음 역에서 갈아타야겠어요.",
+      "주말에 시간 될 때 커피 한잔하자."
+    ],
+    "explainId": "Saat dokter bertanya penyebab cedera, jelaskan kronologi singkat dan bagian tubuh yang terkilir.",
+    "explainEn": "When asked how an injury happened, briefly describe the cause and the injured area."
+  },
+  {
+    "g": 7,
+    "titleKo": "식후 30분에 하루 세 번 드세요",
+    "idSub": "Mendengarkan aturan minum obat di apotek",
+    "enSub": "Getting medicine instructions at the pharmacy",
+    "lines": [
+      [
+        "A",
+        "지민 님, 처방하신 감기약 나왔습니다.",
+        "Ibu Jimin, obat flu dari resepnya sudah siap.",
+        "Jimin, your prescribed cold medicine is ready."
+      ],
+      [
+        "B",
+        "감사합니다. 이 약은 어떻게 먹으면 되나요?",
+        "Terima kasih. Obat ini aturan minumnya bagaimana ya?",
+        "Thank you. How should I take this medicine?"
+      ],
+      [
+        "A",
+        "식후 30분에 하루 세 번 드세요. 아침, 점심, 저녁으로 나눠 담았어요.",
+        "Minum tiga kali sehari, tiga puluh menit setelah makan. Sudah saya pisah untuk pagi, siang, dan malam.",
+        "Take it three times a day, thirty minutes after meals. I packed them separately for morning, lunch, and dinner."
+      ],
+      [
+        "B",
+        "혹시 이 약을 먹으면 졸릴 수 있나요?",
+        "Apakah obat ini bisa membuat mengantuk?",
+        "Might this medicine make me drowsy?"
+      ],
+      [
+        "A",
+        "네, 콧물약이 들어 있어서 약간 졸릴 수 있으니 운전은 피해 주세요.",
+        "Ya, ada kandungan obat pilek jadi bisa agak mengantuk, hindari menyetir ya.",
+        "Yes, it has runny-nose medicine so it may cause drowsiness; please avoid driving."
+      ]
+    ],
+    "expr": [
+      [
+        "식사 후 삼십 분에 일일 삼 회 복용하세요.",
+        "식후 30분에 하루 세 번 드세요.",
+        "Minum tiga kali sehari, 30 menit setelah makan.",
+        "Take it three times a day, 30 minutes after meals.",
+        "Kalimat aturan pakai yang paling sering terdengar di apotek Korea.",
+        "The most common dosage instruction heard at Korean pharmacies."
+      ],
+      [
+        "복용 후 졸음이 올 수 있습니까?",
+        "먹으면 졸릴 수 있나요?",
+        "Kalau minum ini bisa bikin ngantuk?",
+        "Could it make me sleepy if I take it?",
+        "Pertanyaan penting sebelum minum obat di hari kerja.",
+        "An important practical question when taking medicine on a workday."
+      ],
+      [
+        "운전은 하지 마세요.",
+        "운전은 피해 주세요.",
+        "Mohon hindari menyetir.",
+        "Please avoid driving.",
+        "피하다 digunakan untuk anjuran menghindari aktivitas atau makanan tertentu.",
+        "피하다 is used for advising patients to avoid certain activities or foods."
+      ]
+    ],
+    "vocab": [
+      [
+        "처방하다",
+        "meresepkan",
+        "to prescribe"
+      ],
+      [
+        "식후",
+        "setelah makan",
+        "after meals"
+      ],
+      [
+        "나눠 담다",
+        "membagi dalam bungkus terpisah",
+        "to pack separately"
+      ],
+      [
+        "졸리다",
+        "mengantuk",
+        "to be drowsy"
+      ],
+      [
+        "콧물약",
+        "obat pilek",
+        "medicine for a runny nose"
+      ],
+      [
+        "피하다",
+        "menghindari",
+        "to avoid"
+      ]
+    ],
+    "partner": "감사합니다. 이 약은 어떻게 먹으면 되나요?",
+    "replies": [
+      "식후 30분에 하루 세 번 드세요. 아침, 점심, 저녁으로 나눠 담았어요.",
+      "이 버스 인천공항 가는 버스 맞습니다.",
+      "끝만 조금 다듬어 드릴게요."
+    ],
+    "explainId": "Saat ditanya aturan minum obat, apoteker menjelaskan jadwal setelah makan dan frekuensi harian.",
+    "explainEn": "When asked how to take medicine, the pharmacist specifies timing relative to meals and daily frequency."
+  },
+  {
+    "g": 7,
+    "titleKo": "속이 더부룩하고 소화가 안 돼요",
+    "idSub": "Membeli obat maag dan gangguan pencernaan di apotek",
+    "enSub": "Describing indigestion at the pharmacy",
+    "lines": [
+      [
+        "A",
+        "어서 오세요. 어떤 약을 찾으시나요?",
+        "Selamat datang. Sedang mencari obat apa?",
+        "Welcome. What kind of medicine are you looking for?"
+      ],
+      [
+        "B",
+        "점심에 급하게 먹었더니 속이 더부룩하고 소화가 안 돼요.",
+        "Tadi makan siang terlalu terburu-buru jadi perut begah dan pencernaan tidak lancar.",
+        "I ate lunch too quickly, so my stomach feels bloated and I have indigestion."
+      ],
+      [
+        "A",
+        "속이 쓰리거나 메스꺼운 증상도 있으신가요?",
+        "Apakah ada gejala perut perih atau mual juga?",
+        "Do you also have heartburn or nausea?"
+      ],
+      [
+        "B",
+        "쓰리지는 않은데 명치 쪽이 꽉 막힌 느낌이에요.",
+        "Tidak perih sih, tapi bagian ulu hati terasa penuh tersumbat.",
+        "No heartburn, just a tight, blocked feeling around my upper stomach."
+      ],
+      [
+        "A",
+        "그럼 마시는 소화제랑 알약을 같이 드릴게요. 따뜻한 물과 드세요.",
+        "Kalau begitu saya beri obat pencernaan cair bersama tabletnya. Minum dengan air hangat ya.",
+        "Then I will give you a liquid digestive along with tablets. Take them with warm water."
+      ]
+    ],
+    "expr": [
+      [
+        "위가 답답하고 소화가 잘되지 않습니다.",
+        "속이 더부룩하고 소화가 안 돼요.",
+        "Perut terasa begah dan susah mencerna.",
+        "My stomach feels bloated and I have indigestion.",
+        "더부룩하다 adalah kata paling tepat untuk rasa perut penuh setelah makan.",
+        "더부룩하다 is the exact word for a heavy, bloated stomach."
+      ],
+      [
+        "속이 아프거나 구역질이 납니까?",
+        "속이 쓰리거나 메스꺼운 증상도 있으신가요?",
+        "Apakah ada gejala perih atau mual juga?",
+        "Do you also have a burning stomach or nausea?",
+        "속이 쓰리다 berarti perih asam lambung; 메스껍다 berarti mual.",
+        "속이 쓰리다 means a burning sensation; 메스껍다 means nauseous."
+      ],
+      [
+        "가슴 아래가 막힌 것 같습니다.",
+        "명치 쪽이 꽉 막힌 느낌이에요.",
+        "Bagian ulu hati terasa penuh dan tersumbat.",
+        "It feels tight and blocked around my solar plexus.",
+        "명치 merujuk pada area ulu hati tepat di bawah tulang dada.",
+        "명치 refers to the upper stomach / solar plexus area."
+      ]
+    ],
+    "vocab": [
+      [
+        "급하게",
+        "dengan terburu-buru",
+        "hastily / quickly"
+      ],
+      [
+        "더부룩하다",
+        "begah / terasa penuh",
+        "to feel bloated"
+      ],
+      [
+        "소화",
+        "pencernaan",
+        "digestion"
+      ],
+      [
+        "메스껍다",
+        "mual",
+        "to feel nauseous"
+      ],
+      [
+        "명치",
+        "ulu hati",
+        "solar plexus / upper stomach"
+      ],
+      [
+        "소화제",
+        "obat pencernaan",
+        "digestive medicine"
+      ]
+    ],
+    "partner": "어서 오세요. 어떤 약을 찾으시나요?",
+    "replies": [
+      "점심에 급하게 먹었더니 속이 더부룩하고 소화가 안 돼요.",
+      "몇 번 출구로 나가야 시청이 나오나요?",
+      "회의 자료를 다시 확인해 주실 수 있을까요?"
+    ],
+    "explainId": "Di apotek, jelaskan gejala pencernaan dengan jelas agar apoteker bisa memilihkan obat yang tepat.",
+    "explainEn": "At the pharmacy, describe your stomach symptoms clearly so the pharmacist can pick the right remedy."
+  },
+  {
+    "g": 7,
+    "titleKo": "약 알레르기가 있어요",
+    "idSub": "Memberi tahu alergi obat sebelum diberi resep",
+    "enSub": "Mentioning drug allergies before a prescription",
+    "lines": [
+      [
+        "A",
+        "약 처방해 드리기 전에 여쭤볼게요. 혹시 못 드시는 약이 있나요?",
+        "Sebelum saya resepkan obat, saya tanya dulu. Apakah ada obat yang tidak bisa Anda minum?",
+        "Before I prescribe medicine, let me check. Are there any medications you cannot take?"
+      ],
+      [
+        "B",
+        "네, 제가 특정 진통제에 약 알레르기가 있어요.",
+        "Ya, saya punya alergi obat terhadap jenis pereda nyeri tertentu.",
+        "Yes, I have a drug allergy to a specific painkiller."
+      ],
+      [
+        "A",
+        "미리 말씀해 주셔서 다행이에요. 어떤 반응이 나타나셨나요?",
+        "Untung Anda beri tahu sebelumnya. Reaksi apa yang muncul saat itu?",
+        "I am glad you told me beforehand. What kind of reaction did you have?"
+      ],
+      [
+        "B",
+        "먹고 나면 눈 주변이 붓고 두드러기가 올라와요.",
+        "Setelah meminumnya, area sekitar mata bengkak dan muncul biduran.",
+        "After taking it, the area around my eyes swells and hives break out."
+      ],
+      [
+        "A",
+        "알겠습니다. 그 성분은 완전히 빼고 안전한 약으로 처방해 드릴게요.",
+        "Baik, saya mengerti. Kandungan itu saya hilangkan sepenuhnya dan saya resepkan obat yang aman.",
+        "Understood. I will leave that ingredient out completely and prescribe a safe alternative."
+      ]
+    ],
+    "expr": [
+      [
+        "복용할 수 없는 의약품이 있습니까?",
+        "혹시 못 드시는 약이 있나요?",
+        "Apakah ada obat yang tidak bisa Anda minum?",
+        "Are there any medications you cannot take?",
+        "Dokter dan apoteker sering menanyakan ini sebelum meresepkan obat.",
+        "Doctors and pharmacists routinely ask this before prescribing."
+      ],
+      [
+        "약물 알레르기가 있습니다.",
+        "약 알레르기가 있어요.",
+        "Saya punya alergi obat.",
+        "I have a medication allergy.",
+        "Kalimat sangat penting untuk keselamatan saat berobat di Korea.",
+        "A crucial safety phrase to know when visiting clinics in Korea."
+      ],
+      [
+        "피부에 두드러기가 생깁니다.",
+        "두드러기가 올라와요.",
+        "Muncul biduran / ruam gatal.",
+        "Hives break out.",
+        "두드러기가 올라오다 adalah ungkapan alami untuk ruam alergi yang timbul.",
+        "두드러기가 올라오다 is the natural expression for hives appearing."
+      ]
+    ],
+    "vocab": [
+      [
+        "특정",
+        "tertentu",
+        "specific"
+      ],
+      [
+        "진통제",
+        "obat pereda nyeri",
+        "painkiller"
+      ],
+      [
+        "알레르기",
+        "alergi",
+        "allergy"
+      ],
+      [
+        "반응",
+        "reaksi",
+        "reaction"
+      ],
+      [
+        "두드러기",
+        "biduran / ruam alergi",
+        "hives"
+      ],
+      [
+        "성분",
+        "kandungan / bahan",
+        "ingredient"
+      ]
+    ],
+    "partner": "약 처방해 드리기 전에 여쭤볼게요. 혹시 못 드시는 약이 있나요?",
+    "replies": [
+      "네, 제가 특정 진통제에 약 알레르기가 있어요.",
+      "문 앞에 놓아 주시면 감사하겠습니다.",
+      "버스를 놓쳐서 조금 늦을 것 같아."
+    ],
+    "explainId": "Segera informasikan jika Anda memiliki alergi obat agar dokter memilih kandungan yang aman.",
+    "explainEn": "Always inform the doctor immediately about any drug allergy so they prescribe a safe option."
+  },
+  {
+    "g": 7,
+    "titleKo": "처방전하고 영수증 주세요",
+    "idSub": "Meminta resep dan kuitansi medis untuk asuransi",
+    "enSub": "Asking for a prescription and medical receipt",
+    "lines": [
+      [
+        "A",
+        "지민 님, 진료는 다 끝나셨고 수납 도와드리겠습니다.",
+        "Ibu Jimin, pemeriksaannya sudah selesai, saya bantu pembayarannya.",
+        "Jimin, your exam is all done and I will help you with payment."
+      ],
+      [
+        "B",
+        "네, 카드로 결제할게요. 처방전하고 영수증 주세요.",
+        "Baik, saya bayar pakai kartu. Tolong resep dan kuitansinya ya.",
+        "Okay, I will pay by card. Please give me the prescription and receipt."
+      ],
+      [
+        "A",
+        "혹시 보험 청구용으로 진료비 세부내역서도 필요하신가요?",
+        "Apakah Anda juga butuh rincian biaya medis untuk klaim asuransi?",
+        "Do you also need an itemized medical bill for an insurance claim?"
+      ],
+      [
+        "B",
+        "네, 있으면 같이 뽑아 주실 수 있을까요?",
+        "Ya, kalau ada bisa tolong dicetak sekalian?",
+        "Yes, if possible, could you print that out too?"
+      ],
+      [
+        "A",
+        "네, 여기 처방전과 서류 다 챙겨 드렸습니다. 일층 약국에 내시면 돼요.",
+        "Ya, ini resep dan dokumennya sudah saya siapkan semua. Tinggal serahkan ke apotek lantai satu.",
+        "Yes, here are your prescription and all the documents. Just submit the prescription at the pharmacy on the first floor."
+      ]
+    ],
+    "expr": [
+      [
+        "처방전과 영수증을 발급해 주십시오.",
+        "처방전하고 영수증 주세요.",
+        "Tolong resep dan kuitansinya.",
+        "Please give me the prescription and receipt.",
+        "Di Korea, pasien membayar di meja depan klinik lalu membawa 처방전 ke apotek.",
+        "In Korea, you pay at the clinic desk and take the 처방전 to a nearby pharmacy."
+      ],
+      [
+        "출력해 주실 수 있습니까?",
+        "같이 뽑아 주실 수 있을까요?",
+        "Bisa tolong dicetak sekalian?",
+        "Could you print that out as well?",
+        "서류를 뽑다 adalah ungkapan sehari-hari untuk mencetak dokumen.",
+        "뽑다 is the natural everyday verb for printing out paperwork."
+      ],
+      [
+        "일층 약국에 제출하시면 됩니다.",
+        "일층 약국에 내시면 돼요.",
+        "Tinggal serahkan ke apotek lantai satu.",
+        "Just hand it in at the first-floor pharmacy.",
+        "약을 타다 / 처방전을 내다 sering dipakai saat menebus resep.",
+        "처방전을 내다 means handing in your prescription to get medicine."
+      ]
+    ],
+    "vocab": [
+      [
+        "진료",
+        "pemeriksaan medis",
+        "medical consultation"
+      ],
+      [
+        "수납",
+        "pembayaran biaya klinik",
+        "clinic billing / payment"
+      ],
+      [
+        "처방전",
+        "resep dokter",
+        "prescription"
+      ],
+      [
+        "보험 청구",
+        "klaim asuransi",
+        "insurance claim"
+      ],
+      [
+        "세부내역서",
+        "rincian biaya",
+        "itemized statement"
+      ],
+      [
+        "뽑다",
+        "mencetak (dokumen)",
+        "to print out"
+      ]
+    ],
+    "partner": "혹시 보험 청구용으로 진료비 세부내역서도 필요하신가요?",
+    "replies": [
+      "네, 있으면 같이 뽑아 주실 수 있을까요?",
+      "다음에 꼭 같이 전시회 보러 가자.",
+      "앞 사거리에서 세워 주세요."
+    ],
+    "explainId": "Saat staf klinik menawarkan rincian biaya untuk asuransi, mintalah untuk dicetak sekalian dengan sopan.",
+    "explainEn": "When clinic staff offer an itemized receipt for insurance, politely ask them to print it out as well."
+  },
+  {
+    "g": 7,
+    "titleKo": "예약 시간을 바꿀 수 있을까요?",
+    "idSub": "Mengubah jadwal janji temu klinik",
+    "enSub": "Rescheduling a clinic appointment",
+    "lines": [
+      [
+        "A",
+        "네, 서울 내과입니다. 무엇을 도와드릴까요?",
+        "Halo, ini Klinik Penyakit Dalam Seoul. Ada yang bisa saya bantu?",
+        "Hello, Seoul Internal Medicine Clinic. How may I help you?"
+      ],
+      [
+        "B",
+        "안녕하세요, 박지민입니다. 내일 오후 두 시 예약 시간을 바꿀 수 있을까요?",
+        "Halo, saya Park Jimin. Apakah saya bisa mengubah jadwal besok jam dua siang?",
+        "Hello, this is Park Jimin. Could I change my 2 p.m. appointment tomorrow?"
+      ],
+      [
+        "A",
+        "잠시만요, 확인해 드리겠습니다. 언제로 변경을 원하세요?",
+        "Sebentar ya, saya cek dulu. Ingin diubah ke kapan?",
+        "One moment, let me check. When would you like to move it to?"
+      ],
+      [
+        "B",
+        "목요일 오전 열 시나 열한 시쯤에 빈 자리가 있을까요?",
+        "Apakah ada slot kosong sekitar hari Kamis jam sepuluh atau sebelas pagi?",
+        "Is there an opening around ten or eleven on Thursday morning?"
+      ],
+      [
+        "A",
+        "목요일 오전 열한 시 가능합니다. 그때로 변경해 드렸습니다.",
+        "Kamis jam sebelas pagi tersedia. Sudah saya ubah ke jadwal tersebut.",
+        "Thursday at eleven a.m. is available. I have updated your booking to then."
+      ]
+    ],
+    "expr": [
+      [
+        "예약 일정을 변경할 수 있습니까?",
+        "예약 시간을 바꿀 수 있을까요?",
+        "Apakah saya bisa mengubah jadwal reservasi?",
+        "Could I change my appointment time?",
+        "Pola sopan -ㄹ 수 있을까요? cocok untuk menelepon klinik atau salon.",
+        "The polite -ㄹ 수 있을까요? pattern is ideal for calling clinics or salons."
+      ],
+      [
+        "예약 가능한 시간이 있습니까?",
+        "빈 자리가 있을까요?",
+        "Apakah ada slot kosong?",
+        "Is there an open slot?",
+        "빈 자리 tidak hanya berarti kursi kosong, tapi juga slot jadwal kosong.",
+        "빈 자리 refers to an open appointment slot as well as an empty seat."
+      ],
+      [
+        "그 시간으로 수정했습니다.",
+        "그때로 변경해 드렸습니다.",
+        "Sudah saya ubah ke waktu tersebut.",
+        "I have changed it to that time for you.",
+        "변경해 드리다 adalah kalimat konfirmasi standar resepsionis.",
+        "변경해 드리다 is the standard polite confirmation from receptionists."
+      ]
+    ],
+    "vocab": [
+      [
+        "내과",
+        "klinik penyakit dalam",
+        "internal medicine clinic"
+      ],
+      [
+        "예약",
+        "janji temu / reservasi",
+        "appointment"
+      ],
+      [
+        "변경",
+        "perubahan",
+        "change / modification"
+      ],
+      [
+        "빈 자리",
+        "slot kosong",
+        "open slot"
+      ],
+      [
+        "가능하다",
+        "tersedia / memungkinkan",
+        "to be available"
+      ],
+      [
+        "확인하다",
+        "memeriksa / mengecek",
+        "to check"
+      ]
+    ],
+    "partner": "잠시만요, 확인해 드리겠습니다. 언제로 변경을 원하세요?",
+    "replies": [
+      "목요일 오전 열 시나 열한 시쯤에 빈 자리가 있을까요?",
+      "이 색이 잘 어울리는지 봐 주실 수 있어요?",
+      "고민이 있으면 편하게 말해."
+    ],
+    "explainId": "Saat ditanya ingin pindah ke jadwal kapan, ajukan satu atau dua pilihan waktu yang diinginkan.",
+    "explainEn": "When asked what time you prefer, suggest one or two preferred time slots politely."
+  },
+  {
+    "g": 7,
+    "titleKo": "물을 자주 드시고 푹 쉬세요",
+    "idSub": "Saran dokter untuk banyak istirahat dan minum air",
+    "enSub": "Doctor advising rest and hydration",
+    "lines": [
+      [
+        "B",
+        "선생님, 약 먹는 동안 특별히 조심해야 할 게 있을까요?",
+        "Dokter, selama minum obat apakah ada hal khusus yang harus saya perhatikan?",
+        "Doctor, is there anything special I should be careful about while taking the medicine?"
+      ],
+      [
+        "A",
+        "따뜻한 물을 자주 드시고 푹 쉬세요. 무리하시면 회복이 늦어져요.",
+        "Sering-sering minum air hangat dan istirahat yang cukup. Kalau memaksakan diri, pemulihannya jadi lambat.",
+        "Drink warm water often and get plenty of rest. If you overdo it, recovery will take longer."
+      ],
+      [
+        "B",
+        "음식은 평소에 먹던 대로 먹어도 되나요?",
+        "Untuk makanan, boleh makan seperti biasa?",
+        "Can I eat the same foods I normally do?"
+      ],
+      [
+        "A",
+        "며칠 동안은 맵고 자극적인 음식하고 커피는 줄이시는 게 좋아요.",
+        "Selama beberapa hari sebaiknya kurangi makanan pedas, merangsang lambung, dan kopi.",
+        "For a few days, it is best to cut back on spicy, irritating foods and coffee."
+      ],
+      [
+        "B",
+        "네, 알겠습니다. 말씀하신 대로 잘 관리할게요.",
+        "Baik, saya mengerti. Saya akan menjaga kesehatan seperti saran dokter.",
+        "Yes, understood. I will take good care of myself just as you advised."
+      ]
+    ],
+    "expr": [
+      [
+        "수분을 자주 섭취하고 충분히 휴식하세요.",
+        "물을 자주 드시고 푹 쉬세요.",
+        "Sering minum air dan istirahat yang nyenyak.",
+        "Drink water often and rest well.",
+        "푹 쉬다 berarti istirahat total dan berkualitas tanpa memikirkan beban kerja.",
+        "푹 쉬다 means getting deep, proper rest."
+      ],
+      [
+        "과로하시면 회복이 지연됩니다.",
+        "무리하시면 회복이 늦어져요.",
+        "Kalau terlalu memaksakan diri, sembuhnya jadi lama.",
+        "If you overexert yourself, recovery slows down.",
+        "무리하다 sangat sering dipakai saat menasihati orang sakit agar tidak terlalu lelah.",
+        "무리하다 is commonly used to warn against pushing yourself too hard."
+      ],
+      [
+        "자극적인 음식을 삼가시는 편이 좋습니다.",
+        "자극적인 음식하고 커피는 줄이시는 게 좋아요.",
+        "Sebaiknya kurangi makanan pedas/tajam dan kopi.",
+        "It is good to cut back on harsh foods and coffee.",
+        "자극적이다 merujuk pada makanan terlalu pedas, asin, atau asam.",
+        "자극적이다 describes overly spicy, salty, or acidic foods."
+      ]
+    ],
+    "vocab": [
+      [
+        "조심하다",
+        "berhati-hati",
+        "to be careful"
+      ],
+      [
+        "푹 쉬다",
+        "istirahat dengan nyenyak",
+        "to rest well"
+      ],
+      [
+        "무리하다",
+        "memaksakan diri",
+        "to overexert oneself"
+      ],
+      [
+        "회복",
+        "pemulihan",
+        "recovery"
+      ],
+      [
+        "자극적이다",
+        "pedas/tajam (makanan)",
+        "to be irritating / overly spicy"
+      ],
+      [
+        "줄이다",
+        "mengurangi",
+        "to reduce / cut back"
+      ]
+    ],
+    "partner": "선생님, 약 먹는 동안 특별히 조심해야 할 게 있을까요?",
+    "replies": [
+      "따뜻한 물을 자주 드시고 푹 쉬세요. 무리하시면 회복이 늦어져요.",
+      "이호선으로 갈아타시면 한 번에 가요.",
+      "가방을 두고 내려서 찾고 있어요."
+    ],
+    "explainId": "Dokter memberikan panduan pemulihan yang praktis: minum air hangat, istirahat cukup, dan tidak memaksakan diri.",
+    "explainEn": "The doctor gives practical recovery advice: stay hydrated, rest well, and avoid overworking."
+  },
+  {
+    "g": 7,
+    "titleKo": "많이 좋아졌어요",
+    "idSub": "Kontrol ulang dan mengabarkan kondisi sudah membaik",
+    "enSub": "Checking up on recovery at a follow-up visit",
+    "lines": [
+      [
+        "A",
+        "지민 씨, 며칠 약 드시고 나서 컨디션은 좀 어떠세요?",
+        "Jimin, setelah beberapa hari minum obat, kondisinya sekarang bagaimana?",
+        "Jimin, how are you feeling after taking the medicine for a few days?"
+      ],
+      [
+        "B",
+        "목 아픈 것도 거의 사라지고 많이 좋아졌어요.",
+        "Sakit tenggorokannya hampir hilang dan saya sudah jauh membaik.",
+        "My sore throat is almost gone, and I feel much better."
+      ],
+      [
+        "A",
+        "다시 봐도 목 부기가 많이 가라앉았네요. 열도 정상이세요.",
+        "Dilihat lagi, bengkak di tenggorokannya sudah banyak mereda ya. Suhunya juga normal.",
+        "Looking again, the swelling in your throat has gone down a lot. Your temperature is normal too."
+      ],
+      [
+        "B",
+        "그럼 남은 약은 끝까지 다 먹어야 하나요?",
+        "Kalau begitu, sisa obatnya tetap harus diminum sampai habis?",
+        "Then should I still finish the rest of the medicine?"
+      ],
+      [
+        "A",
+        "네, 재발하지 않게 이틀 치 남은 것만 마저 드시면 됩니다.",
+        "Ya, supaya tidak kambuh, habiskan saja sisa obat untuk dua hari.",
+        "Yes, just finish the remaining two days' worth so it does not come back."
+      ]
+    ],
+    "expr": [
+      [
+        "상태가 크게 호전되었습니다.",
+        "많이 좋아졌어요.",
+        "Kondisi saya sudah jauh membaik.",
+        "I have gotten much better.",
+        "Ungkapan paling umum saat melapor pemulihan ke dokter atau orang terdekat.",
+        "The most natural way to report recovery to a doctor or loved ones."
+      ],
+      [
+        "부은 것이 많이 줄어들었습니다.",
+        "목 부기가 많이 가라앉았네요.",
+        "Bengkak di tenggorokannya sudah banyak mereda ya.",
+        "The swelling in your throat has gone down a lot.",
+        "가라앉다 dipakai untuk bengkak, demam, atau nyeri yang mulai mereda.",
+        "가라앉다 is used for swelling, fever, or pain subsiding."
+      ],
+      [
+        "남은 약을 끝까지 복용하시면 됩니다.",
+        "남은 것만 마저 드시면 됩니다.",
+        "Tinggal habiskan saja sisanya.",
+        "Just finish up what is left.",
+        "마저 berarti menyelesaikan bagian yang tersisa sampai tuntas.",
+        "마저 means finishing off the remaining part."
+      ]
+    ],
+    "vocab": [
+      [
+        "컨디션",
+        "kondisi tubuh",
+        "physical condition"
+      ],
+      [
+        "사라지다",
+        "menghilang",
+        "to disappear"
+      ],
+      [
+        "부기",
+        "pembengkakan",
+        "swelling"
+      ],
+      [
+        "가라앉다",
+        "mereda / kempes",
+        "to subside / go down"
+      ],
+      [
+        "재발하다",
+        "kambuh kembali",
+        "to recur / come back"
+      ],
+      [
+        "마저",
+        "sampai habis (sisanya)",
+        "the rest / remaining"
+      ]
+    ],
+    "partner": "지민 씨, 며칠 약 드시고 나서 컨디션은 좀 어떠세요?",
+    "replies": [
+      "목 아픈 것도 거의 사라지고 많이 좋아졌어요.",
+      "막차가 열한 시에 끊긴다고 해요.",
+      "다음 주 금요일에 연차를 쓰고 싶습니다."
+    ],
+    "explainId": "Saat dokter menanyakan perkembangan kondisi, laporkan gejala yang berkurang dengan \"많이 좋아졌어요\".",
+    "explainEn": "When the doctor asks how you are recovering, report improvement naturally with \"많이 좋아졌어요\"."
+  },
+  {
+    "g": 8,
+    "titleKo": "한 치수 큰 거 있을까요?",
+    "idSub": "Meminta ukuran baju yang lebih besar di toko",
+    "enSub": "Asking to try on a different size",
+    "lines": [
+      [
+        "B",
+        "저기요, 이 셔츠 입어 봐도 될까요?",
+        "Permisi, boleh saya coba kemeja ini?",
+        "Excuse me, may I try on this shirt?"
+      ],
+      [
+        "A",
+        "네, 피팅룸은 안쪽 오른쪽에 있습니다. 편하게 입어 보세요.",
+        "Ya, kamar pas ada di bagian dalam sebelah kanan. Silakan dicoba.",
+        "Yes, the fitting room is inside on the right. Feel free to try it on."
+      ],
+      [
+        "B",
+        "방금 입어 봤는데 어깨가 살짝 끼네요. 한 치수 큰 거 있을까요?",
+        "Barusan saya coba tapi bagian bahunya agak sempit. Apakah ada satu ukuran lebih besar?",
+        "I just tried it on and the shoulders are a bit tight. Do you have one size up?"
+      ],
+      [
+        "A",
+        "잠시만요, 창고에 라지 사이즈 재고가 있는지 확인해 드릴게요.",
+        "Sebentar ya, saya cek dulu apakah stok ukuran L ada di gudang.",
+        "One moment, let me check if we have a size large in stock."
+      ],
+      [
+        "B",
+        "감사합니다. 여기 앞에서 기다리고 있을게요.",
+        "Terima kasih. Saya tunggu di depan sini ya.",
+        "Thank you. I will wait right here."
+      ]
+    ],
+    "expr": [
+      [
+        "어깨 부분이 조금 좁습니다.",
+        "어깨가 살짝 끼네요.",
+        "Bagian bahunya agak sempit/sesak ya.",
+        "The shoulders are a little tight.",
+        "끼다 adalah kata kerja alami untuk pakaian atau sepatu yang terasa ketat.",
+        "끼다 is the everyday verb for clothes or shoes feeling tight."
+      ],
+      [
+        "한 사이즈 더 큰 제품이 있습니까?",
+        "한 치수 큰 거 있을까요?",
+        "Apakah ada satu ukuran lebih besar?",
+        "Do you have one size bigger?",
+        "치수 berarti ukuran baju atau sepatu; sangat sering dipakai saat belanja.",
+        "치수 means size for clothes or shoes; very useful while shopping."
+      ],
+      [
+        "재고 여부를 확인하겠습니다.",
+        "재고가 있는지 확인해 드릴게요.",
+        "Saya cek dulu apakah stoknya tersedia.",
+        "I will check if it is in stock.",
+        "재고 berarti persediaan barang di toko.",
+        "재고 means store inventory or stock."
+      ]
+    ],
+    "vocab": [
+      [
+        "피팅룸",
+        "kamar pas",
+        "fitting room"
+      ],
+      [
+        "어깨",
+        "bahu",
+        "shoulder"
+      ],
+      [
+        "끼다",
+        "sempit / ketat",
+        "to be tight"
+      ],
+      [
+        "치수",
+        "ukuran (baju/sepatu)",
+        "size"
+      ],
+      [
+        "재고",
+        "stok barang",
+        "stock / inventory"
+      ],
+      [
+        "창고",
+        "gudang",
+        "storeroom"
+      ]
+    ],
+    "partner": "방금 입어 봤는데 어깨가 살짝 끼네요. 한 치수 큰 거 있을까요?",
+    "replies": [
+      "잠시만요, 창고에 라지 사이즈 재고가 있는지 확인해 드릴게요.",
+      "식후 30분에 하루 세 번 드시면 됩니다.",
+      "진심으로 축하해. 그동안 고생 많았어."
+    ],
+    "explainId": "Saat pelanggan meminta ukuran lebih besar, staf akan mengecek ketersediaan stok dengan ramah.",
+    "explainEn": "When a shopper asks for one size up, staff politely check whether that size is in stock."
+  },
+  {
+    "g": 8,
+    "titleKo": "교환 가능할까요?",
+    "idSub": "Menukar barang belanjaan dengan membawa struk",
+    "enSub": "Exchanging an item with a receipt",
+    "lines": [
+      [
+        "B",
+        "안녕하세요. 어제 산 니트인데 영수증 가지고 왔는데 교환 가능할까요?",
+        "Halo. Ini sweter yang saya beli kemarin, saya bawa struknya, bisa ditukar?",
+        "Hello. I brought this sweater I bought yesterday along with the receipt; can I exchange it?"
+      ],
+      [
+        "A",
+        "네, 구매하신 지 칠 일 이내이고 택이 그대로 있으면 가능합니다.",
+        "Ya, selama dalam tujuh hari setelah pembelian dan labelnya masih utuh, bisa ditukar.",
+        "Yes, as long as it is within seven days of purchase and the tag is still attached."
+      ],
+      [
+        "B",
+        "네, 집에서 한 번만 걸쳐 보고 바로 가져왔어요. 네이비 색으로 바꾸고 싶어요.",
+        "Ya, di rumah cuma saya coba sekali lalu langsung bawa ke sini. Saya mau tukar ke warna biru dongker.",
+        "Yes, I only tried it on once at home and brought it straight back. I would like to switch to navy."
+      ],
+      [
+        "A",
+        "네, 상태 확인했습니다. 같은 가격이라 추가 결제 없이 바로 교환해 드릴게요.",
+        "Baik, kondisinya sudah saya cek. Karena harganya sama, saya tukar langsung tanpa bayar tambahan.",
+        "Got it, I checked the condition. Since it is the same price, I will exchange it right away with no extra charge."
+      ],
+      [
+        "B",
+        "빠르게 처리해 주셔서 감사합니다.",
+        "Terima kasih sudah diproses dengan cepat.",
+        "Thank you for handling it so quickly."
+      ]
+    ],
+    "expr": [
+      [
+        "교환을 할 수 있겠습니까?",
+        "교환 가능할까요?",
+        "Apakah bisa ditukar?",
+        "Would an exchange be possible?",
+        "Bisa diganti menjadi 환불 가능할까요? jika ingin pengembalian uang.",
+        "You can swap 교환 with 환불 if you want to ask for a refund."
+      ],
+      [
+        "상품 표가 손상되지 않았으면 됩니다.",
+        "택이 그대로 있으면 가능합니다.",
+        "Kalau labelnya masih utuh, bisa ditukar.",
+        "It is possible if the tag is still intact.",
+        "Di Korea, label harga baju disebut 택 dan tidak boleh dilepas untuk tukar/retur.",
+        "In Korea, price tags are called 택 and must stay attached for exchanges."
+      ],
+      [
+        "추가 비용 없이 교환해 드리겠습니다.",
+        "추가 결제 없이 바로 교환해 드릴게요.",
+        "Saya tukar langsung tanpa pembayaran tambahan.",
+        "I will exchange it right away with no extra payment.",
+        "Konfirmasi jelas bahwa tidak ada selisih harga yang perlu dibayar.",
+        "Clear confirmation that there is no price difference to pay."
+      ]
+    ],
+    "vocab": [
+      [
+        "교환",
+        "tukar barang",
+        "exchange"
+      ],
+      [
+        "구매하다",
+        "membeli",
+        "to purchase"
+      ],
+      [
+        "이내",
+        "dalam kurun waktu",
+        "within"
+      ],
+      [
+        "택",
+        "label harga baju",
+        "price tag"
+      ],
+      [
+        "걸쳐 보다",
+        "mencoba pakai sebentar",
+        "to slip on briefly"
+      ],
+      [
+        "처리하다",
+        "memproses / mengurus",
+        "to process / handle"
+      ]
+    ],
+    "partner": "안녕하세요. 어제 산 니트인데 영수증 가지고 왔는데 교환 가능할까요?",
+    "replies": [
+      "네, 구매하신 지 칠 일 이내이고 택이 그대로 있으면 가능합니다.",
+      "이촌역 이번 출구로 나가시면 바로 연결돼요.",
+      "미안해. 아까는 내가 예민했어."
+    ],
+    "explainId": "Saat pelanggan meminta tukar barang, staf menjelaskan syarat standar seperti batas hari dan keutuhan label.",
+    "explainEn": "When asked about an exchange, staff explain the standard policy: within the return window with tags attached."
+  },
+  {
+    "g": 8,
+    "titleKo": "이 색이 잘 어울려요?",
+    "idSub": "Meminta pendapat staf toko tentang warna pakaian",
+    "enSub": "Asking if a color or outfit suits you",
+    "lines": [
+      [
+        "B",
+        "저기요, 베이지랑 차콜 중에 고민되는데 이 색이 잘 어울려요?",
+        "Permisi, saya bingung antara krem dan abu tua, menurut Anda warna ini cocok untuk saya?",
+        "Excuse me, I am torn between beige and charcoal; does this color suit me?"
+      ],
+      [
+        "A",
+        "얼굴이 환해 보여요. 베이지 색이 훨씬 잘 어울리세요.",
+        "Wajah Anda terlihat lebih cerah. Warna krem jauh lebih cocok.",
+        "Your face looks brighter. The beige color suits you much better."
+      ],
+      [
+        "B",
+        "그래요? 평소에 어두운 옷만 입어서 조금 어색하네요.",
+        "Benarkah? Biasanya saya cuma pakai baju gelap jadi terasa agak asing.",
+        "Really? I usually only wear dark clothes, so it feels a bit unfamiliar."
+      ],
+      [
+        "A",
+        "봄이나 가을에 입기 딱 좋은 색이라서 활용도도 높아요.",
+        "Warnanya pas banget untuk musim semi atau gugur, jadi mudah dipadukan juga.",
+        "It is a great color for spring or fall, so you will get a lot of wear out of it."
+      ],
+      [
+        "B",
+        "추천해 주셔서 감사해요. 그럼 베이지 색으로 할게요.",
+        "Terima kasih sarannya. Kalau begitu saya ambil warna krem saja.",
+        "Thanks for the recommendation. Then I will go with the beige one."
+      ]
+    ],
+    "expr": [
+      [
+        "이 색상이 저에게 잘 맞습니까?",
+        "이 색이 잘 어울려요?",
+        "Apakah warna ini cocok dengan saya?",
+        "Does this color look good on me?",
+        "어울리다 berarti serasi atau cocok dipakai.",
+        "어울리다 means to suit or look good on someone."
+      ],
+      [
+        "안색이 밝아 보입니다.",
+        "얼굴이 환해 보여요.",
+        "Wajahnya terlihat lebih cerah.",
+        "It brightens up your complexion.",
+        "Pujian paling sering dipakai staf toko pakaian di Korea.",
+        "A very common compliment used by shop staff in Korea."
+      ],
+      [
+        "이 제품으로 결정하겠습니다.",
+        "그럼 베이지 색으로 할게요.",
+        "Kalau begitu saya pilih warna krem saja.",
+        "Then I will take the beige one.",
+        "-으로 할게요 adalah cara alami menyatakan pilihan saat membeli atau memesan.",
+        "-으로 할게요 is the natural way to state your choice when buying or ordering."
+      ]
+    ],
+    "vocab": [
+      [
+        "고민되다",
+        "bingung memilih",
+        "to be torn / undecided"
+      ],
+      [
+        "어울리다",
+        "cocok / serasi",
+        "to suit / look good on"
+      ],
+      [
+        "환하다",
+        "cerah / terang",
+        "to be bright"
+      ],
+      [
+        "어색하다",
+        "canggung / terasa asing",
+        "to feel awkward / unfamiliar"
+      ],
+      [
+        "활용도",
+        "kegunaan / mudah dipadukan",
+        "versatility"
+      ],
+      [
+        "추천하다",
+        "merekomendasikan",
+        "to recommend"
+      ]
+    ],
+    "partner": "저기요, 베이지랑 차콜 중에 고민되는데 이 색이 잘 어울려요?",
+    "replies": [
+      "얼굴이 환해 보여요. 베이지 색이 훨씬 잘 어울리세요.",
+      "발목을 삐끗해서 냉찜질을 하고 있어요.",
+      "바로 수정해서 다시 보내 드리겠습니다."
+    ],
+    "explainId": "Saat ditanya kecocokan warna, beri pendapat yang tulus dengan alasan singkat seperti membuat wajah tampak cerah.",
+    "explainEn": "When asked if a color suits someone, give a warm opinion with a helpful reason like brightening their look."
+  },
+  {
+    "g": 8,
+    "titleKo": "문 앞에 놓아 주세요",
+    "idSub": "Meminta kurir meletakkan paket di depan pintu",
+    "enSub": "Asking delivery to leave a parcel at the door",
+    "lines": [
+      [
+        "A",
+        "안녕하세요, 택배 기사입니다. 지금 댁에 계신가요?",
+        "Halo, saya kurir paket. Apakah sekarang sedang ada di rumah?",
+        "Hello, this is the delivery courier. Are you home right now?"
+      ],
+      [
+        "B",
+        "지금 밖에 나와 있어서요. 문 앞에 놓아 주세요.",
+        "Saya sedang di luar sekarang. Tolong taruh di depan pintu saja ya.",
+        "I am out right now. Please leave it in front of the door."
+      ],
+      [
+        "A",
+        "공동현관 비밀번호가 있을까요?",
+        "Apakah ada kode pintu masuk utama gedung?",
+        "Is there a passcode for the main building entrance?"
+      ],
+      [
+        "B",
+        "네, 문자로 바로 보내 드릴게요. 벨은 안 누르셔도 돼요.",
+        "Ya, saya kirim lewat SMS sekarang juga. Tidak perlu pencet bel ya.",
+        "Yes, I will text it to you right away. You do not need to ring the bell."
+      ],
+      [
+        "A",
+        "알겠습니다. 문 앞에 두고 사진 찍어서 보내 드리겠습니다.",
+        "Baik, saya mengerti. Saya taruh di depan pintu lalu saya kirim fotonya.",
+        "Understood. I will leave it at your door and text you a photo."
+      ]
+    ],
+    "expr": [
+      [
+        "현관문 앞에 두어 주십시오.",
+        "문 앞에 놓아 주세요.",
+        "Tolong taruh di depan pintu ya.",
+        "Please leave it in front of the door.",
+        "Di Korea, pengiriman paket hampir selalu aman ditaruh di depan pintu apartemen.",
+        "In Korea, leaving parcels right outside your front door is standard and safe."
+      ],
+      [
+        "초인종을 누르지 않으셔도 됩니다.",
+        "벨은 안 누르셔도 돼요.",
+        "Tidak perlu tekan bel ya.",
+        "You do not need to ring the bell.",
+        "Sering ditambahkan agar tidak mengganggu orang di rumah atau saat tidak ada orang.",
+        "Often added so delivery drivers do not disturb anyone inside."
+      ],
+      [
+        "사진을 촬영해서 전송하겠습니다.",
+        "사진 찍어서 보내 드리겠습니다.",
+        "Saya foto lalu saya kirimkan ya.",
+        "I will take a photo and send it to you.",
+        "Kurir di Korea biasa mengirim foto bukti paket setelah diletakkan.",
+        "Korean couriers routinely send a quick photo as proof of delivery."
+      ]
+    ],
+    "vocab": [
+      [
+        "댁",
+        "rumah (sangat sopan)",
+        "home (honorific)"
+      ],
+      [
+        "문 앞",
+        "depan pintu",
+        "in front of the door"
+      ],
+      [
+        "놓아 주다",
+        "meletakkan (untuk seseorang)",
+        "to leave / place for someone"
+      ],
+      [
+        "공동현관",
+        "pintu masuk utama gedung",
+        "main building entrance"
+      ],
+      [
+        "비밀번호",
+        "kode sandi",
+        "passcode"
+      ],
+      [
+        "문자",
+        "pesan teks / SMS",
+        "text message"
+      ]
+    ],
+    "partner": "안녕하세요, 택배 기사입니다. 지금 댁에 계신가요?",
+    "replies": [
+      "지금 밖에 나와 있어서요. 문 앞에 놓아 주세요.",
+      "처방전하고 영수증 주세요.",
+      "내 말은 그게 아니잖아. 오해한 것 같아."
+    ],
+    "explainId": "Jika sedang di luar rumah saat kurir menelepon, beri tahu dan minta paket diletakkan di depan pintu.",
+    "explainEn": "If you are out when the courier calls, let them know and ask them to leave the parcel at the door."
+  },
+  {
+    "g": 8,
+    "titleKo": "언제쯤 찾을 수 있어요?",
+    "idSub": "Menitipkan mantel di binatu dan menanyakan waktu ambil",
+    "enSub": "Dropping off dry cleaning and checking pickup time",
+    "lines": [
+      [
+        "B",
+        "안녕하세요. 이 코트 드라이클리닝 맡기려고 왔어요.",
+        "Halo. Saya mau menitipkan mantel ini untuk dry cleaning.",
+        "Hello. I came to drop off this coat for dry cleaning."
+      ],
+      [
+        "A",
+        "네, 여기 소매 쪽에 얼룩이 살짝 있네요. 같이 지워 드릴게요.",
+        "Baik, di bagian lengan sini ada noda sedikit ya. Nanti saya bersihkan sekalian.",
+        "Sure, there is a small stain on the sleeve here. I will remove that as well."
+      ],
+      [
+        "B",
+        "감사합니다. 언제쯤 찾을 수 있어요?",
+        "Terima kasih. Kira-kira kapan ya bisa diambil?",
+        "Thank you. About when can I pick it up?"
+      ],
+      [
+        "A",
+        "모레 오후 세 시 이후에 오시면 찾아가실 수 있어요.",
+        "Anda bisa mengambilnya lusa setelah jam tiga sore.",
+        "You can pick it up the day after tomorrow after three p.m."
+      ],
+      [
+        "B",
+        "알겠습니다. 결제는 찾을 때 해도 되나요?",
+        "Baik, mengerti. Pembayarannya boleh saat mengambil nanti?",
+        "Got it. Can I pay when I pick it up?"
+      ]
+    ],
+    "expr": [
+      [
+        "세탁을 맡기러 왔습니다.",
+        "드라이클리닝 맡기려고 왔어요.",
+        "Saya datang untuk menitipkan dry cleaning.",
+        "I came to drop off dry cleaning.",
+        "맡기다 dipakai untuk menitipkan cucian, perbaikan, atau barang titipan.",
+        "맡기다 is used for dropping off laundry, repairs, or items to be cared for."
+      ],
+      [
+        "언제 수령할 수 있습니까?",
+        "언제쯤 찾을 수 있어요?",
+        "Kira-kira kapan bisa diambil?",
+        "About when can I pick it up?",
+        "찾다 di sini berarti mengambil kembali barang yang dititipkan.",
+        "찾다 here means picking up an item you dropped off."
+      ],
+      [
+        "이틀 뒤에 방문하시면 됩니다.",
+        "모레 오후 세 시 이후에 오시면 찾아가실 수 있어요.",
+        "Bisa diambil lusa setelah jam tiga sore.",
+        "You can pick it up the day after tomorrow after three p.m.",
+        "모레 berarti lusa (dua hari dari hari ini).",
+        "모레 means the day after tomorrow."
+      ]
+    ],
+    "vocab": [
+      [
+        "맡기다",
+        "menitipkan",
+        "to drop off / entrust"
+      ],
+      [
+        "소매",
+        "lengan baju",
+        "sleeve"
+      ],
+      [
+        "얼룩",
+        "noda",
+        "stain"
+      ],
+      [
+        "지우다",
+        "menghilangkan (noda)",
+        "to remove (a stain)"
+      ],
+      [
+        "찾다",
+        "mengambil (barang titipan)",
+        "to pick up"
+      ],
+      [
+        "모레",
+        "lusa",
+        "the day after tomorrow"
+      ]
+    ],
+    "partner": "감사합니다. 언제쯤 찾을 수 있어요?",
+    "replies": [
+      "모레 오후 세 시 이후에 오시면 찾아가실 수 있어요.",
+      "열한 시에 끊기니까 미리 확인하셔야 해요.",
+      "도움 주셔서 정말 감사합니다."
+    ],
+    "explainId": "Saat pelanggan bertanya kapan cucian selesai, beri tahu hari dan jam pengambilan dengan jelas.",
+    "explainEn": "When asked when dry cleaning will be ready, give the exact pickup day and time clearly."
+  },
+  {
+    "g": 8,
+    "titleKo": "끝만 조금 다듬어 주세요",
+    "idSub": "Meminta potong rapi ujung rambut di salon",
+    "enSub": "Getting a light trim at the hair salon",
+    "lines": [
+      [
+        "A",
+        "어서 오세요. 오늘 머리 어떻게 해 드릴까요?",
+        "Selamat datang. Hari ini rambutnya mau dipotong bagaimana?",
+        "Welcome. How would you like your hair done today?"
+      ],
+      [
+        "B",
+        "기장은 최대한 살리고 끝만 조금 다듬어 주세요.",
+        "Panjangnya dipertahankan semaksimal mungkin, tolong rapikan ujungnya sedikit saja.",
+        "Please keep as much length as possible and just trim the ends a little."
+      ],
+      [
+        "A",
+        "옆머리랑 뒷머리 숱도 조금 쳐 드릴까요?",
+        "Apakah bagian samping dan belakang mau ditipiskan sedikit juga?",
+        "Would you like me to thin out the sides and back a bit too?"
+      ],
+      [
+        "B",
+        "네, 너무 가볍지 않게 자연스럽게만 정리해 주세요.",
+        "Ya, jangan terlalu tipis, rapikan supaya tetap terlihat alami saja.",
+        "Yes, not too light—just neaten it up so it looks natural."
+      ],
+      [
+        "A",
+        "알겠습니다. 그럼 먼저 샴푸부터 도와드릴게요.",
+        "Baik, mengerti. Kalau begitu kita mulai dari keramas dulu ya.",
+        "Got it. Then let us start with a shampoo first."
+      ]
+    ],
+    "expr": [
+      [
+        "머리 끝부분만 약간 정리해 주세요.",
+        "끝만 조금 다듬어 주세요.",
+        "Tolong rapikan ujungnya sedikit saja.",
+        "Please just trim the ends a bit.",
+        "다듬다 berarti merapikan potongan tanpa memotong terlalu pendek.",
+        "다듬다 means trimming neatly without taking off much length."
+      ],
+      [
+        "머리카락 양을 조금 줄여 드릴까요?",
+        "숱도 조금 쳐 드릴까요?",
+        "Mau ditipiskan sedikit juga?",
+        "Shall I thin out the volume a bit too?",
+        "숱을 치다 adalah istilah salon Korea untuk menipiskan rambut tebal.",
+        "숱을 치다 is the Korean salon phrase for thinning thick hair."
+      ],
+      [
+        "길이는 가능한 한 유지해 주세요.",
+        "기장은 최대한 살리고",
+        "Panjangnya dipertahankan semaksimal mungkin dan",
+        "Keep as much length as possible and",
+        "살리다 di salon berarti mempertahankan panjang atau bentuk rambut yang ada.",
+        "At a salon, 살리다 means preserving your existing length or style."
+      ]
+    ],
+    "vocab": [
+      [
+        "기장",
+        "panjang (rambut/pakaian)",
+        "length"
+      ],
+      [
+        "다듬다",
+        "merapikan / memotong ujung",
+        "to trim neatly"
+      ],
+      [
+        "옆머리",
+        "rambut bagian samping",
+        "side hair"
+      ],
+      [
+        "숱을 치다",
+        "menipiskan rambut",
+        "to thin out hair"
+      ],
+      [
+        "자연스럽다",
+        "terlihat alami",
+        "to look natural"
+      ],
+      [
+        "정리하다",
+        "merapikan",
+        "to neaten up"
+      ]
+    ],
+    "partner": "어서 오세요. 오늘 머리 어떻게 해 드릴까요?",
+    "replies": [
+      "기장은 최대한 살리고 끝만 조금 다듬어 주세요.",
+      "목이 칼칼하고 몸살 기운이 있어요.",
+      "서울역까지 얼마나 걸릴까요?"
+    ],
+    "explainId": "Di salon, jelaskan panjang yang ingin dipertahankan dan minta merapikan ujung rambut dengan \"다듬어 주세요\".",
+    "explainEn": "At the salon, state how much length to keep and ask for a light trim using \"다듬어 주세요\"."
+  },
+  {
+    "g": 8,
+    "titleKo": "환전하고 싶은데요",
+    "idSub": "Menukar mata uang asing di loket bank",
+    "enSub": "Exchanging currency at a bank counter",
+    "lines": [
+      [
+        "A",
+        "안녕하세요. 어떤 업무 보러 오셨나요?",
+        "Halo. Keperluan transaksi apa hari ini?",
+        "Hello. What banking service can I help you with today?"
+      ],
+      [
+        "B",
+        "달러를 원화로 환전하고 싶은데요. 오늘 환율이 어떻게 되나요?",
+        "Saya ingin menukar dolar ke won. Kurs hari ini berapa ya?",
+        "I would like to exchange dollars into won. What is today's exchange rate?"
+      ],
+      [
+        "A",
+        "잠시만요, 현재 기준 환율 확인해 드리겠습니다. 신분증이나 여권 있으신가요?",
+        "Sebentar ya, saya cek kurs saat ini. Apakah Anda membawa KTP atau paspor?",
+        "One moment, let me check the current rate. Do you have an ID or passport?"
+      ],
+      [
+        "B",
+        "네, 여기 여권이랑 오백 달러 있습니다.",
+        "Ya, ini paspor saya dan uang lima ratus dolar.",
+        "Yes, here is my passport and five hundred dollars."
+      ],
+      [
+        "A",
+        "오만 원권이랑 만 원권 섞어서 드릴까요?",
+        "Mau saya campur pecahan 50.000 won dan 10.000 won?",
+        "Would you like a mix of 50,000-won and 10,000-won bills?"
+      ]
+    ],
+    "expr": [
+      [
+        "외화를 바꾸고 싶습니다.",
+        "환전하고 싶은데요.",
+        "Saya mau menukar uang.",
+        "I would like to exchange currency.",
+        "Akhiran -는데요 membuat permintaan di loket bank terdengar sopan dan halus.",
+        "Ending with -는데요 softens requests politely at a bank counter."
+      ],
+      [
+        "오늘의 환율은 얼마입니까?",
+        "오늘 환율이 어떻게 되나요?",
+        "Kurs hari ini berapa ya?",
+        "What is today's exchange rate?",
+        "환율 berarti nilai tukar mata uang.",
+        "환율 means exchange rate."
+      ],
+      [
+        "큰 지폐와 작은 지폐를 함께 드릴까요?",
+        "오만 원권이랑 만 원권 섞어서 드릴까요?",
+        "Mau dicampur pecahan 50 ribu dan 10 ribu won?",
+        "Shall I give you a mix of 50,000 and 10,000 won bills?",
+        "섞어서 드리다 berguna agar Anda juga punya uang pecahan kecil.",
+        "섞어서 드리다 gives you both large and smaller bills for convenience."
+      ]
+    ],
+    "vocab": [
+      [
+        "업무",
+        "urusan / transaksi layanan",
+        "service / task"
+      ],
+      [
+        "원화",
+        "mata uang won Korea",
+        "Korean won"
+      ],
+      [
+        "환전하다",
+        "menukar mata uang",
+        "to exchange currency"
+      ],
+      [
+        "환율",
+        "kurs / nilai tukar",
+        "exchange rate"
+      ],
+      [
+        "여권",
+        "paspor",
+        "passport"
+      ],
+      [
+        "섞다",
+        "mencampur",
+        "to mix"
+      ]
+    ],
+    "partner": "안녕하세요. 어떤 업무 보러 오셨나요?",
+    "replies": [
+      "달러를 원화로 환전하고 싶은데요. 오늘 환율이 어떻게 되나요?",
+      "어제부터 어금니가 시려서 왔어요.",
+      "부탁 하나만 해도 돼? 내일 택배 좀 받아 줘."
+    ],
+    "explainId": "Saat ditanya keperluan di bank, sebutkan tujuan menukar uang dan tanyakan kurs hari itu.",
+    "explainEn": "When asked what service you need at the bank, state that you want to exchange money and ask the rate."
+  },
+  {
+    "g": 8,
+    "titleKo": "유심 개통하려고 왔어요",
+    "idSub": "Mengaktifkan kartu SIM dan paket data ponsel",
+    "enSub": "Setting up a phone SIM and data plan",
+    "lines": [
+      [
+        "A",
+        "어서 오세요. 무엇을 도와드릴까요?",
+        "Selamat datang. Ada yang bisa saya bantu?",
+        "Welcome. How can I help you?"
+      ],
+      [
+        "B",
+        "선불 유심 개통하려고 왔어요. 한 달 동안 쓸 요금제가 있을까요?",
+        "Saya datang untuk mengaktifkan kartu SIM prabayar. Apakah ada paket untuk satu bulan?",
+        "I came to activate a prepaid SIM card. Do you have a plan I can use for one month?"
+      ],
+      [
+        "A",
+        "네, 데이터 무제한에 통화도 포함된 한 달 요금제가 가장 인기가 많아요.",
+        "Ya, paket satu bulan dengan data tanpa batas dan termasuk telepon paling banyak dipilih.",
+        "Yes, our one-month plan with unlimited data and calls included is the most popular."
+      ],
+      [
+        "B",
+        "그걸로 할게요. 제 휴대폰에 바로 꽂으면 사용할 수 있나요?",
+        "Saya ambil yang itu saja. Kalau langsung dipasang ke ponsel saya, bisa langsung dipakai?",
+        "I will take that one. Can I use it right away once it is inserted in my phone?"
+      ],
+      [
+        "A",
+        "네, 제가 유심 교체하고 인터넷 연결되는 것까지 확인해 드릴게요.",
+        "Ya, saya bantu ganti kartu SIM dan pastikan internetnya tersambung dengan baik.",
+        "Yes, I will swap the SIM for you and verify that the internet connects properly."
+      ]
+    ],
+    "expr": [
+      [
+        "유심 카드를 개통하러 왔습니다.",
+        "유심 개통하려고 왔어요.",
+        "Saya datang untuk mengaktifkan kartu SIM.",
+        "I came to activate a SIM card.",
+        "개통하다 adalah istilah resmi dan sehari-hari untuk aktivasi nomor ponsel.",
+        "개통하다 is the standard Korean verb for activating a phone line or SIM."
+      ],
+      [
+        "데이터를 제한 없이 쓸 수 있습니다.",
+        "데이터 무제한",
+        "Data tanpa batas",
+        "Unlimited data",
+        "무제한 berarti tidak terbatas; sangat sering muncul di paket telekomunikasi.",
+        "무제한 means unlimited and appears often on mobile plans."
+      ],
+      [
+        "인터넷이 잘 연결되는지 확인해 드리겠습니다.",
+        "인터넷 연결되는 것까지 확인해 드릴게요.",
+        "Saya cek sekalian sampai internetnya tersambung.",
+        "I will even check that the internet connects.",
+        "Staf gerai ponsel Korea biasanya memastikan sinyal aktif sebelum pelanggan pergi.",
+        "Korean telecom staff normally verify your data connection before you leave."
+      ]
+    ],
+    "vocab": [
+      [
+        "선불",
+        "prabayar",
+        "prepaid"
+      ],
+      [
+        "유심",
+        "kartu SIM",
+        "SIM card"
+      ],
+      [
+        "개통하다",
+        "mengaktifkan (nomor/SIM)",
+        "to activate (a line)"
+      ],
+      [
+        "요금제",
+        "paket tarif / paket data",
+        "rate plan / mobile plan"
+      ],
+      [
+        "무제한",
+        "tanpa batas",
+        "unlimited"
+      ],
+      [
+        "교체하다",
+        "mengganti (komponen/SIM)",
+        "to swap / replace"
+      ]
+    ],
+    "partner": "어서 오세요. 무엇을 도와드릴까요?",
+    "replies": [
+      "선불 유심 개통하려고 왔어요. 한 달 동안 쓸 요금제가 있을까요?",
+      "약 알레르기가 있어서 이 약은 못 먹어요.",
+      "먼저 들어가 보겠습니다. 내일 뵙겠습니다."
+    ],
+    "explainId": "Sebutkan kebutuhan aktivasi SIM dan durasi pemakaian agar staf bisa merekomendasikan paket yang pas.",
+    "explainEn": "Mention that you want to activate a SIM and how long you need it so staff can recommend a fitting plan."
+  },
+  {
+    "g": 8,
+    "titleKo": "기장 좀 줄여 주세요",
+    "idSub": "Meminta permak panjang celana di toko pakaian",
+    "enSub": "Asking for pants length alteration",
+    "lines": [
+      [
+        "B",
+        "저기요, 이 바지 마음에 드는데 길이가 좀 길어서요. 기장 좀 줄여 주세요.",
+        "Permisi, saya suka celana ini tapi agak kepanjangan. Tolong pendekkan sedikit panjangnya.",
+        "Excuse me, I like these pants, but they are a bit long. Could you shorten the length?"
+      ],
+      [
+        "A",
+        "네, 신발 신으신 상태에서 어느 정도 줄일지 핀으로 잡아 드릴게요.",
+        "Baik, saat Anda pakai sepatu, saya tandai pakai jarum seberapa pendek yang diinginkan.",
+        "Sure, while you have your shoes on, I will pin where to hem them."
+      ],
+      [
+        "B",
+        "복숭아뼈 살짝 덮는 정도로 맞춰 주시면 좋을 것 같아요.",
+        "Sepertinya bagus kalau pas sedikit menutupi mata kaki.",
+        "It would be nice if it just slightly covers my ankle."
+      ],
+      [
+        "A",
+        "네, 한 삼 센티미터 정도 줄이면 딱 예쁘겠네요. 수선은 삼십 분 걸려요.",
+        "Ya, dipotong sekitar tiga sentimeter bakal pas banget. Permaknya butuh tiga puluh menit.",
+        "Yes, taking off about three centimeters will look great. Alterations take thirty minutes."
+      ],
+      [
+        "B",
+        "알겠습니다. 그럼 삼십 분 뒤에 다시 찾으러 올게요.",
+        "Baik, mengerti. Kalau begitu tiga puluh menit lagi saya kembali untuk mengambilnya.",
+        "Got it. Then I will come back to pick them up in thirty minutes."
+      ]
+    ],
+    "expr": [
+      [
+        "바지 길이를 짧게 수선해 주십시오.",
+        "기장 좀 줄여 주세요.",
+        "Tolong pendekkan panjang celananya sedikit.",
+        "Please shorten the length a bit.",
+        "기장 merujuk pada panjang celana, rok, atau mantel di toko pakaian.",
+        "기장 refers to garment length for pants, skirts, or coats."
+      ],
+      [
+        "핀으로 길이를 표시해 드리겠습니다.",
+        "핀으로 잡아 드릴게요.",
+        "Saya tandai panjangnya pakai jarum ya.",
+        "I will pin the hem length for you.",
+        "잡다 di sini berarti menandai garis lipatan permak dengan jarum pentul.",
+        "Here 잡다 means pinning the exact alteration line."
+      ],
+      [
+        "수선하는 데 삼십 분 소요됩니다.",
+        "수선은 삼십 분 걸려요.",
+        "Permaknya butuh waktu tiga puluh menit.",
+        "Alterations take thirty minutes.",
+        "수선 berarti permak pakaian; banyak toko di Korea menyediakan layanan cepat ini.",
+        "수선 means clothing alteration, often done quickly in Korean stores."
+      ]
+    ],
+    "vocab": [
+      [
+        "마음에 들다",
+        "suka / cocok di hati",
+        "to like / be pleased with"
+      ],
+      [
+        "줄이다",
+        "memendekkan / mengurangi",
+        "to shorten"
+      ],
+      [
+        "핀",
+        "jarum pentul",
+        "pin"
+      ],
+      [
+        "복숭아뼈",
+        "mata kaki",
+        "ankle bone"
+      ],
+      [
+        "맞추다",
+        "menyesuaikan",
+        "to adjust / match"
+      ],
+      [
+        "수선",
+        "permak pakaian",
+        "alteration"
+      ]
+    ],
+    "partner": "저기요, 이 바지 마음에 드는데 길이가 좀 길어서요. 기장 좀 줄여 주세요.",
+    "replies": [
+      "네, 신발 신으신 상태에서 어느 정도 줄일지 핀으로 잡아 드릴게요.",
+      "이 역은 안에서 바로 건너갈 수 있어요.",
+      "모르는 거 있으면 언제든 물어보세요."
+    ],
+    "explainId": "Saat pelanggan meminta memendekkan celana, staf akan membantu menandai panjang yang pas dengan jarum.",
+    "explainEn": "When a customer asks to shorten pants, staff offer to pin the exact length first."
+  },
+  {
+    "g": 8,
+    "titleKo": "봉투 하나 주세요",
+    "idSub": "Meminta kantong belanja dan mengumpulkan poin di kasir",
+    "enSub": "Asking for a bag and checking points at checkout",
+    "lines": [
+      [
+        "A",
+        "총 이만 사천 원입니다. 포인트 적립하시겠어요?",
+        "Totalnya 24.000 won. Apakah ingin mengumpulkan poin member?",
+        "Your total is 24,000 won. Would you like to earn membership points?"
+      ],
+      [
+        "B",
+        "네, 전화번호로 적립할게요. 그리고 봉투 하나 주세요.",
+        "Ya, saya kumpulkan pakai nomor telepon. Lalu minta satu kantong belanja ya.",
+        "Yes, I will earn points using my phone number. And please give me one bag."
+      ],
+      [
+        "A",
+        "종이봉투는 백 원 추가되는데 괜찮으실까요?",
+        "Kantong kertas ada biaya tambahan seratus won, tidak apa-apa?",
+        "A paper bag costs an extra 100 won; is that okay?"
+      ],
+      [
+        "B",
+        "네, 괜찮아요. 같이 결제해 주세요.",
+        "Ya, tidak apa-apa. Tolong dibayarkan sekalian ya.",
+        "Yes, that is fine. Please ring it up together."
+      ],
+      [
+        "A",
+        "네, 결제 완료되었습니다. 영수증 여기 있습니다. 감사합니다.",
+        "Baik, pembayaran selesai. Ini struknya. Terima kasih.",
+        "Payment is complete. Here is your receipt. Thank you."
+      ]
+    ],
+    "expr": [
+      [
+        "포인트를 적립하시겠습니까?",
+        "포인트 적립하시겠어요?",
+        "Apakah mau mengumpulkan poin?",
+        "Would you like to collect points?",
+        "Kasir di Korea hampir selalu menanyakan poin member saat pembayaran.",
+        "Korean cashiers almost always ask about membership points at checkout."
+      ],
+      [
+        "쇼핑백을 하나 주십시오.",
+        "봉투 하나 주세요.",
+        "Minta satu kantong belanja ya.",
+        "Please give me a bag.",
+        "Di Korea kantong belanja berbayar sehingga harus diminta secara khusus.",
+        "Bags cost a small fee in Korea, so you ask for one specifically."
+      ],
+      [
+        "합쳐서 계산해 주십시오.",
+        "같이 결제해 주세요.",
+        "Tolong bayarkan sekalian.",
+        "Please charge it together.",
+        "Sangat praktis saat menambahkan kantong atau barang kecil di kasir.",
+        "Handy when adding a bag or small item right at the register."
+      ]
+    ],
+    "vocab": [
+      [
+        "총",
+        "total / seluruhnya",
+        "total"
+      ],
+      [
+        "적립하다",
+        "mengumpulkan (poin)",
+        "to accumulate / earn points"
+      ],
+      [
+        "봉투",
+        "kantong belanja",
+        "bag"
+      ],
+      [
+        "종이봉투",
+        "kantong kertas",
+        "paper bag"
+      ],
+      [
+        "추가되다",
+        "ditambahkan (biaya)",
+        "to be added (as a fee)"
+      ],
+      [
+        "완료되다",
+        "selesai",
+        "to be completed"
+      ]
+    ],
+    "partner": "총 이만 사천 원입니다. 포인트 적립하시겠어요?",
+    "replies": [
+      "네, 전화번호로 적립할게요. 그리고 봉투 하나 주세요.",
+      "예약 시간을 목요일로 바꿀 수 있을까요?",
+      "오늘 면접에서 아쉽게 떨어졌어."
+    ],
+    "explainId": "Saat kasir menanyakan poin, jawab apakah ingin mengumpulkan poin lalu sebutkan jika butuh kantong.",
+    "explainEn": "When asked about points at checkout, say whether you want them and mention if you need a bag."
+  },
+  {
+    "g": 9,
+    "titleKo": "한 번만 다시 확인해 주실 수 있을까요?",
+    "idSub": "Meminta atasan memeriksa kembali dokumen dengan sopan",
+    "enSub": "Politely asking a manager to double-check work",
+    "lines": [
+      [
+        "B",
+        "팀장님, 잠깐 시간 괜찮으신가요? 기획안 초안을 정리해 봤습니다.",
+        "Pak Ketua Tim, apakah sedang sempat sebentar? Saya sudah menyusun draf proposalnya.",
+        "Team Lead, do you have a quick moment? I put together the draft proposal."
+      ],
+      [
+        "A",
+        "네, 우진 씨. 메일로 보내셨어요?",
+        "Ya, Woojin. Sudah dikirim lewat email?",
+        "Yes, Woojin. Did you send it by email?"
+      ],
+      [
+        "B",
+        "네, 방금 보내 드렸습니다. 보내기 전에 숫자 부분이 맞는지 한 번만 다시 확인해 주실 수 있을까요?",
+        "Ya, baru saja saya kirimkan. Sebelum dikirim ke klien, bolehkah Bapak periksa sekali lagi apakah angka-angkanya sudah tepat?",
+        "Yes, I just sent it. Before we send it out, could you double-check the numbers one more time?"
+      ],
+      [
+        "A",
+        "알겠습니다. 제가 오전 중에 검토하고 피드백 드릴게요.",
+        "Baik, saya mengerti. Nanti sebelum siang saya tinjau dan beri masukan.",
+        "Got it. I will review it this morning and give you feedback."
+      ],
+      [
+        "B",
+        "바쁘신데 감사합니다. 수정할 부분 있으면 바로 반영하겠습니다.",
+        "Terima kasih meski Bapak sibuk. Jika ada bagian yang perlu direvisi, akan segera saya perbaiki.",
+        "Thank you even though you are busy. If anything needs editing, I will update it right away."
+      ]
+    ],
+    "expr": [
+      [
+        "다시 한번 검토해 주시기를 부탁드립니다.",
+        "한 번만 다시 확인해 주실 수 있을까요?",
+        "Bolehkah tolong periksa sekali lagi?",
+        "Could you please double-check it one more time?",
+        "Kalimat kantor yang sangat sopan tanpa terkesan memerintah.",
+        "A classic, courteous Korean workplace way to ask for a review."
+      ],
+      [
+        "오전 시간 안에 살펴보겠습니다.",
+        "오전 중에 검토하고",
+        "Saya tinjau sebelum siang lalu",
+        "I will review it during the morning and",
+        "오전 중에 berarti kapan saja sebelum makan siang.",
+        "오전 중에 means sometime before noon."
+      ],
+      [
+        "수정 사항을 즉시 적용하겠습니다.",
+        "바로 반영하겠습니다.",
+        "Akan segera saya terapkan perubahannya.",
+        "I will apply the edits right away.",
+        "반영하다 adalah kata kerja bisnis yang sangat sering dipakai untuk memasukkan revisi.",
+        "반영하다 is the go-to office verb for incorporating feedback."
+      ]
+    ],
+    "vocab": [
+      [
+        "기획안",
+        "proposal / draf rencana",
+        "proposal"
+      ],
+      [
+        "초안",
+        "draf awal",
+        "first draft"
+      ],
+      [
+        "확인하다",
+        "memeriksa / memastikan",
+        "to check / verify"
+      ],
+      [
+        "검토하다",
+        "meninjau",
+        "to review"
+      ],
+      [
+        "피드백",
+        "masukan / umpan balik",
+        "feedback"
+      ],
+      [
+        "반영하다",
+        "menerapkan (revisi)",
+        "to incorporate / reflect"
+      ]
+    ],
+    "partner": "네, 방금 보내 드렸습니다. 보내기 전에 숫자 부분이 맞는지 한 번만 다시 확인해 주실 수 있을까요?",
+    "replies": [
+      "알겠습니다. 제가 오전 중에 검토하고 피드백 드릴게요.",
+      "이 셔츠 한 치수 큰 거 있을까요?",
+      "찬물을 마실 때마다 어금니가 시려요."
+    ],
+    "explainId": "Saat bawahan meminta peninjauan dokumen, atasan memberi tahu kapan akan memeriksa dan memberi masukan.",
+    "explainEn": "When a teammate asks for a review, the manager lets them know when they will check and give feedback."
+  },
+  {
+    "g": 9,
+    "titleKo": "내일 오전까지 드려도 될까요?",
+    "idSub": "Menegosiasikan tenggat waktu dengan sopan",
+    "enSub": "Politely negotiating a deadline",
+    "lines": [
+      [
+        "A",
+        "우진 씨, 이번 달 실적 보고서는 오늘 중으로 마무리될까요?",
+        "Woojin, apakah laporan kinerja bulan ini bisa selesai hari ini?",
+        "Woojin, will this month's performance report be finished today?"
+      ],
+      [
+        "B",
+        "팀장님, 지금 영업팀 데이터를 기다리고 있어서요. 혹시 내일 오전까지 드려도 될까요?",
+        "Pak Ketua Tim, saat ini saya masih menunggu data dari tim penjualan. Bolehkah saya serahkan besok pagi?",
+        "Team Lead, I am still waiting on data from the sales team. Would it be alright if I submit it by tomorrow morning?"
+      ],
+      [
+        "A",
+        "내일 오후 회의에 쓸 자료라서 오전 열 시까지는 꼭 필요합니다.",
+        "Karena itu materi untuk rapat besok siang, paling lambat besok jam sepuluh pagi harus sudah ada.",
+        "Since it is for tomorrow afternoon's meeting, I definitely need it by ten a.m."
+      ],
+      [
+        "B",
+        "알겠습니다. 내일 아침 아홉 시까지 정리해서 메일로 전달드리겠습니다.",
+        "Baik, saya mengerti. Besok jam sembilan pagi akan saya rapikan dan kirim lewat email.",
+        "Understood. I will organize it and email it to you by nine tomorrow morning."
+      ],
+      [
+        "A",
+        "네, 고마워요. 진행하다가 막히는 부분 있으면 미리 말해 주세요.",
+        "Ya, terima kasih. Kalau ada kendala saat mengerjakan, beri tahu sebelumnya ya.",
+        "Thanks. If you run into any blockers while working on it, let me know early."
+      ]
+    ],
+    "expr": [
+      [
+        "내일 오전까지 제출해도 괜찮겠습니까?",
+        "내일 오전까지 드려도 될까요?",
+        "Bolehkah saya serahkan sampai besok pagi?",
+        "May I get it to you by tomorrow morning?",
+        "Sertakan alasan singkat sebelum mengajukan perpanjangan tenggat agar terdengar profesional.",
+        "Give a brief reason before proposing a new deadline to sound professional."
+      ],
+      [
+        "오늘 안에 끝낼 수 있습니까?",
+        "오늘 중으로 마무리될까요?",
+        "Apakah bisa diselesaikan hari ini?",
+        "Can it be wrapped up sometime today?",
+        "오늘 중으로 berarti sebelum hari kerja hari ini berakhir.",
+        "오늘 중으로 means anytime before the end of today."
+      ],
+      [
+        "어려운 점이 있으면 사전에 알려 주세요.",
+        "막히는 부분 있으면 미리 말해 주세요.",
+        "Kalau ada bagian yang macet/kendala, bilang sebelumnya ya.",
+        "If you get stuck anywhere, let me know in advance.",
+        "막히다 secara kiasan berarti menemui hambatan saat bekerja.",
+        "막히다 figuratively means hitting a snag or blocker at work."
+      ]
+    ],
+    "vocab": [
+      [
+        "실적",
+        "kinerja / capaian",
+        "performance / results"
+      ],
+      [
+        "보고서",
+        "laporan",
+        "report"
+      ],
+      [
+        "마무리되다",
+        "terselesaikan",
+        "to be wrapped up"
+      ],
+      [
+        "전달하다",
+        "menyampaikan / mengirim",
+        "to deliver / forward"
+      ],
+      [
+        "진행하다",
+        "menjalankan / mengerjakan",
+        "to proceed / work on"
+      ],
+      [
+        "막히다",
+        "terhambat / menemui kendala",
+        "to get stuck / blocked"
+      ]
+    ],
+    "partner": "우진 씨, 이번 달 실적 보고서는 오늘 중으로 마무리될까요?",
+    "replies": [
+      "팀장님, 지금 영업팀 데이터를 기다리고 있어서요. 혹시 내일 오전까지 드려도 될까요?",
+      "종이봉투 하나 같이 결제해 주세요.",
+      "이 버스 인천공항 가는 버스 맞나요?"
+    ],
+    "explainId": "Saat perlu menegosiasikan tenggat waktu, jelaskan situasi secara singkat lalu usulkan waktu penyerahan yang realistis.",
+    "explainEn": "When negotiating a deadline, state the reason briefly and propose a realistic delivery time."
+  },
+  {
+    "g": 9,
+    "titleKo": "먼저 들어가 보겠습니다",
+    "idSub": "Berpamitan pulang kantor dengan sopan",
+    "enSub": "Leaving work politely",
+    "lines": [
+      [
+        "B",
+        "부장님, 오늘 맡겨 주신 업무는 다 정리해서 공유 폴더에 올려 두었습니다.",
+        "Pak Manajer, tugas yang Bapak berikan hari ini sudah saya selesaikan dan unggah ke folder bersama.",
+        "Manager, I finished the tasks you assigned today and uploaded them to the shared folder."
+      ],
+      [
+        "A",
+        "확인했어요. 오늘 하루도 고생 많았어요.",
+        "Sudah saya cek. Terima kasih atas kerja keras hari ini.",
+        "I checked them. Great work today."
+      ],
+      [
+        "B",
+        "더 도와드릴 일이 없으시면 먼저 들어가 보겠습니다.",
+        "Jika tidak ada lagi yang bisa saya bantu, saya izin pulang duluan ya.",
+        "If there is nothing else I can help with, I will head out first."
+      ],
+      [
+        "A",
+        "네, 내일 봐요. 조심히 들어가세요.",
+        "Ya, sampai jumpa besok. Hati-hati di jalan pulang.",
+        "Sure, see you tomorrow. Have a safe trip home."
+      ],
+      [
+        "B",
+        "감사합니다. 부장님, 수고하셨습니다.",
+        "Terima kasih. Pak Manajer, terima kasih atas kerja kerasnya hari ini.",
+        "Thank you. Good work today, Manager."
+      ]
+    ],
+    "expr": [
+      [
+        "제가 먼저 퇴근하겠습니다.",
+        "먼저 들어가 보겠습니다.",
+        "Saya izin pulang duluan ya.",
+        "I will head home first.",
+        "Etika standar di kantor Korea saat pulang lebih dulu dari atasan atau rekan.",
+        "Standard Korean office etiquette when leaving before your manager or coworkers."
+      ],
+      [
+        "안전하게 귀가하십시오.",
+        "조심히 들어가세요.",
+        "Hati-hati di jalan pulang.",
+        "Get home safely.",
+        "Ungkapan hangat yang selalu diucapkan saat berpisah di sore atau malam hari.",
+        "A warm farewell always used when parting ways at the end of the day."
+      ],
+      [
+        "오늘도 수고가 많으셨습니다.",
+        "수고하셨습니다.",
+        "Terima kasih atas kerja kerasnya hari ini.",
+        "Thank you for your hard work today.",
+        "Ucapan wajib saat pulang kerja di Korea untuk menghargai usaha bersama.",
+        "An essential Korean workplace sign-off acknowledging everyone's effort."
+      ]
+    ],
+    "vocab": [
+      [
+        "공유 폴더",
+        "folder bersama",
+        "shared folder"
+      ],
+      [
+        "올려 두다",
+        "mengunggah dan menyimpan",
+        "to upload and leave"
+      ],
+      [
+        "먼저",
+        "lebih dulu",
+        "first"
+      ],
+      [
+        "들어가다",
+        "pulang (ke rumah)",
+        "to head home"
+      ],
+      [
+        "조심히",
+        "dengan hati-hati",
+        "safely / carefully"
+      ],
+      [
+        "수고하다",
+        "bekerja keras",
+        "to work hard"
+      ]
+    ],
+    "partner": "더 도와드릴 일이 없으시면 먼저 들어가 보겠습니다.",
+    "replies": [
+      "네, 내일 봐요. 조심히 들어가세요.",
+      "속이 더부룩하고 소화가 안 돼요.",
+      "시간 될 때 오랜만에 보자."
+    ],
+    "explainId": "Saat rekan atau bawahan berpamitan pulang lebih dulu, balas dengan ramah menggunakan \"조심히 들어가세요\".",
+    "explainEn": "When a coworker says they are heading out first, reply warmly with \"조심히 들어가세요\"."
+  },
+  {
+    "g": 9,
+    "titleKo": "도움 주셔서 감사합니다",
+    "idSub": "Berterima kasih kepada atasan atas bantuan proyek",
+    "enSub": "Thanking a senior for project help",
+    "lines": [
+      [
+        "B",
+        "팀장님, 아까 고객사 발표 정말 잘 끝났습니다. 도움 주셔서 감사합니다.",
+        "Pak Ketua Tim, presentasi ke klien tadi berjalan sangat lancar. Terima kasih atas bantuannya.",
+        "Team Lead, the client presentation went really well. Thank you for your help."
+      ],
+      [
+        "A",
+        "잘 끝났다니 다행이네요. 우진 씨가 준비를 워낙 꼼꼼하게 했잖아요.",
+        "Syukurlah kalau lancar. Memang Woojin mempersiapkannya dengan sangat teliti.",
+        "I am glad it went well. You prepared so thoroughly, Woojin."
+      ],
+      [
+        "B",
+        "어제 팀장님께서 핵심 내용을 짚어 주신 덕분에 질문에도 잘 답할 수 있었습니다.",
+        "Berkat Bapak kemarin mengarahkan poin-poin intinya, saya bisa menjawab pertanyaan dengan baik.",
+        "Thanks to you pointing out the key takeaways yesterday, I could answer their questions well."
+      ],
+      [
+        "A",
+        "고생 많았어요. 이번 프로젝트 마무리가 아주 깔끔하네요.",
+        "Kerja keras yang bagus. Penyelesaian proyek kali ini sangat rapi.",
+        "Great job. You wrapped up this project very cleanly."
+      ],
+      [
+        "B",
+        "앞으로도 많이 배우겠습니다. 감사합니다.",
+        "Ke depannya saya akan terus belajar banyak. Terima kasih.",
+        "I will keep learning a lot going forward. Thank you."
+      ]
+    ],
+    "expr": [
+      [
+        "도와주셔서 대단히 감사합니다.",
+        "도움 주셔서 감사합니다.",
+        "Terima kasih atas bantuannya.",
+        "Thank you for your help.",
+        "Lebih formal dan rapi di lingkungan kerja dibanding 고마워요.",
+        "More polished and business-appropriate than casual thanks."
+      ],
+      [
+        "중요한 부분을 알려 주신 덕분에",
+        "핵심 내용을 짚어 주신 덕분에",
+        "Berkat Anda menyoroti poin utamanya",
+        "Thanks to you highlighting the key points",
+        "짚어 주다 berarti menunjukkan bagian penting secara tepat sasaran.",
+        "짚어 주다 means pointing out the crucial parts accurately."
+      ],
+      [
+        "일을 매우 잘 처리했습니다.",
+        "마무리가 아주 깔끔하네요.",
+        "Penyelesaiannya sangat rapi ya.",
+        "The wrap-up is very clean.",
+        "깔끔하다 sering dipakai untuk memuji hasil kerja yang teliti dan rapi.",
+        "깔끔하다 is a common compliment for neat, thorough work."
+      ]
+    ],
+    "vocab": [
+      [
+        "고객사",
+        "perusahaan klien",
+        "client company"
+      ],
+      [
+        "발표",
+        "presentasi",
+        "presentation"
+      ],
+      [
+        "꼼꼼하게",
+        "dengan teliti",
+        "thoroughly / meticulously"
+      ],
+      [
+        "핵심",
+        "inti / pokok utama",
+        "core / key point"
+      ],
+      [
+        "짚어 주다",
+        "menunjukkan poin penting",
+        "to point out"
+      ],
+      [
+        "깔끔하다",
+        "rapi / bersih (hasil kerja)",
+        "to be neat / clean"
+      ]
+    ],
+    "partner": "팀장님, 아까 고객사 발표 정말 잘 끝났습니다. 도움 주셔서 감사합니다.",
+    "replies": [
+      "잘 끝났다니 다행이네요. 우진 씨가 준비를 워낙 꼼꼼하게 했잖아요.",
+      "드라이클리닝은 모레 오후에 찾으실 수 있어요.",
+      "여기서 이호선으로 갈아타시면 됩니다."
+    ],
+    "explainId": "Saat bawahan berterima kasih setelah presentasi sukses, atasan memuji balik persiapan dan usahanya.",
+    "explainEn": "When a teammate thanks you after a successful presentation, acknowledge their thorough preparation in return."
+  },
+  {
+    "g": 9,
+    "titleKo": "회의 자료 준비 다 됐어요",
+    "idSub": "Memastikan persiapan materi dan ruangan sebelum rapat",
+    "enSub": "Preparing for a team meeting",
+    "lines": [
+      [
+        "A",
+        "우진 씨, 두 시 주간 회의 준비는 어떻게 되어 가나요?",
+        "Woojin, bagaimana persiapan untuk rapat mingguan jam dua?",
+        "Woojin, how are the preparations coming along for the two o'clock weekly meeting?"
+      ],
+      [
+        "B",
+        "네, 팀장님. 회의 자료 준비 다 됐어요. 출력도 인원수에 맞춰 끝냈습니다.",
+        "Ya, Pak Ketua Tim. Materi rapat sudah siap semua. Cetakannya juga sudah sesuai jumlah peserta.",
+        "Yes, Team Lead. The meeting materials are all ready. I also finished printing copies for everyone."
+      ],
+      [
+        "A",
+        "혹시 회의실 프로젝터 연결도 확인해 보셨어요?",
+        "Apakah koneksi proyektor di ruang rapat juga sudah dicek?",
+        "Did you happen to check the projector connection in the meeting room too?"
+      ],
+      [
+        "B",
+        "네, 방금 테스트해 봤는데 화면이랑 소리 모두 정상 작동합니다.",
+        "Ya, barusan saya tes, layar dan suaranya berfungsi normal semua.",
+        "Yes, I just tested it, and both the display and audio work properly."
+      ],
+      [
+        "A",
+        "꼼꼼하게 잘 챙겨 주셨네요. 십 분 뒤에 회의실에서 봅시다.",
+        "Sudah diurus dengan sangat teliti ya. Sampai ketemu di ruang rapat sepuluh menit lagi.",
+        "You took care of everything thoroughly. Let us meet in the conference room in ten minutes."
+      ]
+    ],
+    "expr": [
+      [
+        "회의 문서가 모두 완료되었습니다.",
+        "회의 자료 준비 다 됐어요.",
+        "Materi rapat sudah siap semua.",
+        "The meeting materials are all ready.",
+        "Laporan singkat yang jelas dan meyakinkan sebelum rapat dimulai.",
+        "A clear, reassuring update right before a meeting starts."
+      ],
+      [
+        "참석자 수에 맞게 인쇄했습니다.",
+        "출력도 인원수에 맞춰 끝냈습니다.",
+        "Cetakannya juga sudah pas sesuai jumlah orang.",
+        "I finished printing the exact number of copies too.",
+        "인원수에 맞추다 berarti menyesuaikan jumlah dengan peserta yang hadir.",
+        "인원수에 맞추다 means matching the headcount."
+      ],
+      [
+        "문제없이 잘 작동합니다.",
+        "정상 작동합니다.",
+        "Berfungsi dengan normal.",
+        "It works normally.",
+        "Istilah kantor standar saat melaporkan hasil pengecekan alat.",
+        "Standard office phrasing when reporting an equipment check."
+      ]
+    ],
+    "vocab": [
+      [
+        "주간 회의",
+        "rapat mingguan",
+        "weekly meeting"
+      ],
+      [
+        "회의 자료",
+        "materi rapat",
+        "meeting materials"
+      ],
+      [
+        "출력",
+        "pencetakan dokumen",
+        "printing"
+      ],
+      [
+        "인원수",
+        "jumlah peserta / orang",
+        "headcount"
+      ],
+      [
+        "회의실",
+        "ruang rapat",
+        "conference room"
+      ],
+      [
+        "작동하다",
+        "berfungsi / beroperasi",
+        "to function / operate"
+      ]
+    ],
+    "partner": "우진 씨, 두 시 주간 회의 준비는 어떻게 되어 가나요?",
+    "replies": [
+      "네, 팀장님. 회의 자료 준비 다 됐어요. 출력도 인원수에 맞춰 끝냈습니다.",
+      "유심 개통하려고 왔는데 요금제 추천해 주세요.",
+      "물 자주 드시고 며칠 푹 쉬세요."
+    ],
+    "explainId": "Saat atasan menanyakan kesiapan rapat, laporkan status materi dan kelengkapannya secara ringkas.",
+    "explainEn": "When a manager asks about meeting prep, give a concise update confirming materials and logistics are ready."
+  },
+  {
+    "g": 9,
+    "titleKo": "바로 수정해서 다시 보내 드리겠습니다",
+    "idSub": "Melaporkan dan memperbaiki kesalahan kerja dengan tenang",
+    "enSub": "Reporting and fixing a mistake calmly",
+    "lines": [
+      [
+        "B",
+        "팀장님, 죄송합니다. 방금 보낸 일정표에 날짜 오타가 하나 있었습니다.",
+        "Pak Ketua Tim, mohon maaf. Di jadwal yang barusan saya kirim ada satu salah ketik tanggal.",
+        "Team Lead, I apologize. There was a date typo in the schedule I just sent."
+      ],
+      [
+        "A",
+        "아, 어느 부분 날짜가 잘못 들어갔나요?",
+        "Oh, tanggal di bagian mana yang salah masuk?",
+        "Oh, which section had the wrong date?"
+      ],
+      [
+        "B",
+        "수요일 행사가 목요일로 잘못 표기되어 있었습니다. 바로 수정해서 다시 보내 드리겠습니다.",
+        "Acara hari Rabu salah tertulis menjadi hari Kamis. Akan segera saya perbaiki dan kirim ulang.",
+        "Wednesday's event was mistakenly listed as Thursday. I will fix it right away and resend it."
+      ],
+      [
+        "A",
+        "다행히 아직 외부로 공유하기 전이네요. 수정본 오면 다시 확인하겠습니다.",
+        "Untungnya belum dibagikan ke pihak luar ya. Kalau revisinya masuk, saya cek lagi.",
+        "Luckily it has not been shared externally yet. I will check again once the revision arrives."
+      ],
+      [
+        "B",
+        "다음부터는 발송 전에 두 번씩 꼼꼼히 확인하겠습니다.",
+        "Lain kali saya akan cek dua kali dengan teliti sebelum mengirim.",
+        "From now on, I will double-check carefully before sending."
+      ]
+    ],
+    "expr": [
+      [
+        "글자를 잘못 입력했습니다.",
+        "날짜 오타가 하나 있었습니다.",
+        "Ada satu salah ketik pada tanggal.",
+        "There was a typo in the date.",
+        "Mengakui kesalahan dengan cepat dan jujur sangat dihargai di kantor Korea.",
+        "Owning up quickly and honestly is deeply valued in Korean workplaces."
+      ],
+      [
+        "즉시 고쳐서 재전송하겠습니다.",
+        "바로 수정해서 다시 보내 드리겠습니다.",
+        "Akan segera saya perbaiki dan kirim ulang.",
+        "I will fix it right away and send it again.",
+        "Selalu sertakan solusi cepat tepat setelah meminta maaf atas kesalahan.",
+        "Always pair an apology with an immediate plan to fix the mistake."
+      ],
+      [
+        "수정된 파일을 받으면 보겠습니다.",
+        "수정본 오면 다시 확인하겠습니다.",
+        "Kalau versi revisinya sudah masuk, saya cek lagi.",
+        "I will review it again once the revised file comes in.",
+        "수정본 berarti dokumen versi revisi.",
+        "수정본 means the revised version of a document."
+      ]
+    ],
+    "vocab": [
+      [
+        "일정표",
+        "tabel jadwal",
+        "schedule"
+      ],
+      [
+        "오타",
+        "salah ketik",
+        "typo"
+      ],
+      [
+        "표기되다",
+        "tertulis / tercantum",
+        "to be written / listed"
+      ],
+      [
+        "수정하다",
+        "merevisi / memperbaiki",
+        "to revise / fix"
+      ],
+      [
+        "수정본",
+        "versi revisi",
+        "revised version"
+      ],
+      [
+        "발송",
+        "pengiriman (email/dokumen)",
+        "sending / dispatch"
+      ]
+    ],
+    "partner": "아, 어느 부분 날짜가 잘못 들어갔나요?",
+    "replies": [
+      "수요일 행사가 목요일로 잘못 표기되어 있었습니다. 바로 수정해서 다시 보내 드리겠습니다.",
+      "달러를 원화로 환전하고 싶은데요.",
+      "버스를 놓쳐서 십 분 늦을 것 같아."
+    ],
+    "explainId": "Jelaskan letak kesalahannya secara spesifik dan langsung sampaikan bahwa Anda akan segera memperbaikinya.",
+    "explainEn": "Explain exactly what was wrong and immediately state that you will fix and resend it."
+  },
+  {
+    "g": 9,
+    "titleKo": "오늘 자리 마련해 주셔서 감사합니다",
+    "idSub": "Etika sopan saat acara makan malam tim kantor",
+    "enSub": "Respectful company dinner etiquette",
+    "lines": [
+      [
+        "A",
+        "자, 이번 달 다들 고생 많았어요. 오늘은 편하게 맛있게 드세요.",
+        "Nah, bulan ini semua sudah bekerja keras. Hari ini makanlah dengan santai dan nikmati.",
+        "Everyone worked really hard this month. Please relax and enjoy the meal today."
+      ],
+      [
+        "B",
+        "부장님, 오늘 자리 마련해 주셔서 감사합니다.",
+        "Pak Manajer, terima kasih sudah mengadakan acara makan malam hari ini.",
+        "Manager, thank you for arranging this gathering today."
+      ],
+      [
+        "A",
+        "우진 씨는 이쪽 고기 많이 드세요. 음료나 주류는 편한 걸로 고르세요.",
+        "Woojin, makan daging yang banyak ya. Untuk minuman pilih saja yang paling nyaman.",
+        "Woojin, have plenty of this meat. Choose whatever drink you are comfortable with."
+      ],
+      [
+        "B",
+        "네, 감사합니다. 부장님, 제가 물 먼저 따라 드리겠습니다.",
+        "Ya, terima kasih. Pak Manajer, biar saya tuangkan airnya dulu.",
+        "Yes, thank you. Manager, let me pour your water first."
+      ],
+      [
+        "A",
+        "고마워요. 우리 팀 모두 건강하고 좋은 일만 가득합시다.",
+        "Terima kasih. Semoga tim kita semua sehat dan dipenuhi hal-hal baik.",
+        "Thank you. Wishing our whole team good health and great things ahead."
+      ]
+    ],
+    "expr": [
+      [
+        "오늘 모임을 준비해 주셔서 감사드립니다.",
+        "오늘 자리 마련해 주셔서 감사합니다.",
+        "Terima kasih sudah mengadakan acara hari ini.",
+        "Thank you for setting up this gathering today.",
+        "자리 마련하다 berarti menyiapkan acara kumpul atau makan bersama; sangat sopan diucapkan kepada atasan.",
+        "자리 마련하다 means arranging a gathering; a very respectful phrase for a host or manager."
+      ],
+      [
+        "원하시는 음료로 선택하세요.",
+        "편한 걸로 고르세요.",
+        "Pilih saja yang bikin nyaman.",
+        "Pick whatever you are comfortable with.",
+        "Di budaya kerja Korea modern, atasan sering menegaskan tidak ada paksaan minum alkohol.",
+        "In modern Korean offices, managers emphasize choosing whatever drink you prefer."
+      ],
+      [
+        "제가 먼저 따라 드리겠습니다.",
+        "제가 물 먼저 따라 드리겠습니다.",
+        "Biar saya tuangkan airnya dulu.",
+        "Let me pour your water first.",
+        "Menuangkan minuman untuk yang lebih senior adalah bentuk etika meja makan di Korea.",
+        "Pouring a drink for a senior colleague is classic Korean dining etiquette."
+      ]
+    ],
+    "vocab": [
+      [
+        "자리",
+        "acara kumpul / tempat",
+        "gathering / occasion"
+      ],
+      [
+        "마련하다",
+        "menyiapkan / mengadakan",
+        "to arrange / prepare"
+      ],
+      [
+        "주류",
+        "minuman beralkohol",
+        "alcoholic drinks"
+      ],
+      [
+        "고르다",
+        "memilih",
+        "to choose"
+      ],
+      [
+        "따라 드리다",
+        "menuangkan (dengan sopan)",
+        "to pour for someone"
+      ],
+      [
+        "가득하다",
+        "penuh dengan",
+        "to be filled with"
+      ]
+    ],
+    "partner": "자, 이번 달 다들 고생 많았어요. 오늘은 편하게 맛있게 드세요.",
+    "replies": [
+      "부장님, 오늘 자리 마련해 주셔서 감사합니다.",
+      "영수증 가지고 왔는데 교환 가능할까요?",
+      "목이 많이 부었네요. 며칠 푹 쉬세요."
+    ],
+    "explainId": "Saat atasan membuka acara makan tim, ucapkan terima kasih telah menyiapkan kesempatan berkumpul tersebut.",
+    "explainEn": "When a manager opens a team dinner, thank them politely for hosting the gathering."
+  },
+  {
+    "g": 9,
+    "titleKo": "모르는 거 있으면 언제든 물어보세요",
+    "idSub": "Menyambut rekan baru dengan ramah di tim",
+    "enSub": "Welcoming a new teammate warmly",
+    "lines": [
+      [
+        "A",
+        "우진 씨, 우리 팀에 합류하신 걸 환영합니다. 첫 출근은 좀 어떠세요?",
+        "Woojin, selamat bergabung di tim kami. Bagaimana kesan hari pertama masuk kerja?",
+        "Woojin, welcome to our team. How is your first day going so far?"
+      ],
+      [
+        "B",
+        "반갑게 맞아 주셔서 감사합니다. 아직 모든 게 새롭고 조금 긴장되네요.",
+        "Terima kasih sudah menyambut dengan hangat. Semuanya masih baru jadi saya agak gugup.",
+        "Thank you for the warm welcome. Everything is still new, so I am a little nervous."
+      ],
+      [
+        "A",
+        "처음에는 다 그래요. 일하다가 모르는 거 있으면 언제든 물어보세요.",
+        "Di awal memang semua begitu. Kalau ada yang tidak tahu saat bekerja, tanya saja kapan pun.",
+        "Everyone feels that way at first. If there is anything you do not know, ask anytime."
+      ],
+      [
+        "B",
+        "감사합니다. 빠르게 적응할 수 있도록 열심히 배우겠습니다.",
+        "Terima kasih. Saya akan belajar sungguh-sungguh agar cepat beradaptasi.",
+        "Thank you. I will learn diligently so I can settle in quickly."
+      ],
+      [
+        "A",
+        "좋아요. 점심은 팀원들이랑 다 같이 먹으러 갑시다.",
+        "Bagus. Nanti makan siang kita pergi bareng semua anggota tim ya.",
+        "Great. Let us all go grab lunch together with the team."
+      ]
+    ],
+    "expr": [
+      [
+        "우리 팀의 일원이 되신 것을 환영합니다.",
+        "우리 팀에 합류하신 걸 환영합니다.",
+        "Selamat bergabung di tim kami.",
+        "Welcome aboard our team.",
+        "합류하다 berarti bergabung dalam tim atau proyek.",
+        "합류하다 means joining a team or project."
+      ],
+      [
+        "궁금한 점이 있다면 언제든지 질문하세요.",
+        "모르는 거 있으면 언제든 물어보세요.",
+        "Kalau ada yang belum tahu, tanya saja kapan pun.",
+        "If there is anything you do not know, ask anytime.",
+        "Kalimat paling menenangkan yang sering diucapkan mentor atau atasan kepada karyawan baru.",
+        "The most reassuring phrase mentors and managers share with new hires."
+      ],
+      [
+        "빨리 익숙해지도록 노력하겠습니다.",
+        "빠르게 적응할 수 있도록 열심히 배우겠습니다.",
+        "Saya akan belajar giat supaya cepat beradaptasi.",
+        "I will work hard to learn and adapt quickly.",
+        "적응하다 berarti beradaptasi dengan lingkungan baru.",
+        "적응하다 means adapting to a new environment."
+      ]
+    ],
+    "vocab": [
+      [
+        "합류하다",
+        "bergabung (ke tim)",
+        "to join (a team)"
+      ],
+      [
+        "환영하다",
+        "menyambut",
+        "to welcome"
+      ],
+      [
+        "출근",
+        "masuk kerja",
+        "commuting / starting work"
+      ],
+      [
+        "긴장되다",
+        "gugup / tegang",
+        "to feel nervous"
+      ],
+      [
+        "언제든",
+        "kapan saja",
+        "anytime"
+      ],
+      [
+        "적응하다",
+        "beradaptasi",
+        "to adapt / adjust"
+      ]
+    ],
+    "partner": "반갑게 맞아 주셔서 감사합니다. 아직 모든 게 새롭고 조금 긴장되네요.",
+    "replies": [
+      "처음에는 다 그래요. 일하다가 모르는 거 있으면 언제든 물어보세요.",
+      "앞 사거리에서 우측에 세워 드리겠습니다.",
+      "기장 좀 줄여 주실 수 있을까요?"
+    ],
+    "explainId": "Saat rekan baru merasa gugup di hari pertama, tenangkan dan beri tahu bahwa ia boleh bertanya kapan saja.",
+    "explainEn": "When a new teammate feels nervous on day one, reassure them and invite them to ask questions anytime."
+  },
+  {
+    "g": 9,
+    "titleKo": "다음 주 금요일에 연차 써도 될까요?",
+    "idSub": "Mengajukan cuti tahunan dengan sopan kepada atasan",
+    "enSub": "Requesting annual leave politely",
+    "lines": [
+      [
+        "B",
+        "팀장님, 개인적인 일정이 있어서요. 다음 주 금요일에 연차 써도 될까요?",
+        "Pak Ketua Tim, saya ada urusan pribadi. Bolehkah saya mengambil cuti tahunan Jumat minggu depan?",
+        "Team Lead, I have a personal matter. Would it be alright if I take annual leave next Friday?"
+      ],
+      [
+        "A",
+        "잠시만요, 다음 주 금요일에 큰 회의나 마감 일정은 없었죠?",
+        "Sebentar ya, Jumat minggu depan tidak ada rapat besar atau tenggat penting, kan?",
+        "Let me check—there are no major meetings or deadlines next Friday, right?"
+      ],
+      [
+        "B",
+        "네, 중요한 업무는 목요일까지 미리 다 끝내고 인수인계도 정리해 두겠습니다.",
+        "Ya, pekerjaan penting akan saya selesaikan sampai Kamis dan serah terimanya juga saya rapikan.",
+        "Right, I will finish all key tasks by Thursday and organize the handover notes."
+      ],
+      [
+        "A",
+        "그럼 괜찮아요. 사내 시스템에 휴가 신청서 올려 주세요.",
+        "Kalau begitu boleh. Silakan ajukan formulir cutinya di sistem kantor ya.",
+        "Then that is fine. Please submit the leave request in the company system."
+      ],
+      [
+        "B",
+        "감사합니다. 바로 신청하고 일정 공유해 두겠습니다.",
+        "Terima kasih. Akan segera saya ajukan dan bagikan jadwalnya.",
+        "Thank you. I will submit it right away and update the team calendar."
+      ]
+    ],
+    "expr": [
+      [
+        "연차 휴가를 사용해도 되겠습니까?",
+        "연차 써도 될까요?",
+        "Bolehkah saya mengambil cuti tahunan?",
+        "May I use annual leave?",
+        "연차 adalah cuti tahunan; 써도 될까요? sopan dan sangat umum di kantor Korea.",
+        "연차 is annual leave; 써도 될까요? is the polite, natural way to ask."
+      ],
+      [
+        "업무 내용을 미리 전달해 놓겠습니다.",
+        "인수인계도 정리해 두겠습니다.",
+        "Serah terima tugasnya juga akan saya siapkan rapi.",
+        "I will also organize the handover notes.",
+        "인수인계 berarti menyerahkan informasi kerja sementara saat cuti atau pindah tugas.",
+        "인수인계 means handing over task details before taking leave."
+      ],
+      [
+        "휴가 신청서를 등록해 주세요.",
+        "휴가 신청서 올려 주세요.",
+        "Silakan ajukan formulir cutinya di sistem.",
+        "Please submit your leave form.",
+        "올리다 di kantor berarti mengunggah atau mengajukan dokumen ke sistem internal.",
+        "In offices, 올리다 means submitting a form or approval request online."
+      ]
+    ],
+    "vocab": [
+      [
+        "개인적이다",
+        "bersifat pribadi",
+        "to be personal"
+      ],
+      [
+        "연차",
+        "cuti tahunan",
+        "annual leave"
+      ],
+      [
+        "마감",
+        "tenggat waktu",
+        "deadline"
+      ],
+      [
+        "인수인계",
+        "serah terima pekerjaan",
+        "handover"
+      ],
+      [
+        "사내",
+        "internal perusahaan",
+        "in-house / company"
+      ],
+      [
+        "신청서",
+        "formulir permohonan",
+        "application form"
+      ]
+    ],
+    "partner": "네, 중요한 업무는 목요일까지 미리 다 끝내고 인수인계도 정리해 두겠습니다.",
+    "replies": [
+      "그럼 괜찮아요. 사내 시스템에 휴가 신청서 올려 주세요.",
+      "이 약은 식후 30분에 하루 세 번 드세요.",
+      "오랜만이다, 요즘 어떻게 지냈어?"
+    ],
+    "explainId": "Setelah memastikan pekerjaan beres sebelum cuti, atasan menyetujui dan meminta pengajuan di sistem kantor.",
+    "explainEn": "Once work coverage is confirmed, the manager approves and asks you to submit the leave form."
+  },
+  {
+    "g": 9,
+    "titleKo": "잘 다녀왔습니다",
+    "idSub": "Menyapa atasan sepulang dari perjalanan dinas",
+    "enSub": "Returning from a business trip",
+    "lines": [
+      [
+        "B",
+        "부장님, 부산 출장 잘 다녀왔습니다.",
+        "Pak Manajer, saya sudah kembali dengan selamat dari dinas di Busan.",
+        "Manager, I am back safely from the Busan business trip."
+      ],
+      [
+        "A",
+        "오, 우진 씨 왔네요. 먼 길 다녀오느라 고생 많았어요.",
+        "Oh, Woojin sudah kembali ya. Terima kasih sudah bekerja keras menempuh perjalanan jauh.",
+        "Oh, welcome back, Woojin. You worked hard traveling all that way."
+      ],
+      [
+        "B",
+        "현지 담당자분과 미팅도 순조롭게 마무리했습니다.",
+        "Rapat dengan penanggung jawab di sana juga selesai dengan lancar.",
+        "The meeting with the local representative went smoothly as well."
+      ],
+      [
+        "A",
+        "잘됐네요. 출장 결과 보고는 정리되는 대로 천천히 공유해 주세요.",
+        "Bagus sekali. Laporan hasil dinasnya bagikan pelan-pelan saja setelah dirapikan.",
+        "That is great. Please share the trip report whenever you have it organized."
+      ],
+      [
+        "B",
+        "네, 알겠습니다. 오늘 오후 안에 정리해서 보고드리겠습니다.",
+        "Baik, saya mengerti. Sore ini akan saya rapikan dan laporkan.",
+        "Understood. I will organize and report it by this afternoon."
+      ]
+    ],
+    "expr": [
+      [
+        "출장을 무사히 마치고 돌아왔습니다.",
+        "잘 다녀왔습니다.",
+        "Saya sudah kembali dengan selamat.",
+        "I am back safely.",
+        "Sapaan wajib di Korea saat kembali dari perjalanan dinas, rapat luar, atau rumah.",
+        "An essential Korean greeting whenever returning from a trip or errand."
+      ],
+      [
+        "먼 거리를 이동하느라 수고했습니다.",
+        "먼 길 다녀오느라 고생 많았어요.",
+        "Capek ya sudah menempuh perjalanan jauh.",
+        "Thank you for traveling all that way.",
+        "-느라 고생 많았어요 dipakai untuk menghargai usaha atau perjalanan seseorang.",
+        "-느라 고생 많았어요 warmly acknowledges someone's effort or travel."
+      ],
+      [
+        "문제없이 원활하게 끝냈습니다.",
+        "순조롭게 마무리했습니다.",
+        "Selesai dengan sangat lancar.",
+        "We wrapped it up smoothly.",
+        "순조롭다 menggambarkan proses bisnis yang berjalan mulus tanpa hambatan.",
+        "순조롭다 describes a process going smoothly without hitches."
+      ]
+    ],
+    "vocab": [
+      [
+        "출장",
+        "perjalanan dinas",
+        "business trip"
+      ],
+      [
+        "다녀오다",
+        "pergi lalu kembali",
+        "to go and return"
+      ],
+      [
+        "현지",
+        "lokasi setempat / lokal",
+        "local / on-site"
+      ],
+      [
+        "담당자",
+        "penanggung jawab",
+        "person in charge"
+      ],
+      [
+        "순조롭다",
+        "lancar tanpa hambatan",
+        "to go smoothly"
+      ],
+      [
+        "보고드리다",
+        "melaporkan (sopan)",
+        "to report (polite)"
+      ]
+    ],
+    "partner": "부장님, 부산 출장 잘 다녀왔습니다.",
+    "replies": [
+      "오, 우진 씨 왔네요. 먼 길 다녀오느라 고생 많았어요.",
+      "가방을 지하철에 두고 내렸어요.",
+      "다음에 시간 될 때 꼭 같이 가자."
+    ],
+    "explainId": "Saat rekan kembali dari perjalanan dinas, sambut dengan hangat dan hargai lelah perjalanannya.",
+    "explainEn": "When a colleague returns from a business trip, welcome them back warmly and acknowledge their travel effort."
+  }
+]

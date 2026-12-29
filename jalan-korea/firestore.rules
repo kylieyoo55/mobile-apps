@@ -1,0 +1,148 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model — Jalan Korea v2.0
+// ===============================================================
+//
+// This security rules file assumes the following Firestore collections:
+//
+// 1. Collection: jalankorea_progress
+//    Document ID: {uid} (Firebase Auth UID of the owner)
+//    Access: Owner-only read/create/update/delete. No cross-user access.
+//    Fields:
+//      - state: map (required, <= 128 top-level keys; target serialized JSON
+//        size <= 250 KB enforced by client/backend since Firestore CEL does
+//        not expose raw byte size of nested maps; Firestore enforces a hard
+//        1 MiB document ceiling server-side) — learner progress state snapshot
+//      - updatedAt: string (required, 19..40 chars, ISO-8601 timestamp format
+//        e.g. "2026-12-27T01:45:23.123Z") — last sync timestamp
+//
+// 2. Collection: jalankorea_profiles
+//    Document ID: {uid} (Firebase Auth UID of the owner)
+//    Access: Owner-only read. Client writes strictly denied (managed solely
+//    by trusted backend / Firebase Admin SDK to prevent subscription plan
+//    or entitlement tampering).
+//    Fields (server-managed, may contain PII & subscription metadata):
+//      - plan / subscription status, email, displayName, timestamps, etc.
+//
+// 3. Collection: jalankorea_admins
+//    Document ID: {uid} (Firebase Auth UID)
+//    Access: Owner-only get (allows a signed-in user to check their own
+//    admin flag). Collection listing and all client writes strictly denied
+//    to prevent admin enumeration and privilege escalation.
+//
+// 4. Collection: jalankorea_email_grants
+//    Document ID: {email} (lowercase email address, e.g. "kylie.laos55@gmail.com")
+//    Access: Verified-email owner-only get (allows a signed-in user whose
+//    Firebase Auth token has a verified email matching the lowercase doc ID
+//    to read their pre-provisioned entitlement). Collection listing and all
+//    client writes are strictly denied (managed exclusively via Firebase
+//    Console / Admin SDK / CLI) to prevent email enumeration and privilege
+//    escalation.
+//    Fields (admin-managed, pre-provisioned entitlements):
+//      - role: string (optional, e.g. "admin") — elevated role grant
+//      - planType: string (optional, e.g. "pro" | "plus") — granted plan tier
+//      - subscriptionStatus: string (optional, e.g. "active") — grant status
+//
+// 5. All other collections & subcollections:
+//    Access: Denied by default.
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the caller is authenticated with Firebase Auth
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated caller owns the target userId path
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if the authenticated caller has a verified email matching the lowercase doc ID
+    function isVerifiedEmailOwner(email) {
+      return isAuthenticated() &&
+        'email' in request.auth.token &&
+        request.auth.token.email is string &&
+        'email_verified' in request.auth.token &&
+        request.auth.token.email_verified == true &&
+        request.auth.token.email.lower() == email;
+    }
+
+    // Validate all required top-level fields are present
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Enforce strict schema with no extraneous top-level fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate ISO-8601 timestamp string format and bounded length
+    // Note: Validates format and size only (not calendar logic such as Feb 30).
+    function isValidDateString(dateStr) {
+      return dateStr is string &&
+        dateStr.size() >= 19 &&
+        dateStr.size() <= 40 &&
+        dateStr.matches("^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,9})?(Z|[+-]\\d{2}:\\d{2})$");
+    }
+
+    // ===============================================================
+    // Domain Validators (Called in BOTH create and update rules)
+    // ===============================================================
+
+    // Validate jalankorea_progress/{uid} document schema & bounds
+    function isValidProgress(data) {
+      return hasOnlyAllowedFields(['state', 'updatedAt']) &&
+        hasRequiredFields(['state', 'updatedAt']) &&
+        data.state is map &&
+        data.state.size() <= 128 &&
+        isValidDateString(data.updatedAt);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // User learning progress snapshots — strictly owner-only
+    match /jalankorea_progress/{uid} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && isValidProgress(request.resource.data);
+      allow update: if isOwner(uid) && isValidProgress(request.resource.data);
+      allow delete: if isOwner(uid);
+    }
+
+    // User profiles & subscription entitlements — owner-only read, server/admin-only write
+    match /jalankorea_profiles/{uid} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+    }
+
+    // Admin membership markers — owner-only get, no list, no client writes
+    match /jalankorea_admins/{uid} {
+      allow get: if isOwner(uid);
+      allow list: if false;
+      allow write: if false;
+    }
+
+    // Pre-provisioned email entitlements — verified-email owner get only, no list, no client writes
+    match /jalankorea_email_grants/{email} {
+      allow get: if isVerifiedEmailOwner(email);
+      allow list: if false;
+      allow write: if false;
+    }
+
+    // Default deny all other collections and nested subcollections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

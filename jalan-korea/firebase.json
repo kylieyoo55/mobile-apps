@@ -1,0 +1,23 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json",
+    "database": "(default)",
+    "location": "asia-southeast1"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Jalan Korea",
+        "supportEmail": "kylieyoo55@gmail.com",
+        "authorizedRedirectUris": [
+          "https://jalan-korea-v2.firebaseapp.com/__/auth/handler",
+          "https://jalan-korea.vercel.app/__/auth/handler",
+          "https://jalan-korea.vercel.app/api/mobile-auth",
+          "http://localhost:8081"
+        ]
+      }
+    }
+  }
+}

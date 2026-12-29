@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Jalan Korea",
+    "slug": "jalan-korea",
+    "version": "2.0.0",
+    "orientation": "default",
+    "icon": "./assets/img/tiger_face.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jalankorea.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7DD3FC",
+        "foregroundImage": "./assets/img/tiger_face.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.jalankorea.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/img/tiger_face.png"
+    },
+    "backgroundColor": "#F0F9FF",
+    "splash": {
+      "image": "./assets/img/tiger_wave.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F0F9FF"
+    },
+    "plugins": [
+      "expo-web-browser",
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ],
+    "scheme": "jalankorea",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "owner": "kylieyoo55"
+  }
+}
