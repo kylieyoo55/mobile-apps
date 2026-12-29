@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "family-app/**"
+      - "erdely-app/family-app/**"
       - ".github/workflows/build-family-apk.yml"
 
 permissions:
@@ -30,19 +30,19 @@ jobs:
           java-version: "17"
 
       - name: Install dependencies
-        working-directory: family-app
+        working-directory: erdely-app/family-app
         run: npm install --legacy-peer-deps
 
       - name: Prebuild Android project
-        working-directory: family-app
+        working-directory: erdely-app/family-app
         run: npx expo prebuild --platform android --non-interactive
 
       - name: Build Android Release APK
-        working-directory: family-app/android
+        working-directory: erdely-app/family-app/android
         run: ./gradlew assembleRelease --no-daemon
 
       - name: Copy APK to friendly filename
-        run: cp family-app/android/app/build/outputs/apk/release/app-release.apk woorigajok-chat.apk
+        run: cp erdely-app/family-app/android/app/build/outputs/apk/release/app-release.apk woorigajok-chat.apk
 
       - name: Publish APK to GitHub Release
         uses: softprops/action-gh-release@v2
